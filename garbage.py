@@ -9,6 +9,7 @@
 
 import os
 import shutil
+import platform
 
 garbage = ["更多精彩套图视频下载尽在",
            "更多精彩套图与视频尽在",
@@ -24,6 +25,7 @@ garbage = ["更多精彩套图视频下载尽在",
            "资源来自于美图阁",
            "logo.png",
            '重要必须看',
+           '更多精彩套图视频下载尽在 美图阁',
            '务必收藏',
            '聚 合 全 網 H 直 播',
            '社 區 最 新 情 報',
@@ -87,3 +89,37 @@ def delete_garbage_if_indeed(file_name):
             shutil.rmtree(file_name)
         except Exception as e:
             print("The except is %s" % e)
+
+def cal_base_path():
+    global base_path
+    global readed_folder
+    system = platform.platform()
+    if system.lower().__contains__('macos'):
+        base_path = '/Users/michaelliu/Downloads'
+        readed_folder = '/Users/michaelliu/Downloads/readed/'
+    if system.lower().__contains__('windows'):
+        base_path = 'z://'
+        readed_folder = 'z://readed/'
+    if system.lower().__contains__('linux'):
+        base_path = '/mnt/nas_nfs/'
+        readed_folder = '/mnt/nas_nfs/readed/'
+
+def filing():
+    cal_base_path()
+
+    for root, dirs, files in os.walk(readed_folder):
+        # if root != readed_folder:
+        #     continue
+
+        for file in files:
+            delete_garbage_if_indeed(os.path.join(root, file))
+
+        for folder in dirs:
+            delete_garbage_if_indeed(os.path.join(root, folder))
+
+
+def main():
+    filing()
+
+if __name__ == "__main__":
+    main()
