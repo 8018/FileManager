@@ -1,0 +1,1008 @@
+{
+ "schema": "yangchenchen-candidate-manifest-index-v1",
+ "generated_at": "2026-12-20T18:03:29+08:00",
+ "candidate_record_count": 166,
+ "manifest_files": 166,
+ "total_files": 12804,
+ "total_bytes": 65455275593,
+ "snapshot_mismatch_or_errors": {},
+ "index": {
+  "0002": {
+   "manifest": "manifest_0002.json",
+   "file_count": 103,
+   "total_bytes": 905035544,
+   "errors": 0
+  },
+  "0003": {
+   "manifest": "manifest_0003.json",
+   "file_count": 65,
+   "total_bytes": 263394862,
+   "errors": 0
+  },
+  "0006": {
+   "manifest": "manifest_0006.json",
+   "file_count": 50,
+   "total_bytes": 117741643,
+   "errors": 0
+  },
+  "0012": {
+   "manifest": "manifest_0012.json",
+   "file_count": 56,
+   "total_bytes": 207296054,
+   "errors": 0
+  },
+  "0013": {
+   "manifest": "manifest_0013.json",
+   "file_count": 103,
+   "total_bytes": 325041365,
+   "errors": 0
+  },
+  "0014": {
+   "manifest": "manifest_0014.json",
+   "file_count": 54,
+   "total_bytes": 239117037,
+   "errors": 0
+  },
+  "0015": {
+   "manifest": "manifest_0015.json",
+   "file_count": 52,
+   "total_bytes": 153906788,
+   "errors": 0
+  },
+  "0016": {
+   "manifest": "manifest_0016.json",
+   "file_count": 55,
+   "total_bytes": 246201700,
+   "errors": 0
+  },
+  "0017": {
+   "manifest": "manifest_0017.json",
+   "file_count": 50,
+   "total_bytes": 145909701,
+   "errors": 0
+  },
+  "0018": {
+   "manifest": "manifest_0018.json",
+   "file_count": 55,
+   "total_bytes": 247779622,
+   "errors": 0
+  },
+  "0020": {
+   "manifest": "manifest_0020.json",
+   "file_count": 53,
+   "total_bytes": 197949107,
+   "errors": 0
+  },
+  "0021": {
+   "manifest": "manifest_0021.json",
+   "file_count": 62,
+   "total_bytes": 317968192,
+   "errors": 0
+  },
+  "0022": {
+   "manifest": "manifest_0022.json",
+   "file_count": 55,
+   "total_bytes": 229551194,
+   "errors": 0
+  },
+  "0023": {
+   "manifest": "manifest_0023.json",
+   "file_count": 58,
+   "total_bytes": 131869873,
+   "errors": 0
+  },
+  "0024": {
+   "manifest": "manifest_0024.json",
+   "file_count": 54,
+   "total_bytes": 234144651,
+   "errors": 0
+  },
+  "0025": {
+   "manifest": "manifest_0025.json",
+   "file_count": 74,
+   "total_bytes": 224375616,
+   "errors": 0
+  },
+  "0026": {
+   "manifest": "manifest_0026.json",
+   "file_count": 66,
+   "total_bytes": 234679391,
+   "errors": 0
+  },
+  "0027": {
+   "manifest": "manifest_0027.json",
+   "file_count": 52,
+   "total_bytes": 167479230,
+   "errors": 0
+  },
+  "0030": {
+   "manifest": "manifest_0030.json",
+   "file_count": 66,
+   "total_bytes": 308866870,
+   "errors": 0
+  },
+  "0043": {
+   "manifest": "manifest_0043.json",
+   "file_count": 47,
+   "total_bytes": 45817900,
+   "errors": 0
+  },
+  "0046": {
+   "manifest": "manifest_0046.json",
+   "file_count": 56,
+   "total_bytes": 152279693,
+   "errors": 0
+  },
+  "0199": {
+   "manifest": "manifest_0199.json",
+   "file_count": 79,
+   "total_bytes": 699719919,
+   "errors": 0
+  },
+  "0200": {
+   "manifest": "manifest_0200.json",
+   "file_count": 80,
+   "total_bytes": 233180355,
+   "errors": 0
+  },
+  "0261": {
+   "manifest": "manifest_0261.json",
+   "file_count": 82,
+   "total_bytes": 594931727,
+   "errors": 0
+  },
+  "0262": {
+   "manifest": "manifest_0262.json",
+   "file_count": 81,
+   "total_bytes": 576676477,
+   "errors": 0
+  },
+  "0263": {
+   "manifest": "manifest_0263.json",
+   "file_count": 83,
+   "total_bytes": 656479380,
+   "errors": 0
+  },
+  "0264": {
+   "manifest": "manifest_0264.json",
+   "file_count": 81,
+   "total_bytes": 677153864,
+   "errors": 0
+  },
+  "0266": {
+   "manifest": "manifest_0266.json",
+   "file_count": 82,
+   "total_bytes": 597568401,
+   "errors": 0
+  },
+  "0270": {
+   "manifest": "manifest_0270.json",
+   "file_count": 83,
+   "total_bytes": 845952429,
+   "errors": 0
+  },
+  "0271": {
+   "manifest": "manifest_0271.json",
+   "file_count": 81,
+   "total_bytes": 703117316,
+   "errors": 0
+  },
+  "0274": {
+   "manifest": "manifest_0274.json",
+   "file_count": 82,
+   "total_bytes": 742423556,
+   "errors": 0
+  },
+  "0277": {
+   "manifest": "manifest_0277.json",
+   "file_count": 81,
+   "total_bytes": 627092062,
+   "errors": 0
+  },
+  "0278": {
+   "manifest": "manifest_0278.json",
+   "file_count": 84,
+   "total_bytes": 705888774,
+   "errors": 0
+  },
+  "0279": {
+   "manifest": "manifest_0279.json",
+   "file_count": 81,
+   "total_bytes": 767900782,
+   "errors": 0
+  },
+  "0281": {
+   "manifest": "manifest_0281.json",
+   "file_count": 81,
+   "total_bytes": 670573222,
+   "errors": 0
+  },
+  "0283": {
+   "manifest": "manifest_0283.json",
+   "file_count": 82,
+   "total_bytes": 770785779,
+   "errors": 0
+  },
+  "0285": {
+   "manifest": "manifest_0285.json",
+   "file_count": 81,
+   "total_bytes": 696168934,
+   "errors": 0
+  },
+  "0286": {
+   "manifest": "manifest_0286.json",
+   "file_count": 90,
+   "total_bytes": 899056616,
+   "errors": 0
+  },
+  "0289": {
+   "manifest": "manifest_0289.json",
+   "file_count": 81,
+   "total_bytes": 681277355,
+   "errors": 0
+  },
+  "0290": {
+   "manifest": "manifest_0290.json",
+   "file_count": 83,
+   "total_bytes": 696562755,
+   "errors": 0
+  },
+  "0291": {
+   "manifest": "manifest_0291.json",
+   "file_count": 100,
+   "total_bytes": 1307501037,
+   "errors": 0
+  },
+  "0292": {
+   "manifest": "manifest_0292.json",
+   "file_count": 86,
+   "total_bytes": 829094485,
+   "errors": 0
+  },
+  "0293": {
+   "manifest": "manifest_0293.json",
+   "file_count": 81,
+   "total_bytes": 702045777,
+   "errors": 0
+  },
+  "0294": {
+   "manifest": "manifest_0294.json",
+   "file_count": 81,
+   "total_bytes": 678498680,
+   "errors": 0
+  },
+  "0295": {
+   "manifest": "manifest_0295.json",
+   "file_count": 96,
+   "total_bytes": 857082212,
+   "errors": 0
+  },
+  "0318": {
+   "manifest": "manifest_0318.json",
+   "file_count": 61,
+   "total_bytes": 198181714,
+   "errors": 0
+  },
+  "0320": {
+   "manifest": "manifest_0320.json",
+   "file_count": 92,
+   "total_bytes": 198456111,
+   "errors": 0
+  },
+  "0322": {
+   "manifest": "manifest_0322.json",
+   "file_count": 20,
+   "total_bytes": 33943270,
+   "errors": 0
+  },
+  "0323": {
+   "manifest": "manifest_0323.json",
+   "file_count": 50,
+   "total_bytes": 167896503,
+   "errors": 0
+  },
+  "0324": {
+   "manifest": "manifest_0324.json",
+   "file_count": 112,
+   "total_bytes": 291940070,
+   "errors": 0
+  },
+  "0325": {
+   "manifest": "manifest_0325.json",
+   "file_count": 126,
+   "total_bytes": 329769057,
+   "errors": 0
+  },
+  "0326": {
+   "manifest": "manifest_0326.json",
+   "file_count": 104,
+   "total_bytes": 216416591,
+   "errors": 0
+  },
+  "0327": {
+   "manifest": "manifest_0327.json",
+   "file_count": 92,
+   "total_bytes": 125108302,
+   "errors": 0
+  },
+  "0328": {
+   "manifest": "manifest_0328.json",
+   "file_count": 112,
+   "total_bytes": 202862893,
+   "errors": 0
+  },
+  "0329": {
+   "manifest": "manifest_0329.json",
+   "file_count": 116,
+   "total_bytes": 281220443,
+   "errors": 0
+  },
+  "0330": {
+   "manifest": "manifest_0330.json",
+   "file_count": 122,
+   "total_bytes": 270302309,
+   "errors": 0
+  },
+  "0331": {
+   "manifest": "manifest_0331.json",
+   "file_count": 82,
+   "total_bytes": 108879790,
+   "errors": 0
+  },
+  "0332": {
+   "manifest": "manifest_0332.json",
+   "file_count": 76,
+   "total_bytes": 124005903,
+   "errors": 0
+  },
+  "0333": {
+   "manifest": "manifest_0333.json",
+   "file_count": 74,
+   "total_bytes": 137800923,
+   "errors": 0
+  },
+  "0334": {
+   "manifest": "manifest_0334.json",
+   "file_count": 64,
+   "total_bytes": 324610085,
+   "errors": 0
+  },
+  "0335": {
+   "manifest": "manifest_0335.json",
+   "file_count": 55,
+   "total_bytes": 202618750,
+   "errors": 0
+  },
+  "0342": {
+   "manifest": "manifest_0342.json",
+   "file_count": 60,
+   "total_bytes": 269849190,
+   "errors": 0
+  },
+  "0359": {
+   "manifest": "manifest_0359.json",
+   "file_count": 81,
+   "total_bytes": 217394783,
+   "errors": 0
+  },
+  "0360": {
+   "manifest": "manifest_0360.json",
+   "file_count": 38,
+   "total_bytes": 123836097,
+   "errors": 0
+  },
+  "0361": {
+   "manifest": "manifest_0361.json",
+   "file_count": 73,
+   "total_bytes": 275269804,
+   "errors": 0
+  },
+  "0367": {
+   "manifest": "manifest_0367.json",
+   "file_count": 40,
+   "total_bytes": 108697087,
+   "errors": 0
+  },
+  "0368": {
+   "manifest": "manifest_0368.json",
+   "file_count": 37,
+   "total_bytes": 123835488,
+   "errors": 0
+  },
+  "0369": {
+   "manifest": "manifest_0369.json",
+   "file_count": 36,
+   "total_bytes": 137634604,
+   "errors": 0
+  },
+  "0370": {
+   "manifest": "manifest_0370.json",
+   "file_count": 62,
+   "total_bytes": 329496242,
+   "errors": 0
+  },
+  "0371": {
+   "manifest": "manifest_0371.json",
+   "file_count": 51,
+   "total_bytes": 216188832,
+   "errors": 0
+  },
+  "0372": {
+   "manifest": "manifest_0372.json",
+   "file_count": 45,
+   "total_bytes": 124905119,
+   "errors": 0
+  },
+  "0373": {
+   "manifest": "manifest_0373.json",
+   "file_count": 55,
+   "total_bytes": 202618750,
+   "errors": 0
+  },
+  "0379": {
+   "manifest": "manifest_0379.json",
+   "file_count": 60,
+   "total_bytes": 288790268,
+   "errors": 0
+  },
+  "0380": {
+   "manifest": "manifest_0380.json",
+   "file_count": 60,
+   "total_bytes": 270037686,
+   "errors": 0
+  },
+  "0382": {
+   "manifest": "manifest_0382.json",
+   "file_count": 60,
+   "total_bytes": 230466422,
+   "errors": 0
+  },
+  "0385": {
+   "manifest": "manifest_0385.json",
+   "file_count": 76,
+   "total_bytes": 141372018,
+   "errors": 0
+  },
+  "0386": {
+   "manifest": "manifest_0386.json",
+   "file_count": 60,
+   "total_bytes": 227049205,
+   "errors": 0
+  },
+  "0400": {
+   "manifest": "manifest_0400.json",
+   "file_count": 68,
+   "total_bytes": 305308974,
+   "errors": 0
+  },
+  "0407": {
+   "manifest": "manifest_0407.json",
+   "file_count": 67,
+   "total_bytes": 242711584,
+   "errors": 0
+  },
+  "0413": {
+   "manifest": "manifest_0413.json",
+   "file_count": 52,
+   "total_bytes": 170027283,
+   "errors": 0
+  },
+  "0427": {
+   "manifest": "manifest_0427.json",
+   "file_count": 79,
+   "total_bytes": 392063667,
+   "errors": 0
+  },
+  "0429": {
+   "manifest": "manifest_0429.json",
+   "file_count": 91,
+   "total_bytes": 228156819,
+   "errors": 0
+  },
+  "0513": {
+   "manifest": "manifest_0513.json",
+   "file_count": 65,
+   "total_bytes": 717606795,
+   "errors": 0
+  },
+  "0616": {
+   "manifest": "manifest_0616.json",
+   "file_count": 122,
+   "total_bytes": 307371353,
+   "errors": 0
+  },
+  "0627": {
+   "manifest": "manifest_0627.json",
+   "file_count": 94,
+   "total_bytes": 269710067,
+   "errors": 0
+  },
+  "0636": {
+   "manifest": "manifest_0636.json",
+   "file_count": 88,
+   "total_bytes": 222194833,
+   "errors": 0
+  },
+  "0644": {
+   "manifest": "manifest_0644.json",
+   "file_count": 84,
+   "total_bytes": 252550422,
+   "errors": 0
+  },
+  "0645": {
+   "manifest": "manifest_0645.json",
+   "file_count": 92,
+   "total_bytes": 270874187,
+   "errors": 0
+  },
+  "0665": {
+   "manifest": "manifest_0665.json",
+   "file_count": 87,
+   "total_bytes": 681078883,
+   "errors": 0
+  },
+  "0668": {
+   "manifest": "manifest_0668.json",
+   "file_count": 81,
+   "total_bytes": 598994977,
+   "errors": 0
+  },
+  "0669": {
+   "manifest": "manifest_0669.json",
+   "file_count": 81,
+   "total_bytes": 625632205,
+   "errors": 0
+  },
+  "0670": {
+   "manifest": "manifest_0670.json",
+   "file_count": 84,
+   "total_bytes": 714209849,
+   "errors": 0
+  },
+  "0671": {
+   "manifest": "manifest_0671.json",
+   "file_count": 81,
+   "total_bytes": 711378959,
+   "errors": 0
+  },
+  "0672": {
+   "manifest": "manifest_0672.json",
+   "file_count": 82,
+   "total_bytes": 633323263,
+   "errors": 0
+  },
+  "0673": {
+   "manifest": "manifest_0673.json",
+   "file_count": 83,
+   "total_bytes": 672988086,
+   "errors": 0
+  },
+  "0675": {
+   "manifest": "manifest_0675.json",
+   "file_count": 82,
+   "total_bytes": 764894506,
+   "errors": 0
+  },
+  "0676": {
+   "manifest": "manifest_0676.json",
+   "file_count": 83,
+   "total_bytes": 766659178,
+   "errors": 0
+  },
+  "0677": {
+   "manifest": "manifest_0677.json",
+   "file_count": 10,
+   "total_bytes": 4719978,
+   "errors": 0
+  },
+  "0678": {
+   "manifest": "manifest_0678.json",
+   "file_count": 26,
+   "total_bytes": 15197643,
+   "errors": 0
+  },
+  "0679": {
+   "manifest": "manifest_0679.json",
+   "file_count": 52,
+   "total_bytes": 37197725,
+   "errors": 0
+  },
+  "0680": {
+   "manifest": "manifest_0680.json",
+   "file_count": 242,
+   "total_bytes": 1043895476,
+   "errors": 0
+  },
+  "0681": {
+   "manifest": "manifest_0681.json",
+   "file_count": 81,
+   "total_bytes": 133084746,
+   "errors": 0
+  },
+  "0682": {
+   "manifest": "manifest_0682.json",
+   "file_count": 81,
+   "total_bytes": 199250645,
+   "errors": 0
+  },
+  "0683": {
+   "manifest": "manifest_0683.json",
+   "file_count": 84,
+   "total_bytes": 162711954,
+   "errors": 0
+  },
+  "0684": {
+   "manifest": "manifest_0684.json",
+   "file_count": 81,
+   "total_bytes": 191926940,
+   "errors": 0
+  },
+  "0685": {
+   "manifest": "manifest_0685.json",
+   "file_count": 82,
+   "total_bytes": 120273193,
+   "errors": 0
+  },
+  "0686": {
+   "manifest": "manifest_0686.json",
+   "file_count": 83,
+   "total_bytes": 180696440,
+   "errors": 0
+  },
+  "0687": {
+   "manifest": "manifest_0687.json",
+   "file_count": 36,
+   "total_bytes": 51535252,
+   "errors": 0
+  },
+  "0688": {
+   "manifest": "manifest_0688.json",
+   "file_count": 18,
+   "total_bytes": 30026326,
+   "errors": 0
+  },
+  "0689": {
+   "manifest": "manifest_0689.json",
+   "file_count": 46,
+   "total_bytes": 77749465,
+   "errors": 0
+  },
+  "0690": {
+   "manifest": "manifest_0690.json",
+   "file_count": 2,
+   "total_bytes": 769020,
+   "errors": 0
+  },
+  "0691": {
+   "manifest": "manifest_0691.json",
+   "file_count": 130,
+   "total_bytes": 229468708,
+   "errors": 0
+  },
+  "0692": {
+   "manifest": "manifest_0692.json",
+   "file_count": 81,
+   "total_bytes": 618253770,
+   "errors": 0
+  },
+  "0694": {
+   "manifest": "manifest_0694.json",
+   "file_count": 82,
+   "total_bytes": 430791748,
+   "errors": 0
+  },
+  "0695": {
+   "manifest": "manifest_0695.json",
+   "file_count": 158,
+   "total_bytes": 392330257,
+   "errors": 0
+  },
+  "0696": {
+   "manifest": "manifest_0696.json",
+   "file_count": 182,
+   "total_bytes": 296743433,
+   "errors": 0
+  },
+  "0697": {
+   "manifest": "manifest_0697.json",
+   "file_count": 128,
+   "total_bytes": 642317600,
+   "errors": 0
+  },
+  "0698": {
+   "manifest": "manifest_0698.json",
+   "file_count": 93,
+   "total_bytes": 350940853,
+   "errors": 0
+  },
+  "0699": {
+   "manifest": "manifest_0699.json",
+   "file_count": 89,
+   "total_bytes": 283408388,
+   "errors": 0
+  },
+  "0700": {
+   "manifest": "manifest_0700.json",
+   "file_count": 85,
+   "total_bytes": 252049813,
+   "errors": 0
+  },
+  "0701": {
+   "manifest": "manifest_0701.json",
+   "file_count": 93,
+   "total_bytes": 282429918,
+   "errors": 0
+  },
+  "0702": {
+   "manifest": "manifest_0702.json",
+   "file_count": 62,
+   "total_bytes": 198169278,
+   "errors": 0
+  },
+  "0703": {
+   "manifest": "manifest_0703.json",
+   "file_count": 64,
+   "total_bytes": 263394253,
+   "errors": 0
+  },
+  "0704": {
+   "manifest": "manifest_0704.json",
+   "file_count": 48,
+   "total_bytes": 115154564,
+   "errors": 0
+  },
+  "0705": {
+   "manifest": "manifest_0705.json",
+   "file_count": 55,
+   "total_bytes": 207295445,
+   "errors": 0
+  },
+  "0706": {
+   "manifest": "manifest_0706.json",
+   "file_count": 51,
+   "total_bytes": 162520378,
+   "errors": 0
+  },
+  "0707": {
+   "manifest": "manifest_0707.json",
+   "file_count": 53,
+   "total_bytes": 239116441,
+   "errors": 0
+  },
+  "0708": {
+   "manifest": "manifest_0708.json",
+   "file_count": 51,
+   "total_bytes": 39315074,
+   "errors": 0
+  },
+  "0709": {
+   "manifest": "manifest_0709.json",
+   "file_count": 54,
+   "total_bytes": 37952371,
+   "errors": 0
+  },
+  "0710": {
+   "manifest": "manifest_0710.json",
+   "file_count": 49,
+   "total_bytes": 145909105,
+   "errors": 0
+  },
+  "0711": {
+   "manifest": "manifest_0711.json",
+   "file_count": 54,
+   "total_bytes": 247779026,
+   "errors": 0
+  },
+  "0712": {
+   "manifest": "manifest_0712.json",
+   "file_count": 52,
+   "total_bytes": 197948498,
+   "errors": 0
+  },
+  "0713": {
+   "manifest": "manifest_0713.json",
+   "file_count": 61,
+   "total_bytes": 266110299,
+   "errors": 0
+  },
+  "0714": {
+   "manifest": "manifest_0714.json",
+   "file_count": 54,
+   "total_bytes": 229550598,
+   "errors": 0
+  },
+  "0715": {
+   "manifest": "manifest_0715.json",
+   "file_count": 68,
+   "total_bytes": 30137186,
+   "errors": 0
+  },
+  "0716": {
+   "manifest": "manifest_0716.json",
+   "file_count": 57,
+   "total_bytes": 48267704,
+   "errors": 0
+  },
+  "0717": {
+   "manifest": "manifest_0717.json",
+   "file_count": 53,
+   "total_bytes": 197438652,
+   "errors": 0
+  },
+  "0718": {
+   "manifest": "manifest_0718.json",
+   "file_count": 73,
+   "total_bytes": 236138936,
+   "errors": 0
+  },
+  "0719": {
+   "manifest": "manifest_0719.json",
+   "file_count": 65,
+   "total_bytes": 234678795,
+   "errors": 0
+  },
+  "0720": {
+   "manifest": "manifest_0720.json",
+   "file_count": 51,
+   "total_bytes": 181362970,
+   "errors": 0
+  },
+  "0721": {
+   "manifest": "manifest_0721.json",
+   "file_count": 54,
+   "total_bytes": 27074948,
+   "errors": 0
+  },
+  "0722": {
+   "manifest": "manifest_0722.json",
+   "file_count": 60,
+   "total_bytes": 22775010,
+   "errors": 0
+  },
+  "0724": {
+   "manifest": "manifest_0724.json",
+   "file_count": 81,
+   "total_bytes": 578269277,
+   "errors": 0
+  },
+  "0725": {
+   "manifest": "manifest_0725.json",
+   "file_count": 83,
+   "total_bytes": 181824364,
+   "errors": 0
+  },
+  "0726": {
+   "manifest": "manifest_0726.json",
+   "file_count": 82,
+   "total_bytes": 127214674,
+   "errors": 0
+  },
+  "0733": {
+   "manifest": "manifest_0733.json",
+   "file_count": 101,
+   "total_bytes": 626342442,
+   "errors": 0
+  },
+  "0734": {
+   "manifest": "manifest_0734.json",
+   "file_count": 100,
+   "total_bytes": 1328384562,
+   "errors": 0
+  },
+  "0735": {
+   "manifest": "manifest_0735.json",
+   "file_count": 110,
+   "total_bytes": 1738874781,
+   "errors": 0
+  },
+  "0736": {
+   "manifest": "manifest_0736.json",
+   "file_count": 100,
+   "total_bytes": 779075909,
+   "errors": 0
+  },
+  "0737": {
+   "manifest": "manifest_0737.json",
+   "file_count": 98,
+   "total_bytes": 684289855,
+   "errors": 0
+  },
+  "0738": {
+   "manifest": "manifest_0738.json",
+   "file_count": 109,
+   "total_bytes": 409874564,
+   "errors": 0
+  },
+  "0740": {
+   "manifest": "manifest_0740.json",
+   "file_count": 100,
+   "total_bytes": 385426477,
+   "errors": 0
+  },
+  "0741": {
+   "manifest": "manifest_0741.json",
+   "file_count": 102,
+   "total_bytes": 391537062,
+   "errors": 0
+  },
+  "0742": {
+   "manifest": "manifest_0742.json",
+   "file_count": 90,
+   "total_bytes": 1172842897,
+   "errors": 0
+  },
+  "0743": {
+   "manifest": "manifest_0743.json",
+   "file_count": 109,
+   "total_bytes": 442685122,
+   "errors": 0
+  },
+  "0744": {
+   "manifest": "manifest_0744.json",
+   "file_count": 104,
+   "total_bytes": 387801382,
+   "errors": 0
+  },
+  "0745": {
+   "manifest": "manifest_0745.json",
+   "file_count": 101,
+   "total_bytes": 917444971,
+   "errors": 0
+  },
+  "0746": {
+   "manifest": "manifest_0746.json",
+   "file_count": 100,
+   "total_bytes": 860002085,
+   "errors": 0
+  },
+  "0747": {
+   "manifest": "manifest_0747.json",
+   "file_count": 103,
+   "total_bytes": 459253638,
+   "errors": 0
+  },
+  "0748": {
+   "manifest": "manifest_0748.json",
+   "file_count": 105,
+   "total_bytes": 437064851,
+   "errors": 0
+  },
+  "0749": {
+   "manifest": "manifest_0749.json",
+   "file_count": 110,
+   "total_bytes": 434699669,
+   "errors": 0
+  },
+  "0750": {
+   "manifest": "manifest_0750.json",
+   "file_count": 100,
+   "total_bytes": 508375625,
+   "errors": 0
+  },
+  "0753": {
+   "manifest": "manifest_0753.json",
+   "file_count": 95,
+   "total_bytes": 464732772,
+   "errors": 0
+  },
+  "0755": {
+   "manifest": "manifest_0755.json",
+   "file_count": 107,
+   "total_bytes": 3116013147,
+   "errors": 0
+  },
+  "0764": {
+   "manifest": "manifest_0764.json",
+   "file_count": 87,
+   "total_bytes": 120378460,
+   "errors": 0
+  },
+  "0765": {
+   "manifest": "manifest_0765.json",
+   "file_count": 107,
+   "total_bytes": 1184680059,
+   "errors": 0
+  }
+ },
+ "elapsed_seconds": 490.0
+}

@@ -1,0 +1,77 @@
+{
+"schema": "yangchenchen-candidate-manifest-v1",
+"workspace_id": "yangchenchen_20261220_173855",
+"record_id": "0677",
+"original_name": "[XIAOYU语画界] 2019.03.22 VOL.040 杨晨晨sugar",
+"original_path": "Z:\\写真\\Model\\杨晨晨\\[XIAOYU语画界] 2019.03.22 VOL.040 杨晨晨sugar",
+"hash_algorithm": "SHA-256",
+"chunk_bytes": 8388608,
+"started_at": "2026-12-20T18:00:09+08:00",
+"finished_at": "2026-12-20T18:00:09+08:00",
+"elapsed_seconds": 0.27,
+"file_count": 10,
+"total_bytes": 4719978,
+"files": [
+{
+"relative_path": "._0063.jpg",
+"size_bytes": 4096,
+"mtime_ns": 1677485022340000000,
+"sha256": "4d37a22db6bc1525df0437c7c27f6d8e2ead861db291b8162ef42a1668e1acf2"
+},
+{
+"relative_path": "._0064.jpg",
+"size_bytes": 4096,
+"mtime_ns": 1677485022230000000,
+"sha256": "fafe854177a57b2abd9f2d2feff49555e347a79fea1d0e7a969510f040c5d53c"
+},
+{
+"relative_path": "._0065.jpg",
+"size_bytes": 4096,
+"mtime_ns": 1677485022190000000,
+"sha256": "8cd0676cc4b2afe2688002f3628a134cc0eb5b60cb0c79111791a637504404fe"
+},
+{
+"relative_path": "._0066.jpg",
+"size_bytes": 4096,
+"mtime_ns": 1677485022300000000,
+"sha256": "a36e33bf9937d4ba82063c1f4da39e76b15627398bdcfe505a90a9cf3eca6a2f"
+},
+{
+"relative_path": "._cover.jpg",
+"size_bytes": 4096,
+"mtime_ns": 1677485022520000000,
+"sha256": "efe6d122b8f3ebf95f42124538a1be8a975776d03b2a59ffe6f28eb84797af81"
+},
+{
+"relative_path": "0063.jpg",
+"size_bytes": 899998,
+"mtime_ns": 1553264242000000000,
+"sha256": "b3758de570c5149e5ac1d9d67831e2db4969c152c414b134658dbe0c938f15c9"
+},
+{
+"relative_path": "0064.jpg",
+"size_bytes": 824468,
+"mtime_ns": 1553264242000000000,
+"sha256": "5a3affa479bc65568e2137933765c57461865e6eaed1cd075a609230c70511fb"
+},
+{
+"relative_path": "0065.jpg",
+"size_bytes": 867893,
+"mtime_ns": 1553264242000000000,
+"sha256": "0e152e1e00f8fa7f6184f7ad4a330433b43240302347ad17b4c24597267edcfc"
+},
+{
+"relative_path": "0066.jpg",
+"size_bytes": 1027640,
+"mtime_ns": 1553264242000000000,
+"sha256": "e6a49538743bdbd11fa6a8595f451de02f6b9b6581465268f78966eb3dbd320d"
+},
+{
+"relative_path": "cover.jpg",
+"size_bytes": 1079499,
+"mtime_ns": 1553264242000000000,
+"sha256": "3295cb7019e4525ce231bea4d0cb681d18df91326f0bcb6d69ed6dcd667ae3e5"
+}
+],
+"errors": []
+}

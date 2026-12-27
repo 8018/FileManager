@@ -1,0 +1,647 @@
+{
+"schema": "yangchenchen-candidate-manifest-v1",
+"workspace_id": "yangchenchen_20261220_173855",
+"record_id": "0761",
+"original_name": "杨晨晨-顾欣欣2015.07.25[104P_206M]",
+"original_path": "Z:\\写真\\Model\\杨晨晨\\杨晨晨-顾欣欣2015.07.25[104P_206M]",
+"hash_algorithm": "SHA-256",
+"chunk_bytes": 8388608,
+"started_at": "2026-12-20T23:23:28+08:00",
+"finished_at": "2026-12-20T23:23:31+08:00",
+"elapsed_seconds": 3.53,
+"file_count": 105,
+"total_bytes": 217635534,
+"files": [
+{
+"relative_path": "52mt.xyz-fync_0001.jpg",
+"size_bytes": 1648972,
+"mtime_ns": 1734520324236703900,
+"sha256": "694dbaf85b64804366b3b6d0f15782773c6ef5948e1c6e5c5b227faf8a1b1967"
+},
+{
+"relative_path": "52mt.xyz-fync_0002.jpg",
+"size_bytes": 1718417,
+"mtime_ns": 1734520324269718900,
+"sha256": "342d6f3bd830454c682aaec366ceb13793d36fecc5dbb7cd131a4655c668c9af"
+},
+{
+"relative_path": "52mt.xyz-fync_0003.jpg",
+"size_bytes": 1700077,
+"mtime_ns": 1734520324287725600,
+"sha256": "e23213af05740137d49a3172d96c78d2de233a5424f81fd5a1e01e6116db17bf"
+},
+{
+"relative_path": "52mt.xyz-fync_0004.jpg",
+"size_bytes": 1687480,
+"mtime_ns": 1734520324422936400,
+"sha256": "552068bfa00fef651d1732e1129b3f78e9c82be126633582c3a4ec236cbd6dfb"
+},
+{
+"relative_path": "52mt.xyz-fync_0005.jpg",
+"size_bytes": 1831391,
+"mtime_ns": 1734520324471568300,
+"sha256": "c93d831441e4ff86bf020f00c8aa3e3567b0154e4719bb8143651a0ad421b949"
+},
+{
+"relative_path": "52mt.xyz-fync_0006.jpg",
+"size_bytes": 1737381,
+"mtime_ns": 1734520324473571000,
+"sha256": "78ca2f0e0390f74f8d110ce6f09cc887eed45d910ce9a1563f867d0e166c1a6e"
+},
+{
+"relative_path": "52mt.xyz-fync_0007.jpg",
+"size_bytes": 2689787,
+"mtime_ns": 1734520324670427400,
+"sha256": "fc596242146a4dff37adfe7a46c6b613a159c7b68a24d8859aaf33df8c1eccbe"
+},
+{
+"relative_path": "52mt.xyz-fync_0008.jpg",
+"size_bytes": 2683306,
+"mtime_ns": 1734520324666427600,
+"sha256": "10eec9c5a8840ece013a960206a485fda6ae8b3732ac770322015791188296b2"
+},
+{
+"relative_path": "52mt.xyz-fync_0009.jpg",
+"size_bytes": 1695345,
+"mtime_ns": 1734520324495197000,
+"sha256": "0d75a8ec962178a04122f0aa7b67b400969e73362aa721c3094683d191fbf8fe"
+},
+{
+"relative_path": "52mt.xyz-fync_0010.jpg",
+"size_bytes": 1778383,
+"mtime_ns": 1734520324530716300,
+"sha256": "bdc197ceaaa17b3ee52eeeb563d18aacdf98e5c3d16ee47bb306baabf0df8a5a"
+},
+{
+"relative_path": "52mt.xyz-fync_0011.jpg",
+"size_bytes": 1788689,
+"mtime_ns": 1734520324500198100,
+"sha256": "3ba985f013d03bb5da623badeffcec6f79dddb01c4f7de6c9656e19c76adb763"
+},
+{
+"relative_path": "52mt.xyz-fync_0012.jpg",
+"size_bytes": 1866514,
+"mtime_ns": 1734520324656778400,
+"sha256": "7d86379ef79229e3753891b4ed48d0be5fa9248116ffa55e59509e42873c97e4"
+},
+{
+"relative_path": "52mt.xyz-fync_0013.jpg",
+"size_bytes": 1803929,
+"mtime_ns": 1734520324702194400,
+"sha256": "13df0691a98be285e9d87d5887308f80bf6a101bf52fc98ebdb9af1be57249a4"
+},
+{
+"relative_path": "52mt.xyz-fync_0014.jpg",
+"size_bytes": 2654531,
+"mtime_ns": 1734520324905680500,
+"sha256": "1a54bcababb501b495b5e0d926898627f364dd6883401dc5aec1b99f9b0a11cb"
+},
+{
+"relative_path": "52mt.xyz-fync_0015.jpg",
+"size_bytes": 2600798,
+"mtime_ns": 1734520324892172400,
+"sha256": "f448b38eb676ca424fe1b87ad7ed80b82c829bafdda46b6a960706202260d5b0"
+},
+{
+"relative_path": "52mt.xyz-fync_0016.jpg",
+"size_bytes": 1636127,
+"mtime_ns": 1734520324713703200,
+"sha256": "829e4564d1f795d0964455a1c458e72e1714d62cca7c2001895e9d70c0d958dc"
+},
+{
+"relative_path": "52mt.xyz-fync_0017.jpg",
+"size_bytes": 1605734,
+"mtime_ns": 1734520324727207200,
+"sha256": "8967f518782cd00ff5499f7f9f96e06c1567046cc57653420a90c2be9e70f6c7"
+},
+{
+"relative_path": "52mt.xyz-fync_0018.jpg",
+"size_bytes": 1578415,
+"mtime_ns": 1734520324894175000,
+"sha256": "01cf3d9806856a271fd53956407de244b0ea2fcd90690a4b982fad21c6b70d7b"
+},
+{
+"relative_path": "52mt.xyz-fync_0019.jpg",
+"size_bytes": 2786294,
+"mtime_ns": 1734520325100982600,
+"sha256": "bea4f9bd3fad535903a0935e7bca7e41182b4f996fcb6155d20a59d7e161e66f"
+},
+{
+"relative_path": "52mt.xyz-fync_0020.jpg",
+"size_bytes": 2514756,
+"mtime_ns": 1734520325107488100,
+"sha256": "1f654df752357b1c5ae804622b2840b18b2deffb5d256f7331172b06f69c45a2"
+},
+{
+"relative_path": "52mt.xyz-fync_0021.jpg",
+"size_bytes": 1616777,
+"mtime_ns": 1734520324931691300,
+"sha256": "cd9e7b5310974d0f42a835b87c4300e6fa839df986d2722ea48bd07f62238298"
+},
+{
+"relative_path": "52mt.xyz-fync_0022.jpg",
+"size_bytes": 1672306,
+"mtime_ns": 1734520324931691300,
+"sha256": "3e7bdaea055f41bc79a92f6f9a87edfa24995c2dcaf6d624ffbac9babe11d2fe"
+},
+{
+"relative_path": "52mt.xyz-fync_0023.jpg",
+"size_bytes": 2797287,
+"mtime_ns": 1734520325217959900,
+"sha256": "2f41e4219a2db7068b0184d38ee0a376ab3f532841c55d399bbafe39f0a272c3"
+},
+{
+"relative_path": "52mt.xyz-fync_0024.jpg",
+"size_bytes": 1695100,
+"mtime_ns": 1734520325154806800,
+"sha256": "716d36584ac0537872caeb0487378d219e335ad69a2513016d91f363fc6b88cc"
+},
+{
+"relative_path": "52mt.xyz-fync_0025.jpg",
+"size_bytes": 1632364,
+"mtime_ns": 1734520325151508300,
+"sha256": "ccef4f32d4797ca1665ffd51a066eca1f9e54227393ec86032db7b0379b908ae"
+},
+{
+"relative_path": "52mt.xyz-fync_0026.jpg",
+"size_bytes": 1552206,
+"mtime_ns": 1734520325170437500,
+"sha256": "30ad91fcfa316b52458d0283915a0d9d56ab36f6e62b1bed4c9db13c7834a907"
+},
+{
+"relative_path": "52mt.xyz-fync_0027.jpg",
+"size_bytes": 1543350,
+"mtime_ns": 1734520325156806600,
+"sha256": "44aa93b81b1c3fdb8773ed2ac714a7a38f965160bbb7b6f4ae3011362f859370"
+},
+{
+"relative_path": "52mt.xyz-fync_0028.jpg",
+"size_bytes": 1764964,
+"mtime_ns": 1734520325187448400,
+"sha256": "d3be9c116e5649e67a7f63b61d367dbd61e61ff049f213aaf77cdb3558e41afb"
+},
+{
+"relative_path": "52mt.xyz-fync_0029.jpg",
+"size_bytes": 1352984,
+"mtime_ns": 1734520325366675600,
+"sha256": "53337eb7caddd13a8c8d4aa5cf46d76baf57696d0edd2779836dfbe5aeebb1c2"
+},
+{
+"relative_path": "52mt.xyz-fync_0030.jpg",
+"size_bytes": 1591750,
+"mtime_ns": 1734520325374179500,
+"sha256": "b5138bdf25ee26e280c136b0ee6731701559ff337ef5bdfe23468046138a62ab"
+},
+{
+"relative_path": "52mt.xyz-fync_0031.jpg",
+"size_bytes": 1363950,
+"mtime_ns": 1734520325387682000,
+"sha256": "c74ce0675daf90a8facf43b147f5faf8a6d5a62f4e6167e974ca3ed5fb276516"
+},
+{
+"relative_path": "52mt.xyz-fync_0032.jpg",
+"size_bytes": 1482695,
+"mtime_ns": 1734520325389682500,
+"sha256": "0a914b29caa04c4ca696d680a0f53172f0e18fee2d80b7e566263c2b63f55706"
+},
+{
+"relative_path": "52mt.xyz-fync_0033.jpg",
+"size_bytes": 1492589,
+"mtime_ns": 1734520325395185300,
+"sha256": "28d0f8f18aa3902a127e0fca30e52984a4361928c938dd71879ca8f42523ed2a"
+},
+{
+"relative_path": "52mt.xyz-fync_0034.jpg",
+"size_bytes": 1457720,
+"mtime_ns": 1734520325397185300,
+"sha256": "21e2380df3a17a126419c30972fa59f886f33189a71a0ff7fdc64424924d9603"
+},
+{
+"relative_path": "52mt.xyz-fync_0035.jpg",
+"size_bytes": 1434479,
+"mtime_ns": 1734520325393185500,
+"sha256": "ec6d06b4a7b925beb59b48a6e3f99ff1c9ffa6df6a3e9c6617559923d9b233d6"
+},
+{
+"relative_path": "52mt.xyz-fync_0036.jpg",
+"size_bytes": 1352149,
+"mtime_ns": 1734520325415193700,
+"sha256": "9d3f51ba7b874324bb5eaa8b2297977e55bb24af8be39eec4ba40a91f5f968e3"
+},
+{
+"relative_path": "52mt.xyz-fync_0037.jpg",
+"size_bytes": 1333880,
+"mtime_ns": 1734520325615960200,
+"sha256": "2ffcd927c00c2d9e9d2cd23e72eeb68c632d05798a5d7d5af3df98c37de14fc9"
+},
+{
+"relative_path": "52mt.xyz-fync_0038.jpg",
+"size_bytes": 1611287,
+"mtime_ns": 1734520325611956200,
+"sha256": "cd3019f38e608ceae5eb1e2a85cc786374e851cc5710f27e84b4ed3cc4a17017"
+},
+{
+"relative_path": "52mt.xyz-fync_0039.jpg",
+"size_bytes": 1503622,
+"mtime_ns": 1734520325604454400,
+"sha256": "5cbfe3bc93ad9263d9daac5089a87627f2ebfa3b70bb5a74f7d238cd72732a7e"
+},
+{
+"relative_path": "52mt.xyz-fync_0040.jpg",
+"size_bytes": 1432415,
+"mtime_ns": 1734520325608455600,
+"sha256": "6a0141ecb21a7d9dad939af049a762e96a4fc79c1a3ba023e574d0e3e465c518"
+},
+{
+"relative_path": "52mt.xyz-fync_0041.jpg",
+"size_bytes": 2897089,
+"mtime_ns": 1734520325780130400,
+"sha256": "bb2d3262f682ae02bdeba0013c3eee4cc78e19942387ef4aba8203d7dd6d19fe"
+},
+{
+"relative_path": "52mt.xyz-fync_0042.jpg",
+"size_bytes": 1980782,
+"mtime_ns": 1734520325692060200,
+"sha256": "7939d11860e3ab75b1422ff5aa942744dcd818f401ac2d54a5a51b5d8bc9c3cd"
+},
+{
+"relative_path": "52mt.xyz-fync_0043.jpg",
+"size_bytes": 2579655,
+"mtime_ns": 1734520325655545200,
+"sha256": "8ac9e1667bc5309b02cc45e38ccad3b76988eea249020b790be5a5ed49670f20"
+},
+{
+"relative_path": "52mt.xyz-fync_0044.jpg",
+"size_bytes": 2168645,
+"mtime_ns": 1734520325724110100,
+"sha256": "608ee2533ee15844b74d5dc45f41f6593bafad43f549c09fca1d5634680cdd0f"
+},
+{
+"relative_path": "52mt.xyz-fync_0045.jpg",
+"size_bytes": 2585536,
+"mtime_ns": 1734520326051683300,
+"sha256": "21bd4e2a2fc6d2ba977309a2049402a3276697763ce2de1b42aa8b5e84364944"
+},
+{
+"relative_path": "52mt.xyz-fync_0046.jpg",
+"size_bytes": 2335580,
+"mtime_ns": 1734520326045182500,
+"sha256": "5177968f2388a5c9bed50aa6e0d0b237282e185e66e6ae3e2dffbac313575726"
+},
+{
+"relative_path": "52mt.xyz-fync_0047.jpg",
+"size_bytes": 2597768,
+"mtime_ns": 1734520326134989100,
+"sha256": "ed5023d25aaf1b4a4ddecf70c12fc7013f26aaff7dbf8840303609f246c3394c"
+},
+{
+"relative_path": "52mt.xyz-fync_0048.jpg",
+"size_bytes": 2532956,
+"mtime_ns": 1734520326098971200,
+"sha256": "913e17a949e58fe1ca2a239466fe02186b44c251c68e3c85634d5e1731670cc8"
+},
+{
+"relative_path": "52mt.xyz-fync_0049.jpg",
+"size_bytes": 2252570,
+"mtime_ns": 1734520326095971400,
+"sha256": "e81048170202987a2405eaadebf844e75c016d96d9a2cf18c10f52310e8859fc"
+},
+{
+"relative_path": "52mt.xyz-fync_0050.jpg",
+"size_bytes": 2099319,
+"mtime_ns": 1734520326130485700,
+"sha256": "87d810562663c1d927bc7f31f87957ff688fff4d0d2e14602a9baac7fdd5b831"
+},
+{
+"relative_path": "52mt.xyz-fync_0051.jpg",
+"size_bytes": 1862503,
+"mtime_ns": 1734520326123484300,
+"sha256": "63bcc53ac0411ff39f76d33604022c74f493bc1787127346fdc1aba646f15077"
+},
+{
+"relative_path": "52mt.xyz-fync_0052.jpg",
+"size_bytes": 1486962,
+"mtime_ns": 1734520326076961300,
+"sha256": "7502781f5515608ade3ef312c586c0f587609ee6893cedebd3d05c3629a68a6d"
+},
+{
+"relative_path": "52mt.xyz-fync_0053.jpg",
+"size_bytes": 2474684,
+"mtime_ns": 1734520326504664600,
+"sha256": "a6f8b5a4951275ea227157bdc398e7db55c35c71ae20c88ab22cd1a73b411917"
+},
+{
+"relative_path": "52mt.xyz-fync_0054.jpg",
+"size_bytes": 1407269,
+"mtime_ns": 1734520326365792900,
+"sha256": "b2e147b49759ae445b902e6f85e07ac68959b06f665dea62ac1b2496e7b87b5b"
+},
+{
+"relative_path": "52mt.xyz-fync_0055.jpg",
+"size_bytes": 2764088,
+"mtime_ns": 1734520326580707600,
+"sha256": "b0f164bc6d1b1b6fefadb27a5e3eafbd72c0c6cd14622b8d664790625a8f222f"
+},
+{
+"relative_path": "52mt.xyz-fync_0056.jpg",
+"size_bytes": 2632176,
+"mtime_ns": 1734520326602842700,
+"sha256": "0d2aa7df3129ee8cf648ddaf4043937b6a71c7e239c580bf9e673c606188d6c4"
+},
+{
+"relative_path": "52mt.xyz-fync_0057.jpg",
+"size_bytes": 1338984,
+"mtime_ns": 1734520326356289400,
+"sha256": "fa03fd0320347a3dfdd4657cddd897e44d914df30f8fccb453cef430ea3f7c68"
+},
+{
+"relative_path": "52mt.xyz-fync_0058.jpg",
+"size_bytes": 1324621,
+"mtime_ns": 1734520326375804800,
+"sha256": "5f67f38c4a20952f557875ee293d100466f52a87766ab206c24a9c7803ac05e5"
+},
+{
+"relative_path": "52mt.xyz-fync_0059.jpg",
+"size_bytes": 2187046,
+"mtime_ns": 1734520326560193600,
+"sha256": "165b454d61c276820be3b55564ae1b8f04f63c5331dc7e18777984ee9792c184"
+},
+{
+"relative_path": "52mt.xyz-fync_0060.jpg",
+"size_bytes": 1488375,
+"mtime_ns": 1734520326400818000,
+"sha256": "ffd281c08801da6fa48a7d04f4960926ee0173497336c41381acfdcba7779c1d"
+},
+{
+"relative_path": "52mt.xyz-fync_0061.jpg",
+"size_bytes": 2325345,
+"mtime_ns": 1734520326805332200,
+"sha256": "a89a94df6704e313e23e8937904412702024fdb7d975e844948bd7929b0c4da6"
+},
+{
+"relative_path": "52mt.xyz-fync_0062.jpg",
+"size_bytes": 1696397,
+"mtime_ns": 1734520326618250200,
+"sha256": "2b8fecb84269e75983ff26f441ef569c6edb311d7742fa1014b820c816885afb"
+},
+{
+"relative_path": "52mt.xyz-fync_0063.jpg",
+"size_bytes": 1677776,
+"mtime_ns": 1734520326613248200,
+"sha256": "d5c2a195576e17661046c473ce48dd304de433595e6a73b0fe35d3ef903715b1"
+},
+{
+"relative_path": "52mt.xyz-fync_0064.jpg",
+"size_bytes": 1588207,
+"mtime_ns": 1734520326620249700,
+"sha256": "a1fbd2552578cb7afedb5b50f09b71644ee47bd1bc9a9ee932a3ae39d1fcc3b5"
+},
+{
+"relative_path": "52mt.xyz-fync_0065.jpg",
+"size_bytes": 1732141,
+"mtime_ns": 1734520326768555400,
+"sha256": "bbab8c8ce192b53c3dccd5159ed018cb912e13ad93a513cff5a09a5ff2d7d997"
+},
+{
+"relative_path": "52mt.xyz-fync_0066.jpg",
+"size_bytes": 1747305,
+"mtime_ns": 1734520326823340000,
+"sha256": "f1a60d4a572678ce891cda769124479fda6b6a51e30ca8ce207e92420c52a7e4"
+},
+{
+"relative_path": "52mt.xyz-fync_0067.jpg",
+"size_bytes": 1771178,
+"mtime_ns": 1734520326834845500,
+"sha256": "a42e6a60aa74ff6f38263d248e18efb814be1896ae199c581658e2a9d35621c4"
+},
+{
+"relative_path": "52mt.xyz-fync_0068.jpg",
+"size_bytes": 1740098,
+"mtime_ns": 1734520326838845500,
+"sha256": "10235e66aeb766dc7a9a38b44eb086247a0db27a1a3241483631838e052d8b4f"
+},
+{
+"relative_path": "52mt.xyz-fync_0069.jpg",
+"size_bytes": 2060865,
+"mtime_ns": 1734520326968887100,
+"sha256": "9f464d3b7f1d55d3abd77a158115e100520e5baec8e6e89dd23d472d7b079140"
+},
+{
+"relative_path": "52mt.xyz-fync_0070.jpg",
+"size_bytes": 1395433,
+"mtime_ns": 1734520326843046200,
+"sha256": "895383fc817b6a31a389976e1882136dee0d9f9015d0910fc1b3b08a62ce6fd9"
+},
+{
+"relative_path": "52mt.xyz-fync_0071.jpg",
+"size_bytes": 1497241,
+"mtime_ns": 1734520326898850100,
+"sha256": "eaa3d71b48ff58c204d3e5de0a3871f06f9c9043c55ad333604cc7168492648c"
+},
+{
+"relative_path": "52mt.xyz-fync_0072.jpg",
+"size_bytes": 1645320,
+"mtime_ns": 1734520327054381900,
+"sha256": "69a4c6a7734b041b70bfd0b279f2e9dd531e592c62b421fe6ebe4a5090fcdf64"
+},
+{
+"relative_path": "52mt.xyz-fync_0073.jpg",
+"size_bytes": 2104499,
+"mtime_ns": 1734520327174446000,
+"sha256": "71d07f7864b9291e7429b587b350f1901cb0a5a37d9072ea732101a18610b57a"
+},
+{
+"relative_path": "52mt.xyz-fync_0074.jpg",
+"size_bytes": 1679752,
+"mtime_ns": 1734520327105410100,
+"sha256": "6dcec5527ce26d0fc6826264d5e11eec2d15d413cc57599a68ba74b7426e5836"
+},
+{
+"relative_path": "52mt.xyz-fync_0075.jpg",
+"size_bytes": 2550354,
+"mtime_ns": 1734520327255479600,
+"sha256": "3e8c33128ac831c46f0005ff058ae4dcf0738ce8a4d8f846f45a31b93a65cee1"
+},
+{
+"relative_path": "52mt.xyz-fync_0076.jpg",
+"size_bytes": 1469037,
+"mtime_ns": 1734520327087401900,
+"sha256": "2cbe9c31ec3bfb20c815e9d11c9f1eda209e1902f48ea406218640c8469d1ead"
+},
+{
+"relative_path": "52mt.xyz-fync_0077.jpg",
+"size_bytes": 1386609,
+"mtime_ns": 1734520327078896600,
+"sha256": "d0a68bb29acc36ffeb1a2b8fac93a99cb07e20b3785ea92e768214e8f7a3b913"
+},
+{
+"relative_path": "52mt.xyz-fync_0078.jpg",
+"size_bytes": 2122608,
+"mtime_ns": 1734520327244975100,
+"sha256": "e6ecc64e9c32f793adbbee8f825f762776c7347b7657ad522b8c7b96ee313193"
+},
+{
+"relative_path": "52mt.xyz-fync_0079.jpg",
+"size_bytes": 2238209,
+"mtime_ns": 1734520327369992300,
+"sha256": "9595963833fa5772be08cb1fa3742b20f1221474cb98ce6e91ef3f7360bf657c"
+},
+{
+"relative_path": "52mt.xyz-fync_0080.jpg",
+"size_bytes": 1488383,
+"mtime_ns": 1734520327298954000,
+"sha256": "b4be65a1f814461712a1f5ec8f2bca385687ada1e80079c5091e24a2e608c8b8"
+},
+{
+"relative_path": "52mt.xyz-fync_0081.jpg",
+"size_bytes": 2360449,
+"mtime_ns": 1734520327469119200,
+"sha256": "4c3aac431d027bc5acc2bb065f037d7ba853debaa624377054374cfefe72034b"
+},
+{
+"relative_path": "52mt.xyz-fync_0082.jpg",
+"size_bytes": 1534900,
+"mtime_ns": 1734520327353984600,
+"sha256": "de525e2ec5671267d0f1343f1235df7c6633f4a95df53fa3312e8135a10f85db"
+},
+{
+"relative_path": "52mt.xyz-fync_0083.jpg",
+"size_bytes": 2289497,
+"mtime_ns": 1734520327471621300,
+"sha256": "a90853d27f5ae343b1ad4d6f19a86703cb611a3e8946a0deb207d1db5314e5bb"
+},
+{
+"relative_path": "52mt.xyz-fync_0084.jpg",
+"size_bytes": 2307192,
+"mtime_ns": 1734520327577989600,
+"sha256": "e5fd0bbe8831b6f016dc21a388a1ea3a3e34f78f2348d16db6a1db00fcb66282"
+},
+{
+"relative_path": "52mt.xyz-fync_0085.jpg",
+"size_bytes": 2382689,
+"mtime_ns": 1734520327653992400,
+"sha256": "a8b98986b0409c18bc0ca8ec81f1b5416291191697586965d240903bb5c02882"
+},
+{
+"relative_path": "52mt.xyz-fync_0086.jpg",
+"size_bytes": 2898086,
+"mtime_ns": 1734520327676507600,
+"sha256": "910fab260cbfd4e0607d70b6f9a947e1af4eef3ffadf7bdfeb1221a5e158f26f"
+},
+{
+"relative_path": "52mt.xyz-fync_0087.jpg",
+"size_bytes": 2845032,
+"mtime_ns": 1734520327696517300,
+"sha256": "19977463c4d3b4e968d4aac9a864f9ae8cd598f950e3ff8de4d1d9ae9ba3d59d"
+},
+{
+"relative_path": "52mt.xyz-fync_0088.jpg",
+"size_bytes": 1605749,
+"mtime_ns": 1734520327561978200,
+"sha256": "d3a299bc530aa84088d146722c0049cdb2430ce5895296e951f747efc3688830"
+},
+{
+"relative_path": "52mt.xyz-fync_0089.jpg",
+"size_bytes": 2358591,
+"mtime_ns": 1734520327763813100,
+"sha256": "a96f68e918b27fb73759c12383f10370de02956106c713eaa7a09f5fe3c8c091"
+},
+{
+"relative_path": "52mt.xyz-fync_0090.jpg",
+"size_bytes": 2970362,
+"mtime_ns": 1734520327938536900,
+"sha256": "4dc22f370cc05f1201cffe0de6314da639886c0692cb83a87247f8ddcede3d6f"
+},
+{
+"relative_path": "52mt.xyz-fync_0091.jpg",
+"size_bytes": 2386565,
+"mtime_ns": 1734520327879928500,
+"sha256": "cafc91d2fe4d56e8afa55cbfab3f32bcfb9e5eb21be421d5b80a5bbb421f9514"
+},
+{
+"relative_path": "52mt.xyz-fync_0092.jpg",
+"size_bytes": 2499112,
+"mtime_ns": 1734520328000749700,
+"sha256": "b96b07adfa7dfc735a420d0059b330caf9e939222972bd0582040488ae842e17"
+},
+{
+"relative_path": "52mt.xyz-fync_0093.jpg",
+"size_bytes": 1541130,
+"mtime_ns": 1734520327823903600,
+"sha256": "a09c8a474e9280e7c59066e99ff9fb3312ecd8e1032ac4ff4820efabc85083a3"
+},
+{
+"relative_path": "52mt.xyz-fync_0094..jpg",
+"size_bytes": 1263204,
+"mtime_ns": 1734574277470204300,
+"sha256": "87453af53e6a1a9c07171e8a48fb6bb30a903d77ce5cbd535fefdf419235dd3b"
+},
+{
+"relative_path": "52mt.xyz-fync_0094.jpg",
+"size_bytes": 2467886,
+"mtime_ns": 1734520328058440700,
+"sha256": "92031ccf810b81b82b557410a65e260e647acc6baa28dcf923107aabec058ef2"
+},
+{
+"relative_path": "52mt.xyz-fync_0095.jpg",
+"size_bytes": 2689580,
+"mtime_ns": 1734520327974059100,
+"sha256": "c41bedbfc5626338ab1c66bf807a0ab78b6c1415aa82cfe5ebd8b40d4bb1fd90"
+},
+{
+"relative_path": "52mt.xyz-fync_0096.jpg",
+"size_bytes": 2628411,
+"mtime_ns": 1734520327983562600,
+"sha256": "0cd760ee3a85e83191ab69ef1c4b989b5f6efdbdf6131d0e60a8c421b39ad07a"
+},
+{
+"relative_path": "52mt.xyz-fync_0097.jpg",
+"size_bytes": 3874468,
+"mtime_ns": 1734520328169784900,
+"sha256": "c08f90269932876027bc7d2b59f7db6c0b4476a6a059905af0196fe0fe7b4261"
+},
+{
+"relative_path": "52mt.xyz-fync_0098.jpg",
+"size_bytes": 4130389,
+"mtime_ns": 1734520328265479900,
+"sha256": "25672b41c399dc9282299a87e3a5c5d25c4d00ba71663f0dbff4a990c164ed16"
+},
+{
+"relative_path": "52mt.xyz-fync_0099.jpg",
+"size_bytes": 4406760,
+"mtime_ns": 1734520328317514500,
+"sha256": "d406d0a80b781963fdd4394370c24d14254066056cf50f42cf5be83c6de60b94"
+},
+{
+"relative_path": "52mt.xyz-fync_0100.jpg",
+"size_bytes": 4122400,
+"mtime_ns": 1734520328364287100,
+"sha256": "70e11f89e5b630139778c389a836ca75ebac3163deb932364e3d893769186c5f"
+},
+{
+"relative_path": "52mt.xyz-fync_0101.jpg",
+"size_bytes": 4006687,
+"mtime_ns": 1734520328386807500,
+"sha256": "800e9f2a941f9a6b54db7210a9f3bbe8b96874f356f98a35dc7153cce3544ca6"
+},
+{
+"relative_path": "52mt.xyz-fync_0102.jpg",
+"size_bytes": 2604648,
+"mtime_ns": 1734520328238964900,
+"sha256": "687fec1be98e62c0cead23d16a1c10e22d225a2d3fb02c3c574ef13fd1196b0b"
+},
+{
+"relative_path": "52mt.xyz-fync_0103.jpg",
+"size_bytes": 2625578,
+"mtime_ns": 1734520328257975900,
+"sha256": "4dea9cd4ca8f094e0c932add624274a98ad27ea493bd303d68978c06dea929fd"
+},
+{
+"relative_path": "52mt.xyz-fync_0104.jpg",
+"size_bytes": 2232604,
+"mtime_ns": 1734520328280490700,
+"sha256": "20e8f3cfebcb3edc1a89bda11f43f5e23cf5532777e9dd87318197e977df19bb"
+}
+],
+"errors": []
+}

@@ -1,0 +1,527 @@
+{
+"schema": "yangchenchen-candidate-manifest-v1",
+"workspace_id": "yangchenchen_20261220_173855",
+"record_id": "0700",
+"original_name": "[XiaoYu语画界] 2023.08.11 VOL.1090 杨晨晨[83+1P-240MB]",
+"original_path": "Z:\\写真\\Model\\杨晨晨\\[XiaoYu语画界] 2023.08.11 VOL.1090 杨晨晨[83+1P-240MB]",
+"hash_algorithm": "SHA-256",
+"chunk_bytes": 8388608,
+"started_at": "2026-12-20T18:01:03+08:00",
+"finished_at": "2026-12-20T18:01:05+08:00",
+"elapsed_seconds": 2.47,
+"file_count": 85,
+"total_bytes": 252049813,
+"files": [
+{
+"relative_path": "Cover.jpg",
+"size_bytes": 305938,
+"mtime_ns": 1694859913000000000,
+"sha256": "3f6b47bdf1cd3c1fe471c2eb8412753434dde53ec3fbc167a5753ee9edd44303"
+},
+{
+"relative_path": "boyhome.top-001.jpg",
+"size_bytes": 2912776,
+"mtime_ns": 1694859913000000000,
+"sha256": "d2d44abe6b6ce7aaa5be2b58fbd2c781f16d0d1569bcc52084d3634803d0f049"
+},
+{
+"relative_path": "boyhome.top-002.jpg",
+"size_bytes": 2788214,
+"mtime_ns": 1694859913000000000,
+"sha256": "ae793301ab4e925040a65d25824c6f3a38e97b305d5d5352e5074c37194c4aa3"
+},
+{
+"relative_path": "boyhome.top-003.jpg",
+"size_bytes": 2998340,
+"mtime_ns": 1694859913000000000,
+"sha256": "c5de60ca24b7417ed4d8d0d046a6420c6f6a94b31c591db4bfd48228e6194dd5"
+},
+{
+"relative_path": "boyhome.top-004.jpg",
+"size_bytes": 3192757,
+"mtime_ns": 1694859913000000000,
+"sha256": "8dd267f76b2cb7eb0f8fb907b01ff052083992cd6651a91ae7f9d8f22206dc4b"
+},
+{
+"relative_path": "boyhome.top-005.jpg",
+"size_bytes": 2669876,
+"mtime_ns": 1694859913000000000,
+"sha256": "95a128d6c568bc8df4af3bf5199265651c06508cc0fff0e157d0ba857df09c0e"
+},
+{
+"relative_path": "boyhome.top-006.jpg",
+"size_bytes": 2598672,
+"mtime_ns": 1694859913000000000,
+"sha256": "43ec59ae82295946d1d0dc1ba0336b7536b234cc797534d692e425f3f29df498"
+},
+{
+"relative_path": "boyhome.top-007.jpg",
+"size_bytes": 2767707,
+"mtime_ns": 1694859913000000000,
+"sha256": "c1c7c4e992288f9c2614879a9c6452df64e7e2aeb50545cb097ac4ed4996a294"
+},
+{
+"relative_path": "boyhome.top-008.jpg",
+"size_bytes": 2830760,
+"mtime_ns": 1694859913000000000,
+"sha256": "107f84b10deb4194afd957963dad476b52784be5c1f4ad64d51f946fdcb190ea"
+},
+{
+"relative_path": "boyhome.top-009.jpg",
+"size_bytes": 2900056,
+"mtime_ns": 1694859913000000000,
+"sha256": "23d5f48e14e92b2ec019c41cf6dab74537957fea98e3b7d436db1350ea968fb3"
+},
+{
+"relative_path": "boyhome.top-010.jpg",
+"size_bytes": 2369466,
+"mtime_ns": 1694859913000000000,
+"sha256": "d3439b149de914fc7a85dbc5a9d4d6bfd3cab114c695594cac5f82fd3edb97c8"
+},
+{
+"relative_path": "boyhome.top-011.jpg",
+"size_bytes": 2974844,
+"mtime_ns": 1694859913000000000,
+"sha256": "a55f1764c234c2b1da1c06b9ee5b227c75f1a3196a0ed0ef82b0f55df07bec70"
+},
+{
+"relative_path": "boyhome.top-012.jpg",
+"size_bytes": 2491966,
+"mtime_ns": 1694859913000000000,
+"sha256": "40f381443aefc5bb09d96a283fb4819a5812d10c0af0833c4ba86d07346516c9"
+},
+{
+"relative_path": "boyhome.top-013.jpg",
+"size_bytes": 2376725,
+"mtime_ns": 1694859913000000000,
+"sha256": "48fe73a53be6b9a00b5139d59bafd2c4740a5c449ad0319240fb1e624c061f8a"
+},
+{
+"relative_path": "boyhome.top-014.jpg",
+"size_bytes": 2367875,
+"mtime_ns": 1694859913000000000,
+"sha256": "42e50a781930d1c2211b1884d9d4c93b85a48c09b635a57f5a1d9d1bcebc7d1e"
+},
+{
+"relative_path": "boyhome.top-015.jpg",
+"size_bytes": 2348820,
+"mtime_ns": 1694859913000000000,
+"sha256": "0e976a0fc211facf31a58fe2f335314bbf58a0d03f87932b6ac9af0065a809b6"
+},
+{
+"relative_path": "boyhome.top-016.jpg",
+"size_bytes": 2328789,
+"mtime_ns": 1694859913000000000,
+"sha256": "b8c3da9fefe5611b7533aec5118df73561604f393a26839223192dba53987836"
+},
+{
+"relative_path": "boyhome.top-017.jpg",
+"size_bytes": 3060131,
+"mtime_ns": 1694859913000000000,
+"sha256": "96f5095f364407a09c6f02205aba43b873d5594f0a3be3ace70f7520baf2ab1f"
+},
+{
+"relative_path": "boyhome.top-018.jpg",
+"size_bytes": 3249666,
+"mtime_ns": 1694859913000000000,
+"sha256": "39c186eb9fbc7b2d73f1ffe4c6a3d6da181f6df6a93cdfdd43f504396daafcc6"
+},
+{
+"relative_path": "boyhome.top-019.jpg",
+"size_bytes": 3235170,
+"mtime_ns": 1694859913000000000,
+"sha256": "cfb2d9fde0366690c29a18027b61fa5ad215a3e3eac4223366bbbb8abafce36d"
+},
+{
+"relative_path": "boyhome.top-020.jpg",
+"size_bytes": 3257311,
+"mtime_ns": 1694859913000000000,
+"sha256": "1a5f85599dcaffb827d9b930baf50c7bf0744102120485d66a1746f01687cc4b"
+},
+{
+"relative_path": "boyhome.top-021.jpg",
+"size_bytes": 3136507,
+"mtime_ns": 1694859913000000000,
+"sha256": "d7255f3eac4212df9d019153ce49a23ccb83b00084001faafe0ff8ef26158fb3"
+},
+{
+"relative_path": "boyhome.top-022.jpg",
+"size_bytes": 3270334,
+"mtime_ns": 1694859913000000000,
+"sha256": "849e828c127ce23abeeb1774bacd7e24d161f205ae16096a825e7f6d38a63691"
+},
+{
+"relative_path": "boyhome.top-023.jpg",
+"size_bytes": 2857279,
+"mtime_ns": 1694859913000000000,
+"sha256": "47502f291630780bd2e41f1a67d68b4cf4ec94bab6097c0cc240621a50398aa4"
+},
+{
+"relative_path": "boyhome.top-024.jpg",
+"size_bytes": 2502622,
+"mtime_ns": 1694859913000000000,
+"sha256": "8fe641815ab153bff01192c6bb07d36173d91665b1fd42f3cf12fbf5128e6f14"
+},
+{
+"relative_path": "boyhome.top-025.jpg",
+"size_bytes": 2783372,
+"mtime_ns": 1694859913000000000,
+"sha256": "c866a0a1372376c88451a021bb0d7de6fbbb1edac2756c085c981382e783ae51"
+},
+{
+"relative_path": "boyhome.top-026.jpg",
+"size_bytes": 2323563,
+"mtime_ns": 1694859913000000000,
+"sha256": "59b734c61e37e5a18796b79a398ee2458d65ec37c23f27b315959d00ebead85d"
+},
+{
+"relative_path": "boyhome.top-027.jpg",
+"size_bytes": 3380366,
+"mtime_ns": 1694859913000000000,
+"sha256": "805eaadcdcbb7486e7fddd1a31bb22b80e9808579fa2af20df85901075b8c4c3"
+},
+{
+"relative_path": "boyhome.top-028.jpg",
+"size_bytes": 2794126,
+"mtime_ns": 1694859913000000000,
+"sha256": "c723be6d02c386aa9477d8dfa6142c443ff9d3de55887313d025d4af6ee79654"
+},
+{
+"relative_path": "boyhome.top-029.jpg",
+"size_bytes": 2821962,
+"mtime_ns": 1694859913000000000,
+"sha256": "bd7b9d71f95180a92c14fe6c8017067d95e84be64bcdae1a1dcaf6e5866310fb"
+},
+{
+"relative_path": "boyhome.top-030.jpg",
+"size_bytes": 3374787,
+"mtime_ns": 1694859913000000000,
+"sha256": "3629b12d4e64b5320c1145eed714932b53b913143beee7384cda6aa5d70d18a8"
+},
+{
+"relative_path": "boyhome.top-031.jpg",
+"size_bytes": 2748473,
+"mtime_ns": 1694859913000000000,
+"sha256": "19e868076893ce310406b10769f009bbaf891ccf4627c42b1a617f6134653875"
+},
+{
+"relative_path": "boyhome.top-032.jpg",
+"size_bytes": 2743284,
+"mtime_ns": 1694859913000000000,
+"sha256": "556e6b071d9d5256e89ecacd957d5568cb2338bcf28d3091348bac351c442931"
+},
+{
+"relative_path": "boyhome.top-033.jpg",
+"size_bytes": 2780733,
+"mtime_ns": 1694859913000000000,
+"sha256": "6cd5ff5e1149f0c74b25800f8c15622eca888a712f59749f53c703a9557359e2"
+},
+{
+"relative_path": "boyhome.top-034.jpg",
+"size_bytes": 2899302,
+"mtime_ns": 1694859913000000000,
+"sha256": "3ecce96fb3e457a290684c2ff79117e8c5c6b6a9035a20df4849ac900fabf52e"
+},
+{
+"relative_path": "boyhome.top-035.jpg",
+"size_bytes": 2907420,
+"mtime_ns": 1694859913000000000,
+"sha256": "1f0005294d3a410b5b59cfda471266561337b6a69f01036cc043677de7861d7f"
+},
+{
+"relative_path": "boyhome.top-036.jpg",
+"size_bytes": 3166045,
+"mtime_ns": 1694859913000000000,
+"sha256": "2336b6046cabecfc0aa67645e9422d8e5501a555ae760fc6e05e943de0cb1ddc"
+},
+{
+"relative_path": "boyhome.top-037.jpg",
+"size_bytes": 3008228,
+"mtime_ns": 1694859913000000000,
+"sha256": "bf163f76bf790c32963676bdf721c7cefaec169cb9bd086df4db42a68cb41c36"
+},
+{
+"relative_path": "boyhome.top-038.jpg",
+"size_bytes": 3196870,
+"mtime_ns": 1694859913000000000,
+"sha256": "a732e0ba40f8f493fb3badcb1b8e767389213e256a27749fdd3afa1f9fc0f4f3"
+},
+{
+"relative_path": "boyhome.top-039.jpg",
+"size_bytes": 3769649,
+"mtime_ns": 1694859913000000000,
+"sha256": "8d365122e4f5e6c9154eaf32c23faf4848e6ed7b412af91a25877df23b3e7c9e"
+},
+{
+"relative_path": "boyhome.top-040.jpg",
+"size_bytes": 4016118,
+"mtime_ns": 1694859913000000000,
+"sha256": "afdf1ede73f1785ec5ed1923036f885ca9be90373bbfaed388e633f626d28f4c"
+},
+{
+"relative_path": "boyhome.top-041.jpg",
+"size_bytes": 3739184,
+"mtime_ns": 1694859913000000000,
+"sha256": "457bbad1901b4ab2748516d061d15d931ea08b3aa1f809ffc0a3d6b0c0279a35"
+},
+{
+"relative_path": "boyhome.top-042.jpg",
+"size_bytes": 4096608,
+"mtime_ns": 1694859913000000000,
+"sha256": "0ca53e9ea961a5e47db27da43c0b2501f64e28059a4442fb33fb98cf44b703a6"
+},
+{
+"relative_path": "boyhome.top-043.jpg",
+"size_bytes": 5132431,
+"mtime_ns": 1694859913000000000,
+"sha256": "b57daa9fc2c741204b32aeeffc03d4a5a4128c15a4d5723d4aa525336d1e87c7"
+},
+{
+"relative_path": "boyhome.top-044.jpg",
+"size_bytes": 4043303,
+"mtime_ns": 1694859913000000000,
+"sha256": "34d9bf29e6d75e3523b5742abe142dc92c2732873913e60ac19c73f71cd85b68"
+},
+{
+"relative_path": "boyhome.top-045.jpg",
+"size_bytes": 3210084,
+"mtime_ns": 1694859913000000000,
+"sha256": "10dda2b2f1ada295bd8aa4daa2ed6e86e714a295856a5e959c8eb9019f7c4680"
+},
+{
+"relative_path": "boyhome.top-046.jpg",
+"size_bytes": 3313389,
+"mtime_ns": 1694859913000000000,
+"sha256": "e232d4377dab80a1a02363339ac3a14b1388138230fe36a31e84b01ce87b9f9d"
+},
+{
+"relative_path": "boyhome.top-047.jpg",
+"size_bytes": 3301293,
+"mtime_ns": 1694859913000000000,
+"sha256": "def146eeae256dcd402be2a5d37815dbb10a158c04e3bd71f317dba3d133b4c4"
+},
+{
+"relative_path": "boyhome.top-048.jpg",
+"size_bytes": 2591167,
+"mtime_ns": 1694859913000000000,
+"sha256": "ae615dac1fffbfa7c89088be1aef7dddd679c75ec8019b534bffe096b1c29832"
+},
+{
+"relative_path": "boyhome.top-049.jpg",
+"size_bytes": 3267585,
+"mtime_ns": 1694859913000000000,
+"sha256": "253028db52f5cd473b8ddb049fe6800368a1abe18340e3155d5db0c843171122"
+},
+{
+"relative_path": "boyhome.top-050.jpg",
+"size_bytes": 3244082,
+"mtime_ns": 1694859913000000000,
+"sha256": "a71bc82fbdc59c9e0fd14d661cc5ccc3da710ef51ae51560726094e08c7eff30"
+},
+{
+"relative_path": "boyhome.top-051.jpg",
+"size_bytes": 2712769,
+"mtime_ns": 1694859913000000000,
+"sha256": "db53fd0bf522fe7e7ac5a34da4e24b656ec397601c3593fb1f7f318cf390a398"
+},
+{
+"relative_path": "boyhome.top-052.jpg",
+"size_bytes": 2662149,
+"mtime_ns": 1694859913000000000,
+"sha256": "590a5bbb5d7e83da5d7fd0d9654f1322b4f78c91461272e6d202578efc27d786"
+},
+{
+"relative_path": "boyhome.top-053.jpg",
+"size_bytes": 3405849,
+"mtime_ns": 1694859913000000000,
+"sha256": "2cbefcac0129fb90535fece1ccd6226ce6240d58f2bb75af37ded14548fdd2e8"
+},
+{
+"relative_path": "boyhome.top-054.jpg",
+"size_bytes": 3202904,
+"mtime_ns": 1694859913000000000,
+"sha256": "29b6312dc05b0d22fd50d3ff524c74f9b485d620220ccf5c2cec4e893d35823b"
+},
+{
+"relative_path": "boyhome.top-055.jpg",
+"size_bytes": 3435032,
+"mtime_ns": 1694859913000000000,
+"sha256": "1c7aa8041b9cd95558a5bff3dd44395acd5daeffd2425df488b180a13766ab65"
+},
+{
+"relative_path": "boyhome.top-056.jpg",
+"size_bytes": 3526897,
+"mtime_ns": 1694859913000000000,
+"sha256": "d4179661ac5143cd2e74853647b7c6bd124b28092ba2b019b79bcc9685698190"
+},
+{
+"relative_path": "boyhome.top-057.jpg",
+"size_bytes": 3672366,
+"mtime_ns": 1694859913000000000,
+"sha256": "f5f2e21e7df3169791d20cd98a1af965304eb5beaae4486e8ed90524dd89894d"
+},
+{
+"relative_path": "boyhome.top-058.jpg",
+"size_bytes": 3491659,
+"mtime_ns": 1694859913000000000,
+"sha256": "5cfc45de784a5065abfe6d997fcaad313036c064e790eabd5bdeec73aa64bad8"
+},
+{
+"relative_path": "boyhome.top-059.jpg",
+"size_bytes": 3279759,
+"mtime_ns": 1694859913000000000,
+"sha256": "30bd9c70c5c8ae0aa11bf10ca8a17e868d103c7abf6ee08328d4b138781d8876"
+},
+{
+"relative_path": "boyhome.top-060.jpg",
+"size_bytes": 2550564,
+"mtime_ns": 1694859913000000000,
+"sha256": "154abba6a614f986027778efbc9acbcc7eb962418223c3b272f93b92b26b2316"
+},
+{
+"relative_path": "boyhome.top-061.jpg",
+"size_bytes": 2852477,
+"mtime_ns": 1694859913000000000,
+"sha256": "b1f64c756f28ccc1d71e5014887e7e25a874baac9db5806c74e00a8b14032889"
+},
+{
+"relative_path": "boyhome.top-062.jpg",
+"size_bytes": 3493928,
+"mtime_ns": 1694859913000000000,
+"sha256": "04eb70d3dd30518273a4d207338412bfb9cc96eb71ee93495d3ee658f7aa9190"
+},
+{
+"relative_path": "boyhome.top-063.jpg",
+"size_bytes": 2812569,
+"mtime_ns": 1694859913000000000,
+"sha256": "d5a46e9f2ebc4a14ce0c472b98e11e8f8b6b4158c1d9ab21b3c3e3d3e9e905e8"
+},
+{
+"relative_path": "boyhome.top-064.jpg",
+"size_bytes": 3098278,
+"mtime_ns": 1694859913000000000,
+"sha256": "ac6a9c6138a3bcce00b77c4761dea4b2ed868c48a1d148df8d57756f8e55789b"
+},
+{
+"relative_path": "boyhome.top-065.jpg",
+"size_bytes": 2693773,
+"mtime_ns": 1694859913000000000,
+"sha256": "94c4dc8d63457f8bccee0fdbfd33e000aa5e3e929d4e39c7acb235ec14c618d3"
+},
+{
+"relative_path": "boyhome.top-066.jpg",
+"size_bytes": 2877431,
+"mtime_ns": 1694859913000000000,
+"sha256": "d84620a64991a429400abd0cd95ad50c9c74a26159c7e4dc8e2dd7b39777ac1d"
+},
+{
+"relative_path": "boyhome.top-067.jpg",
+"size_bytes": 3836657,
+"mtime_ns": 1694859913000000000,
+"sha256": "80833a2617a2dd7bc7b3b3eb2614f6a2b4f05e1ffc2fd3f8f4cea9c3257e2077"
+},
+{
+"relative_path": "boyhome.top-068.jpg",
+"size_bytes": 3052426,
+"mtime_ns": 1694859913000000000,
+"sha256": "c74dca1bec0f5a27850e8d9ac9902479bf6e360a3064ef3972b349a0c7c0430a"
+},
+{
+"relative_path": "boyhome.top-069.jpg",
+"size_bytes": 2399924,
+"mtime_ns": 1694859913000000000,
+"sha256": "b9e9e3561b27cc048974ac3333b2864994c370116fbaf6606c743602ade225e3"
+},
+{
+"relative_path": "boyhome.top-070.jpg",
+"size_bytes": 2907942,
+"mtime_ns": 1694859913000000000,
+"sha256": "e80a98c1fda69c65736bdcdac489b00faa543a35420ea55f9d4d92483d41d3c4"
+},
+{
+"relative_path": "boyhome.top-071.jpg",
+"size_bytes": 2825758,
+"mtime_ns": 1694859913000000000,
+"sha256": "7c768e1edd68be93c8df406fdca6d7c621891a48974becfbebc95819d6fbf003"
+},
+{
+"relative_path": "boyhome.top-072.jpg",
+"size_bytes": 4142276,
+"mtime_ns": 1694859913000000000,
+"sha256": "b41b01ecc33cea10cb2f075c128c6b67d70426525c6bf581cd8dd2ea40e83ba5"
+},
+{
+"relative_path": "boyhome.top-073.jpg",
+"size_bytes": 3525481,
+"mtime_ns": 1694859913000000000,
+"sha256": "0984f9d42732294f2d4d22e004b31d0d3488e39a1b90c196a2b6781ff12c4b8e"
+},
+{
+"relative_path": "boyhome.top-074.jpg",
+"size_bytes": 2132927,
+"mtime_ns": 1694859913000000000,
+"sha256": "c2503bbb496866ac5e87d9676b6be6239b24d8e5dcb616d50ad2c7f3523d1ba4"
+},
+{
+"relative_path": "boyhome.top-075.jpg",
+"size_bytes": 3386202,
+"mtime_ns": 1694859913000000000,
+"sha256": "59e88aa063e7a0c1fbd7855132513333bf9682d204cd5c7d6a0f23b0d35fbfb9"
+},
+{
+"relative_path": "boyhome.top-076.jpg",
+"size_bytes": 3152341,
+"mtime_ns": 1694859913000000000,
+"sha256": "31f823099370768631e7c9ee44fe79bf96156e1d23422cc29f98e9e2d213d03e"
+},
+{
+"relative_path": "boyhome.top-077.jpg",
+"size_bytes": 2531070,
+"mtime_ns": 1694859913000000000,
+"sha256": "b5639245fe057d23cc4740e8f505b0800881ea85e4b426fbeb174fba537914a7"
+},
+{
+"relative_path": "boyhome.top-078.jpg",
+"size_bytes": 3020276,
+"mtime_ns": 1694859913000000000,
+"sha256": "542b89fe640c6d7de753509a1d0dd2a5379d890324306826a2f00bde939e3477"
+},
+{
+"relative_path": "boyhome.top-079.jpg",
+"size_bytes": 2881374,
+"mtime_ns": 1694859913000000000,
+"sha256": "84f627c146d08ec17e11636265794cd9ecd5a8d04bc40985656f0187e87697db"
+},
+{
+"relative_path": "boyhome.top-080.jpg",
+"size_bytes": 3218898,
+"mtime_ns": 1694859913000000000,
+"sha256": "1ebe4b43246f1781253a5d04811f03884ab912a9128116fb669360cf8c3e5322"
+},
+{
+"relative_path": "boyhome.top-081.jpg",
+"size_bytes": 2212718,
+"mtime_ns": 1694859913000000000,
+"sha256": "513d79f444d3a1bc42e2a4f11a397ef64db1784bd45bcb91bfb0df2eb395acee"
+},
+{
+"relative_path": "boyhome.top-082.jpg",
+"size_bytes": 2245908,
+"mtime_ns": 1694859913000000000,
+"sha256": "477ba28141c8763bb2fdd6c53780b9843ae062457936864354f1efc9619344e9"
+},
+{
+"relative_path": "boyhome.top-083.jpg",
+"size_bytes": 2363082,
+"mtime_ns": 1694859913000000000,
+"sha256": "557638a1556acf1504786de2baef07ddac314d29fad5c1be67b242bedb00e49e"
+},
+{
+"relative_path": "福利资源 完全免费.url",
+"size_bytes": 124,
+"mtime_ns": 1685179553000000000,
+"sha256": "0e032101e9873c21aa5131acb5c23b5087c31e84315de381b0c5acba3ce5afcd"
+}
+],
+"errors": []
+}

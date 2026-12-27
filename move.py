@@ -1,9 +1,11 @@
 # coding:utf-8
 import os
 import shutil
+import stat
 import re
 import garbage
 import platform
+from pathlib import Path
 
 # private_dsts = dict([('鱼子酱', '%s私拍/鱼子酱/' % photo_folder),
 #                      ('阿朱', '%s私拍/阿朱/' % photo_folder),
@@ -34,6 +36,7 @@ dsts = dict([('AI', '%sAI/' % photo_folder),
              ('JVID', '%sJVID/' % photo_folder),
              ('X-City', '%s日本/' % photo_folder),
              ('Others', '%sOthers/' % photo_folder),
+             ('Rosi', '%sROSI/' % photo_folder),
              ('李娇', '%sLIJIAO李娇/' % photo_folder),
              ('[Be]', '%sBeautyleg/' % photo_folder),
              ('LIJIAO', '%sLIJIAO李娇/' % photo_folder),
@@ -42,6 +45,26 @@ dsts = dict([('AI', '%sAI/' % photo_folder),
              ('Yeeun', '%sothers/Son Ye-Eun/' % photo_folder),
              ('Ye-Eun', '%sothers/Son Ye-Eun/' % photo_folder),
              ('果哥', '%s/中国/果哥/' % av_folder),
+
+             ('镜酱', '%s二次元/' % photo_folder),
+             ('阿部', '%s二次元/' % photo_folder),
+             ('屿鱼', '%s二次元/' % photo_folder),
+             ('半半子', '%s二次元/' % photo_folder),
+             ('夏夏子', '%s二次元/' % photo_folder),
+             ('不呆猫', '%s二次元/' % photo_folder),
+             ('清水凪', '%s二次元/' % photo_folder),
+             ('けん研', '%s二次元/' % photo_folder),
+             ('星之迟迟', '%s二次元/' % photo_folder),
+             ('麻薯好吃', '%s二次元/' % photo_folder),
+             ('八木芽子', '%s二次元/' % photo_folder),
+             ('恋恋艾妮', '%s二次元/' % photo_folder),
+             ('奶瑶妹妹', '%s二次元/' % photo_folder),
+             ('蜜汁猫裘', '%s二次元/' % photo_folder),
+             ('阿包是兔娘', '%s二次元/' % photo_folder),
+             ('神楽坂真冬', '%s二次元/' % photo_folder),
+             ('Bangni邦尼', '%s二次元/' % photo_folder),
+             ('过期米线线喵', '%s二次元/' % photo_folder),
+             ('HaneAme雨波', '%s二次元/' % photo_folder),
 
              ('年年', '%sModel/年年/' % photo_folder),
              ('捷哥', '%sModel/捷哥/' % photo_folder),
@@ -90,11 +113,15 @@ dsts = dict([('AI', '%sAI/' % photo_folder),
              ('NianNian', '%sModel/年年/' % photo_folder),
              ('小夕juju', '%sModel/王心怡/' % photo_folder),
              ('Angela00', '%sModel/小热巴/' % photo_folder),
+             ('王筱沫沫', '%sModel/王筱沫沫/' % photo_folder),
+             ('高桥千凛', '%sModel/高桥千凛/' % photo_folder),
              ('安琪Yee', '%sModel/安琪 Yee/' % photo_folder),
              ('Miko酱吖', '%sModel/Miko酱吖/' % photo_folder),
              ('樱晚Gigi', '%sModel/樱晚Gigi/' % photo_folder),
              ('安琪 Yee', '%sModel/安琪 Yee/' % photo_folder),
+             ('huachi01', '%sModel/huachi01/' % photo_folder),
              ('一颗甜蛋黄', '%sModel/一颗甜蛋黄/' % photo_folder),
+             ('御姐很哀伤', '%sModel/御姐很哀伤/' % photo_folder),
 
              ('阿姣', '%s秀人/阿姣/' % photo_folder),
              ('可乐', '%s秀人/可乐/' % photo_folder),
@@ -105,6 +132,8 @@ dsts = dict([('AI', '%sAI/' % photo_folder),
              ('米娜', '%s秀人/米娜/' % photo_folder),
              ('美七', '%s秀人/美七/' % photo_folder),
              ('娜比', '%s秀人/娜比/' % photo_folder),
+             ('清妙', '%s秀人/清妙/' % photo_folder),
+             ('袁圆', '%s秀人/袁圆/' % photo_folder),
              ('糯咪', '%s秀人/糯咪/' % photo_folder),
              ('猩一', '%s秀人/猩一/' % photo_folder),
              ('甜仔', '%s秀人/甜仔/' % photo_folder),
@@ -115,6 +144,7 @@ dsts = dict([('AI', '%sAI/' % photo_folder),
              ('大蜜', '%s秀人/大蜜/' % photo_folder),
              ('沐夕', '%s秀人/沐夕/' % photo_folder),
              ('芝芝', '%s秀人/徐莉芝/' % photo_folder),
+             ('张思允', '%s秀人/张思允/' % photo_folder),
              ('林子遥', '%s秀人/林子遥/' % photo_folder),
              ('慕羽茜', '%s秀人/慕羽茜/' % photo_folder),
              ('薇薇酱', '%s秀人/薇薇酱/' % photo_folder),
@@ -124,6 +154,7 @@ dsts = dict([('AI', '%sAI/' % photo_folder),
              ('媛媛酱', '%s秀人/媛媛酱/' % photo_folder),
              ('周妍希', '%s秀人/周妍希/' % photo_folder),
              ('夏沫沫', '%s秀人/夏沫沫/' % photo_folder),
+             ('章芃芃', '%s秀人/章芃芃/' % photo_folder),
              ('星子柒', '%s秀人/星子柒/' % photo_folder),
              ('韩静安', '%s秀人/韩静安/' % photo_folder),
              ('绮里嘉', '%s秀人/绮里嘉/' % photo_folder),
@@ -144,6 +175,7 @@ dsts = dict([('AI', '%sAI/' % photo_folder),
              ('婠婠么', '%s秀人/婠婠么/' % photo_folder),
              ('沈梦瑶', '%s秀人/沈梦瑶/' % photo_folder),
              ('林乐一', '%s秀人/林乐一/' % photo_folder),
+             ('金允希', '%s秀人/金允希/' % photo_folder),
              ('吴雪瑶', '%s秀人/吴雪瑶/' % photo_folder),
              ('薛琪琪', '%s秀人/薛琪琪/' % photo_folder),
              ('周慕汐', '%s秀人/周慕汐/' % photo_folder),
@@ -154,9 +186,11 @@ dsts = dict([('AI', '%sAI/' % photo_folder),
              ('圆圆酱', '%s秀人/圆圆酱/' % photo_folder),
              ('小九月', '%s秀人/小九月/' % photo_folder),
              ('林嘉旎', '%s秀人/林嘉旎/' % photo_folder),
+             ('唐翩翩', '%s秀人/唐翩翩/' % photo_folder),
              ('金静熙', '%s秀人/金静熙/' % photo_folder),
              ('蜜桃酱', '%s秀人/蜜桃酱/' % photo_folder),
              ('文静儿', '%s秀人/文静儿/' % photo_folder),
+             ('叮当DD', '%s秀人/叮当DD/' % photo_folder),
              ('糯米NM', '%s秀人/糯米NM/' % photo_folder),
              ('Miki兔', '%s秀人/Miki兔/' % photo_folder),
              ('孙梦瑶V', '%s秀人/孙梦瑶V/' % photo_folder),
@@ -171,22 +205,25 @@ dsts = dict([('AI', '%sAI/' % photo_folder),
              ('模特合集', '%s秀人/模特合集/' % photo_folder),
              ('小果冻儿', '%s秀人/小果冻儿/' % photo_folder),
              ('大美媚京', '%s秀人/大美媚京/' % photo_folder),
+             ('布丁wow', '%s秀人/布丁wow/' % photo_folder),
              ('宋-KiKi', '%s秀人/宋-KiKi/' % photo_folder),
              ('夏西CiCi', '%s秀人/夏西CiCi/' % photo_folder),
              ('Vanessa', '%s秀人/Vanessa/' % photo_folder),
              ('白露lulu', '%s秀人/白露lulu/' % photo_folder),
-             ('朱可儿', '%s秀人/心上可Flora/' % photo_folder),
+             ('心上可Flora', '%s秀人/朱可儿/' % photo_folder),
              ('郑颖姗Bev', '%s秀人/郑颖姗Bev/' % photo_folder),
              ('晗大大Via', '%s秀人/晗大大Via/' % photo_folder),
              ('玫瑰我爱你', '%s秀人/玫瑰我爱你/' % photo_folder),
              ('心妍小公主', '%s秀人/心妍小公主/' % photo_folder),
              ('瑶啊摇的瑶', '%s秀人/瑶啊摇的瑶/' % photo_folder),
              ('良人非爱人', '%s秀人/良人非爱人/' % photo_folder),
+             ('椰汁糯米姬', '%s秀人/椰汁糯米姬/' % photo_folder),
              ('lingyu69', '%s秀人/lingyu69/' % photo_folder),
              ('绯月樱', '%s秀人/绯月樱-Cherry/' % photo_folder),
              ('沈南汐RuRu', '%s秀人/沈南汐RuRu/' % photo_folder),
              ('luna张静燕', '%s秀人/luna张静燕/' % photo_folder),
              ('金允希Yuki', '%s秀人/金允希Yuki/' % photo_folder),
+             ('Twins-桃桃', '%s秀人/Twins-桃桃/' % photo_folder),
              ('娜露Selena', '%s秀人/娜露Selena/' % photo_folder),
              ('楚恬Olivia', '%s秀人/楚恬Olivia/' % photo_folder),
              ('蓝夏Akasha', '%s秀人/蓝夏Akasha/' % photo_folder),
@@ -195,6 +232,7 @@ dsts = dict([('AI', '%sAI/' % photo_folder),
              ('谢芷馨Sindy', '%s秀人/谢芷馨Sindy/' % photo_folder),
              ('林文文yooki', '%s秀人/林文文yooki/' % photo_folder),
              ('许诺Sabrina', '%s秀人/许诺Sabrina/' % photo_folder),
+             ('姜冉冉_Renee', '%s秀人/姜冉冉_Renee/' % photo_folder),
              ('果儿Victoria', '%s秀人/果儿Victoria/' % photo_folder),
              ('桃桃·夭夭twins', '%s秀人/桃桃·夭夭twins/' % photo_folder),
 
@@ -208,11 +246,13 @@ dsts = dict([('AI', '%sAI/' % photo_folder),
              ('彩画', '%s彩画/' % photo_folder),
              ('摄影', '%s摄影/' % photo_folder),
              ('Ugirls', '%sUgirls/' % photo_folder),
+             ('铁手叫兽', '%s铁手叫兽/' % photo_folder),
              ('blacked', '%s/步兵/欧美/' % av_folder),
              ('欧美', '%s/步兵/欧美/' % av_folder),
              ('河北彩花', '%s/日本/' % av_folder),
              ('糖心', '%s/中国/' % av_folder),
              ('星空传媒', '%s/中国/' % av_folder),
+
              ('三上悠亚', '%s/日本/' % av_folder),
              ('八木奈奈', '%s/日本/' % av_folder),
              ('森日向子', '%s/日本/' % av_folder),
@@ -224,25 +264,29 @@ dsts = dict([('AI', '%sAI/' % photo_folder),
              ('相泽南', '%s/日本/' % av_folder),
              ('石川澪', '%s/日本/' % av_folder),
              ('枫可怜', '%s/日本/' % av_folder),
+             ('枫芙爱', '%s/日本/' % av_folder),
              ('青空光', '%s/日本/' % av_folder),
              ('樱空桃', '%s/日本/' % av_folder),
              ('筱田优', '%s/日本/' % av_folder),
-             ('明理绸', '%s/日本/' % av_folder),
+             ('明理紬', '%s/日本/' % av_folder),
              ('吉泽明步', '%s/日本/' % av_folder),
              ('小凑四叶', '%s/日本/' % av_folder),
              ('坂井成羽', '%s/日本/' % av_folder),
              ('深田咏美', '%s/日本/' % av_folder),
              ('濑户环奈', '%s/日本/' % av_folder),
              ('濑亚美莉', '%s/日本/' % av_folder),
-             ('明里绸', '%s/日本/' % av_folder),
              ('桃谷绘里香', '%s/日本/' % av_folder),
              ('佐佐木明希', '%s/日本/' % av_folder),
              ('桃乃木香奈', '%s/日本/' % av_folder),
              ('明日花绮罗', '%s/日本/' % av_folder),
              ('前田香织', '%s/日本/' % av_folder),
              ('泷泽萝拉', '%s/日本/' % av_folder),
+             ('彩月七绪', '%s/日本/' % av_folder),
+             ('金松季步', '%s/日本/' % av_folder),
              ('京香JULIA', '%s/日本/' % av_folder),
+             ('五日市芽衣', '%s/日本/' % av_folder),
              ('山岸逢花', '%s/日本/' % av_folder),
+             ('白上咲花', '%s/日本/' % av_folder),
              ('星宫一花', '%s/日本/' % av_folder),
              ('凉森灵梦', '%s/日本/' % av_folder),
              ('小宵虎南', '%s/日本/' % av_folder),
@@ -256,6 +300,7 @@ dsts = dict([('AI', '%sAI/' % photo_folder),
              ('九色', '%s/中国/91/' % av_folder),
              ('探花', '%s/中国/探花/' % av_folder),
              ('91', '%s/中国/91/' % av_folder),
+             ('酒店', '%s/中国/' % av_folder),
              ('中国', '%s/中国/' % av_folder),
              ('[3D]', '%s情色/彩漫/' % photo_folder),
              ('脸红Dearie', '%s情色/脸红Dearie/' % photo_folder)
@@ -289,25 +334,60 @@ def is_favor(path):
     return False
 
 
+def retry_readonly_delete(func, path, error):
+    """仅对 Windows 只读项清除只读属性并重试一次，其他错误继续抛出。"""
+    if (os.name != 'nt' or not isinstance(error, PermissionError)
+            or func not in (os.remove, os.unlink, os.rmdir)):
+        raise error
+    mode = os.stat(path).st_mode
+    if mode & stat.S_IWRITE:
+        raise error
+    os.chmod(path, mode | stat.S_IWRITE)
+    func(path)
+
+
 def remove_file(file):
     if os.path.isfile(file):
-        os.remove(file)
+        try:
+            os.remove(file)
+        except PermissionError as error:
+            retry_readonly_delete(os.remove, file, error)
     if os.path.isdir(file):
-        shutil.rmtree(file)
+        shutil.rmtree(file, onexc=retry_readonly_delete)
 
 
 def move_file(src_file, dst_folder, dst_file):
     if not os.path.exists(src_file):
         return
 
-    target_file = os.path.join('%s%s' % (base_path, dst_folder), dst_file)
-    if is_favor(src_file):
-        target_file = os.path.join('%s%s' % (base_favor_path, dst_folder), dst_file)
+    base = base_favor_path if is_favor(src_file) else base_path
+    target_file = os.path.normpath(os.path.join(base + dst_folder, dst_file))
 
     print(target_file)
+    source = Path(src_file).resolve()
+    target = Path(target_file).resolve()
+    if source == target:
+        return
+    if target.is_relative_to(source) or source.is_relative_to(target):
+        raise shutil.Error(f'源路径和目标路径不能互相包含: {source} -> {target}')
+
+    os.makedirs(os.path.dirname(target_file), exist_ok=True)
     if os.path.exists(target_file):
         remove_file(target_file)
-    shutil.move(src_file, target_file)
+    if os.name != 'nt' or os.path.islink(src_file):
+        shutil.move(src_file, target_file)
+        return
+
+    # Windows 上 shutil.move 的复制回退无法为源目录清理传入只读重试回调。
+    try:
+        os.rename(src_file, target_file)
+        return
+    except OSError:
+        if os.path.isdir(src_file):
+            shutil.copytree(src_file, target_file, symlinks=True)
+        else:
+            shutil.copy2(src_file, target_file)
+    remove_file(src_file)
 
 
 def try_move_file(src_file, target_name):

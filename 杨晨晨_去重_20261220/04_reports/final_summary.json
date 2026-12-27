@@ -1,0 +1,64 @@
+{
+ "generated_at": "2026-12-25T21:23:52+08:00",
+ "run_id": "yangchenchen_cleanup_20261225_2049",
+ "source": "Z:\\写真\\Model\\杨晨晨",
+ "baseline": {
+  "directories": 765,
+  "files": 63495,
+  "bytes": 356112243602
+ },
+ "final": {
+  "directories": 675,
+  "files": 56442,
+  "bytes": 324457989725
+ },
+ "removed": {
+  "directories": 90,
+  "files": 7053,
+  "bytes": 31654253877,
+  "GiB": 29.48
+ },
+ "keepers": {
+  "directories": 74,
+  "files": 6021,
+  "bytes": 40290033606,
+  "GiB": 37.523
+ },
+ "deferred": {
+  "groups": 9,
+  "directories": 18,
+  "files": 1527,
+  "bytes": 7295739118
+ },
+ "non_candidates": {
+  "directories": 583
+ },
+ "candidate_groups": 83,
+ "decided_groups": 74,
+ "decision_class_counts": {
+  "process_clear_keeper": 74,
+  "deferred_keep_all": 9
+ },
+ "processed_relation_class_counts": {
+  "同图集候选（dHash近邻全互覆盖，编码/画质不同，非字节相同）": 31,
+  "有效媒体SHA-256多重集完全相同（文件名不同）": 9,
+  "单向覆盖候选（某版包含其他版全部照片并更多）": 34
+ },
+ "deferred_group_ids": [
+  "YCC-G012",
+  "YCC-G015",
+  "YCC-G016",
+  "YCC-G018",
+  "YCC-G032",
+  "YCC-G039",
+  "YCC-G049",
+  "YCC-G050",
+  "YCC-G083"
+ ],
+ "all_final_verification_passed": true,
+ "notes": [
+  "No renames were performed (allow_rename=false).",
+  "Only quarantined copies were deleted.",
+  "103 read-only attributes were cleared on excluded copies only; recorded in purge_receipt.json."
+ ]
+}

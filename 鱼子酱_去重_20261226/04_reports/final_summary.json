@@ -1,0 +1,34 @@
+{
+ "generated_at": "2026-12-26T21:38:08+08:00",
+ "run_id": "yuzijiang_cleanup_20261226_2000",
+ "source": "Z:\\写真\\Model\\鱼子酱",
+ "baseline": {
+  "directories": 501,
+  "files": 54287,
+  "bytes": 580705865698
+ },
+ "final": {
+  "directories": 357,
+  "files": 38078,
+  "bytes": 414416508492
+ },
+ "removed": {
+  "directories": 144,
+  "files": 16209,
+  "bytes": 166289357206
+ },
+ "keepers": {
+  "directories": 102,
+  "files": 12776,
+  "bytes": 162157519989
+ },
+ "deferred": {
+  "groups": 1,
+  "directories": 5
+ },
+ "non_candidates_directories": 250,
+ "candidate_groups": 103,
+ "decided_groups": 102,
+ "all_final_verification_passed": true,
+ "readonly_attributes_cleared": 1111
+}

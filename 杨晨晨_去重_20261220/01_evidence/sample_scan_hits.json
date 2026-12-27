@@ -1,0 +1,22 @@
+{
+ "note": "sample-only screen; not proof; follow up needed",
+ "remaining_probed": 542,
+ "rows": 2168,
+ "errors": [],
+ "sampled_vs_full_hits": [
+  {
+   "a": "0258",
+   "b": "0762",
+   "a_sampled": 4,
+   "a_near": 4,
+   "b_full": 65
+  },
+  {
+   "a": "0304",
+   "b": "0732",
+   "a_sampled": 4,
+   "a_near": 3,
+   "b_full": 90
+  }
+ ]
+}

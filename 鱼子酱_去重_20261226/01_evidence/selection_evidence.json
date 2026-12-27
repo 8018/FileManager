@@ -1,0 +1,4197 @@
+{
+ "schema": "yuzijiang-selection-evidence-v1",
+ "generated_at": "2026-12-26T19:51:47+08:00",
+ "groups": [
+  {
+   "group_id": "YZJ-G001",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0233",
+   "members": [
+    {
+     "record_id": "0005",
+     "original_name": "2020.12.16 No.2904 鱼子酱[66+1P764M]",
+     "file_count": 68,
+     "total_bytes": 801855801,
+     "unique_dhash64": 67,
+     "mean_megapixels": 19.027,
+     "mean_quant_luma": 1.157,
+     "mean_bpp": 4.9806,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0233",
+     "original_name": "[Xiuren秀人网]2020.12.16 NO.2904 鱼子酱Fish[66P 673MB]",
+     "file_count": 67,
+     "total_bytes": 711770573,
+     "unique_dhash64": 67,
+     "mean_megapixels": 19.284,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 4.4065,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0005": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（67）；按真实画质/量化/bpp/来源干净择优保留0233。覆盖到保留件: {'0005': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G002",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0234",
+   "members": [
+    {
+     "record_id": "0024",
+     "original_name": "2021.06.25 No.3589 鱼子酱Fish[54+1P403M]",
+     "file_count": 55,
+     "total_bytes": 423456548,
+     "unique_dhash64": 54,
+     "mean_megapixels": 19.088,
+     "mean_quant_luma": 1.068,
+     "mean_bpp": 3.2279,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0234",
+     "original_name": "[Xiuren秀人网]2021.06.25 NO.3589 鱼子酱Fish[54+1P／536MB]",
+     "file_count": 55,
+     "total_bytes": 562468210,
+     "unique_dhash64": 55,
+     "mean_megapixels": 19.402,
+     "mean_quant_luma": 1.013,
+     "mean_bpp": 4.2166,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0024": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（55 vs [54]），内容更完整；覆盖到保留件: {'0024': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G003",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0486",
+   "members": [
+    {
+     "record_id": "0030",
+     "original_name": "2021.08.06 No.3767 鱼子酱Fish[54+1P536M]",
+     "file_count": 55,
+     "total_bytes": 562452101,
+     "unique_dhash64": 55,
+     "mean_megapixels": 19.124,
+     "mean_quant_luma": 1.068,
+     "mean_bpp": 4.2613,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0298",
+     "original_name": "鱼子酱Fish NO.035 内购 湖畔野餐+番外 [116P1.01GB]",
+     "file_count": 117,
+     "total_bytes": 1089495083,
+     "unique_dhash64": 115,
+     "mean_megapixels": 24.995,
+     "mean_quant_luma": 2.544,
+     "mean_bpp": 3.2432,
+     "progressive_count": 1,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0486",
+     "original_name": "鱼子酱Fish-私购-野餐-No.3767-117P-1.13G",
+     "file_count": 117,
+     "total_bytes": 1097352350,
+     "unique_dhash64": 115,
+     "mean_megapixels": 25.251,
+     "mean_quant_luma": 2.571,
+     "mean_bpp": 3.2397,
+     "progressive_count": 1,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0030": 1.0,
+    "0298": 0.991
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（115）；按真实画质/量化/bpp/来源干净择优保留0486。覆盖到保留件: {'0030': 1.0, '0298': 0.991}"
+  },
+  {
+   "group_id": "YZJ-G004",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0235",
+   "members": [
+    {
+     "record_id": "0032",
+     "original_name": "2021.08.20 No.3828 鱼子酱Fish[63+1P581M]",
+     "file_count": 64,
+     "total_bytes": 609451037,
+     "unique_dhash64": 64,
+     "mean_megapixels": 19.163,
+     "mean_quant_luma": 1.058,
+     "mean_bpp": 3.9582,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0235",
+     "original_name": "[Xiuren秀人网]2021.08.20 NO.3828 鱼子酱Fish[63+1P／621MB]",
+     "file_count": 64,
+     "total_bytes": 651407675,
+     "unique_dhash64": 64,
+     "mean_megapixels": 19.145,
+     "mean_quant_luma": 1.008,
+     "mean_bpp": 4.2551,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0032": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（64）；按真实画质/量化/bpp/来源干净择优保留0235。覆盖到保留件: {'0032': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G005",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0339",
+   "members": [
+    {
+     "record_id": "0034",
+     "original_name": "2021.09.10 No.3930 鱼子酱Fish[73+1PM]",
+     "file_count": 74,
+     "total_bytes": 772984716,
+     "unique_dhash64": 74,
+     "mean_megapixels": 19.186,
+     "mean_quant_luma": 1.05,
+     "mean_bpp": 4.3451,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0339",
+     "original_name": "鱼子酱Fish-NO.3930-内购-紫色连衣裙-93P-688MB",
+     "file_count": 93,
+     "total_bytes": 721973369,
+     "unique_dhash64": 93,
+     "mean_megapixels": 30.182,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 2.0578,
+     "progressive_count": 93,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0034": 0.986
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（93 vs [74]），内容更完整；覆盖到保留件: {'0034': 0.986}"
+  },
+  {
+   "group_id": "YZJ-G006",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0418",
+   "members": [
+    {
+     "record_id": "0037",
+     "original_name": "2021.10.09 No.4039 鱼子酱Fish[88+1P933M]",
+     "file_count": 89,
+     "total_bytes": 979291932,
+     "unique_dhash64": 89,
+     "mean_megapixels": 19.229,
+     "mean_quant_luma": 1.042,
+     "mean_bpp": 4.5678,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0418",
+     "original_name": "鱼子酱Fish-私购-《潜入捜査官反被擒》",
+     "file_count": 121,
+     "total_bytes": 1765470541,
+     "unique_dhash64": 120,
+     "mean_megapixels": 28.822,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 4.0822,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0037": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [89]），内容更完整；覆盖到保留件: {'0037': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G007",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0340",
+   "members": [
+    {
+     "record_id": "0040",
+     "original_name": "2021.10.29 No.4139 鱼子酱[92+1P879M]",
+     "file_count": 93,
+     "total_bytes": 922595418,
+     "unique_dhash64": 92,
+     "mean_megapixels": 19.177,
+     "mean_quant_luma": 1.237,
+     "mean_bpp": 4.1074,
+     "progressive_count": 1,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0340",
+     "original_name": "鱼子酱Fish-NO.4139-私购-偷内裤的贼-113P-1.17GB",
+     "file_count": 114,
+     "total_bytes": 1267132469,
+     "unique_dhash64": 112,
+     "mean_megapixels": 29.995,
+     "mean_quant_luma": 2.458,
+     "mean_bpp": 1.7799,
+     "progressive_count": 92,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0040": 0.989
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（112 vs [92]），内容更完整；覆盖到保留件: {'0040': 0.989}"
+  },
+  {
+   "group_id": "YZJ-G008",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0321",
+   "members": [
+    {
+     "record_id": "0041",
+     "original_name": "2021.11.05 No.4175 鱼子酱[91+1P991M]",
+     "file_count": 92,
+     "total_bytes": 1039730504,
+     "unique_dhash64": 92,
+     "mean_megapixels": 19.145,
+     "mean_quant_luma": 1.041,
+     "mean_bpp": 4.7096,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0321",
+     "original_name": "鱼子酱Fish NO.063 内购 旗袍 [120P 988MB]",
+     "file_count": 121,
+     "total_bytes": 1035160903,
+     "unique_dhash64": 121,
+     "mean_megapixels": 30.035,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 2.283,
+     "progressive_count": 120,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0407",
+     "original_name": "鱼子酱Fish-私购-NO.4175-旗袍-120P-988MB",
+     "file_count": 120,
+     "total_bytes": 1036656813,
+     "unique_dhash64": 120,
+     "mean_megapixels": 30.283,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 2.2836,
+     "progressive_count": 120,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0041": 1.0,
+    "0407": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（121 vs [92, 120]），内容更完整；覆盖到保留件: {'0041': 1.0, '0407': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G009",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0341",
+   "members": [
+    {
+     "record_id": "0045",
+     "original_name": "2021.12.03 No.4297 鱼子酱[77+1P673M]",
+     "file_count": 78,
+     "total_bytes": 705817794,
+     "unique_dhash64": 78,
+     "mean_megapixels": 19.195,
+     "mean_quant_luma": 1.283,
+     "mean_bpp": 3.7357,
+     "progressive_count": 1,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0341",
+     "original_name": "鱼子酱Fish-NO.4297-私购-手术室-106P-1.01GB",
+     "file_count": 106,
+     "total_bytes": 1087050973,
+     "unique_dhash64": 105,
+     "mean_megapixels": 30.064,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 2.7294,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0045": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（105 vs [78]），内容更完整；覆盖到保留件: {'0045': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G010",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0343",
+   "members": [
+    {
+     "record_id": "0049",
+     "original_name": "2021.12.31 No.4414 鱼子酱[85+1P939M]",
+     "file_count": 86,
+     "total_bytes": 985348887,
+     "unique_dhash64": 86,
+     "mean_megapixels": 19.222,
+     "mean_quant_luma": 1.257,
+     "mean_bpp": 4.7275,
+     "progressive_count": 1,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0343",
+     "original_name": "鱼子酱Fish-NO.4414-私购-宫殿-126P-1.83GB",
+     "file_count": 126,
+     "total_bytes": 1976127750,
+     "unique_dhash64": 125,
+     "mean_megapixels": 32.577,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.8518,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0049": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（125 vs [86]），内容更完整；覆盖到保留件: {'0049': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G011",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0323",
+   "members": [
+    {
+     "record_id": "0054",
+     "original_name": "2022.02.11 No.4573 鱼子酱[72+1P720M]",
+     "file_count": 73,
+     "total_bytes": 755809940,
+     "unique_dhash64": 73,
+     "mean_megapixels": 19.193,
+     "mean_quant_luma": 1.051,
+     "mean_bpp": 4.2926,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0323",
+     "original_name": "鱼子酱Fish NO.065 内购 巧克力 [118P1.14GB]",
+     "file_count": 119,
+     "total_bytes": 1231502434,
+     "unique_dhash64": 118,
+     "mean_megapixels": 37.258,
+     "mean_quant_luma": 1.772,
+     "mean_bpp": 2.2251,
+     "progressive_count": 15,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0448",
+     "original_name": "鱼子酱Fish-私购-巧克力-NO.4573-118P-1.14GB",
+     "file_count": 118,
+     "total_bytes": 1232929810,
+     "unique_dhash64": 117,
+     "mean_megapixels": 37.572,
+     "mean_quant_luma": 1.772,
+     "mean_bpp": 2.2244,
+     "progressive_count": 15,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0054": 1.0,
+    "0448": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（118 vs [73, 117]），内容更完整；覆盖到保留件: {'0054': 1.0, '0448': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G012",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0344",
+   "members": [
+    {
+     "record_id": "0069",
+     "original_name": "2022.05.27 NO.5073 鱼子酱[76+1P211M]",
+     "file_count": 78,
+     "total_bytes": 222057835,
+     "unique_dhash64": 77,
+     "mean_megapixels": 19.097,
+     "mean_quant_luma": 1.287,
+     "mean_bpp": 1.2057,
+     "progressive_count": 1,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0344",
+     "original_name": "鱼子酱Fish-NO.5073-私购-郁金香的夏天-120P-1.28GB",
+     "file_count": 120,
+     "total_bytes": 1383661229,
+     "unique_dhash64": 120,
+     "mean_megapixels": 30.347,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.038,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0069": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [77]），内容更完整；覆盖到保留件: {'0069': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G013",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0456",
+   "members": [
+    {
+     "record_id": "0079",
+     "original_name": "2022.08.12 NO.5432 鱼子酱[73+1P269M]",
+     "file_count": 74,
+     "total_bytes": 282153535,
+     "unique_dhash64": 74,
+     "mean_megapixels": 19.036,
+     "mean_quant_luma": 1.298,
+     "mean_bpp": 1.5918,
+     "progressive_count": 1,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0456",
+     "original_name": "鱼子酱Fish-私购-梦回午日【2.07G 125p】",
+     "file_count": 125,
+     "total_bytes": 2224614048,
+     "unique_dhash64": 125,
+     "mean_megapixels": 28.617,
+     "mean_quant_luma": null,
+     "mean_bpp": 5.0451,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0079": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（125 vs [74]），内容更完整；覆盖到保留件: {'0079': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G014",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0280",
+   "members": [
+    {
+     "record_id": "0081",
+     "original_name": "2022.09.09 No.5570 鱼子酱[80+1P260M]",
+     "file_count": 81,
+     "total_bytes": 273595773,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.176,
+     "mean_quant_luma": 5.98,
+     "mean_bpp": 1.4031,
+     "progressive_count": 1,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0280",
+     "original_name": "鱼子酱Fish NO.012 内购无水印 被窥视的秘密 [145P863MB]",
+     "file_count": 146,
+     "total_bytes": 905861936,
+     "unique_dhash64": 146,
+     "mean_megapixels": 29.878,
+     "mean_quant_luma": 4.089,
+     "mean_bpp": 1.6676,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0364",
+     "original_name": "鱼子酱Fish-内购- NO.004 被窥视的秘密[145P-866.9M]",
+     "file_count": 145,
+     "total_bytes": 909032511,
+     "unique_dhash64": 145,
+     "mean_megapixels": 30.083,
+     "mean_quant_luma": 4.089,
+     "mean_bpp": 1.6669,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0481",
+     "original_name": "鱼子酱Fish-私购-被窥视的秘密-NO.5570- 145P-809MB",
+     "file_count": 145,
+     "total_bytes": 848495326,
+     "unique_dhash64": 145,
+     "mean_megapixels": 30.083,
+     "mean_quant_luma": 4.225,
+     "mean_bpp": 1.5559,
+     "progressive_count": 55,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0081": 0.988,
+    "0364": 1.0,
+    "0481": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（146 vs [81, 145, 145]），内容更完整；覆盖到保留件: {'0081': 0.988, '0364': 1.0, '0481': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G015",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0295",
+   "members": [
+    {
+     "record_id": "0092",
+     "original_name": "2022.12.02 No.5947 鱼子酱[80+1P221M]",
+     "file_count": 81,
+     "total_bytes": 232253662,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.164,
+     "mean_quant_luma": 5.98,
+     "mean_bpp": 1.192,
+     "progressive_count": 1,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0295",
+     "original_name": "鱼子酱Fish NO.030 内购 风吹过想你的车站 [120P 889MB]",
+     "file_count": 121,
+     "total_bytes": 931055335,
+     "unique_dhash64": 121,
+     "mean_megapixels": 30.22,
+     "mean_quant_luma": 1.737,
+     "mean_bpp": 2.04,
+     "progressive_count": 119,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0408",
+     "original_name": "鱼子酱Fish-私购-NO.5947-风吹过想你的车站-120P-889MB-无水印",
+     "file_count": 120,
+     "total_bytes": 932511968,
+     "unique_dhash64": 120,
+     "mean_megapixels": 30.471,
+     "mean_quant_luma": 1.737,
+     "mean_bpp": 2.0385,
+     "progressive_count": 119,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0092": 1.0,
+    "0408": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（121 vs [81, 120]），内容更完整；覆盖到保留件: {'0092': 1.0, '0408': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G016",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0309",
+   "members": [
+    {
+     "record_id": "0099",
+     "original_name": "2023.03.24 No.6472 鱼子酱[81+1P183M]",
+     "file_count": 82,
+     "total_bytes": 192445607,
+     "unique_dhash64": 82,
+     "mean_megapixels": 19.217,
+     "mean_quant_luma": 5.753,
+     "mean_bpp": 0.9966,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0309",
+     "original_name": "鱼子酱Fish NO.047 内购 克莱门禁欲 [121P 957.61 MB]",
+     "file_count": 122,
+     "total_bytes": 1004184405,
+     "unique_dhash64": 121,
+     "mean_megapixels": 29.891,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 2.2063,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0334",
+     "original_name": "鱼子酱Fish-6472-内购-克莱门禁欲",
+     "file_count": 120,
+     "total_bytes": 976533010,
+     "unique_dhash64": 120,
+     "mean_megapixels": 30.137,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 2.1602,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0345",
+     "original_name": "鱼子酱Fish-NO.6472-私购-克莱门禁欲-120P-1.31GB",
+     "file_count": 120,
+     "total_bytes": 1411539514,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.052,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.2397,
+     "progressive_count": 120,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0434",
+     "original_name": "鱼子酱Fish-私购-克莱门禁欲121P-908MB",
+     "file_count": 121,
+     "total_bytes": 951508249,
+     "unique_dhash64": 120,
+     "mean_megapixels": 30.137,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 2.0875,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0099": 1.0,
+    "0334": 1.0,
+    "0345": 1.0,
+    "0434": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（121 vs [82, 120, 120, 120]），内容更完整；覆盖到保留件: {'0099': 1.0, '0334': 1.0, '0345': 1.0, '0434': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G017",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0316",
+   "members": [
+    {
+     "record_id": "0101",
+     "original_name": "2023.04.07 No.6541 鱼子酱[82+1P185M]",
+     "file_count": 83,
+     "total_bytes": 194942014,
+     "unique_dhash64": 83,
+     "mean_megapixels": 19.212,
+     "mean_quant_luma": 5.754,
+     "mean_bpp": 0.996,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0316",
+     "original_name": "鱼子酱Fish NO.058 内购 魔力安全带 [138P1.90GB]",
+     "file_count": 139,
+     "total_bytes": 2042651048,
+     "unique_dhash64": 139,
+     "mean_megapixels": 29.91,
+     "mean_quant_luma": null,
+     "mean_bpp": 3.9195,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0346",
+     "original_name": "鱼子酱Fish-NO.6541-私购-魔力安全带-139P-1.9GB",
+     "file_count": 138,
+     "total_bytes": 2042598708,
+     "unique_dhash64": 138,
+     "mean_megapixels": 30.125,
+     "mean_quant_luma": null,
+     "mean_bpp": 3.929,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0101": 1.0,
+    "0346": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（139 vs [83, 138]），内容更完整；覆盖到保留件: {'0101': 1.0, '0346': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G018",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0348",
+   "members": [
+    {
+     "record_id": "0108",
+     "original_name": "2023.06.02 No.6852 鱼子酱[80+1P207M]",
+     "file_count": 81,
+     "total_bytes": 217150519,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.195,
+     "mean_quant_luma": 5.98,
+     "mean_bpp": 1.1126,
+     "progressive_count": 1,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0348",
+     "original_name": "鱼子酱Fish-NO.6852-内购-小海鱼-127P-1.41GB",
+     "file_count": 127,
+     "total_bytes": 1523713999,
+     "unique_dhash64": 127,
+     "mean_megapixels": 30.483,
+     "mean_quant_luma": 1.764,
+     "mean_bpp": 3.1306,
+     "progressive_count": 123,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0108": 0.938
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（127 vs [81]），内容更完整；覆盖到保留件: {'0108': 0.938}"
+  },
+  {
+   "group_id": "YZJ-G019",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0349",
+   "members": [
+    {
+     "record_id": "0109",
+     "original_name": "2023.06.09 No.6893 鱼子酱[81+1P225M]",
+     "file_count": 82,
+     "total_bytes": 236197155,
+     "unique_dhash64": 82,
+     "mean_megapixels": 19.234,
+     "mean_quant_luma": 5.716,
+     "mean_bpp": 1.2382,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0349",
+     "original_name": "鱼子酱Fish-NO.6893-内购-色劫-130P-1.44GB",
+     "file_count": 130,
+     "total_bytes": 1546991869,
+     "unique_dhash64": 130,
+     "mean_megapixels": 29.449,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.2336,
+     "progressive_count": 130,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0476",
+     "original_name": "鱼子酱Fish-私购-色劫130P-950MB",
+     "file_count": 130,
+     "total_bytes": 996481743,
+     "unique_dhash64": 130,
+     "mean_megapixels": 30.204,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 2.0301,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0109": 1.0,
+    "0476": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（130）；按真实画质/量化/bpp/来源干净择优保留0349。覆盖到保留件: {'0109': 1.0, '0476': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G020",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0350",
+   "members": [
+    {
+     "record_id": "0110",
+     "original_name": "2023.06.16 No.6935 鱼子酱[80+1P178M]",
+     "file_count": 81,
+     "total_bytes": 187683526,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.288,
+     "mean_quant_luma": 5.837,
+     "mean_bpp": 0.9634,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0350",
+     "original_name": "鱼子酱Fish-NO.6935-私购-红斑128P-1.68GB",
+     "file_count": 128,
+     "total_bytes": 1809510150,
+     "unique_dhash64": 128,
+     "mean_megapixels": 29.836,
+     "mean_quant_luma": 1.821,
+     "mean_bpp": 3.8188,
+     "progressive_count": 126,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0110": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（128 vs [81]），内容更完整；覆盖到保留件: {'0110': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G021",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0351",
+   "members": [
+    {
+     "record_id": "0111",
+     "original_name": "2023.06.21 No.6962鱼子酱Fish[81+1P192M]",
+     "file_count": 82,
+     "total_bytes": 201789943,
+     "unique_dhash64": 82,
+     "mean_megapixels": 19.229,
+     "mean_quant_luma": 5.753,
+     "mean_bpp": 1.0416,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0351",
+     "original_name": "鱼子酱Fish-NO.6962-内购-同桌的你-152P [152P-1.6GB]",
+     "file_count": 153,
+     "total_bytes": 1734064021,
+     "unique_dhash64": 152,
+     "mean_megapixels": 29.834,
+     "mean_quant_luma": 1.715,
+     "mean_bpp": 3.0656,
+     "progressive_count": 152,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0111": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（152 vs [82]），内容更完整；覆盖到保留件: {'0111': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G022",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0352",
+   "members": [
+    {
+     "record_id": "0113",
+     "original_name": "2023.07.07 No.7046 鱼子酱[80+1P295M]",
+     "file_count": 81,
+     "total_bytes": 309811584,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.155,
+     "mean_quant_luma": 5.716,
+     "mean_bpp": 1.6274,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0352",
+     "original_name": "鱼子酱Fish-NO.7046-私购-死库水-128P",
+     "file_count": 128,
+     "total_bytes": 2059354539,
+     "unique_dhash64": 128,
+     "mean_megapixels": 32.548,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.9545,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0113": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（128 vs [81]），内容更完整；覆盖到保留件: {'0113': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G023",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0410",
+   "members": [
+    {
+     "record_id": "0116",
+     "original_name": "2023.07.28 No.7158 鱼子酱[80+1P212M]",
+     "file_count": 81,
+     "total_bytes": 222635061,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.133,
+     "mean_quant_luma": 5.837,
+     "mean_bpp": 1.1506,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0237",
+     "original_name": "[Xiuren秀人网]2023.07.28 NO.7158 鱼子酱Fish[80+1P／667MB]",
+     "file_count": 81,
+     "total_bytes": 701399044,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.347,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.581,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0410",
+     "original_name": "鱼子酱Fish-私购-NO.7158-主人的密码-130P-2.84GB",
+     "file_count": 130,
+     "total_bytes": 3056942813,
+     "unique_dhash64": 130,
+     "mean_megapixels": 30.21,
+     "mean_quant_luma": null,
+     "mean_bpp": 6.2243,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0478",
+     "original_name": "鱼子酱Fish-私购-芭比",
+     "file_count": 130,
+     "total_bytes": 2128006970,
+     "unique_dhash64": 130,
+     "mean_megapixels": 30.074,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 4.3551,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0116": 1.0,
+    "0237": 1.0,
+    "0478": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（130）；按真实画质/量化/bpp/来源干净择优保留0410。覆盖到保留件: {'0116': 1.0, '0237': 1.0, '0478': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G024",
+   "decision": "deferred_keep_all",
+   "members": [
+    {
+     "record_id": "0117",
+     "original_name": "2023.08.11 No.7223 鱼子酱[79+1P176M]",
+     "file_count": 80,
+     "total_bytes": 184764620,
+     "unique_dhash64": 80,
+     "mean_megapixels": 19.091,
+     "mean_quant_luma": 5.838,
+     "mean_bpp": 0.9703,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0302",
+     "original_name": "鱼子酱Fish NO.040 内购 监狱 灰 7223 [130P929MB]",
+     "file_count": 131,
+     "total_bytes": 973356244,
+     "unique_dhash64": 131,
+     "mean_megapixels": 29.516,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 2.0067,
+     "progressive_count": 130,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0353",
+     "original_name": "鱼子酱Fish-NO.7223-私购-监狱-130P-1.55GB",
+     "file_count": 130,
+     "total_bytes": 1675784046,
+     "unique_dhash64": 130,
+     "mean_megapixels": 29.977,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.4441,
+     "progressive_count": 130,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0384",
+     "original_name": "鱼子酱Fish-内购-监狱嫌犯",
+     "file_count": 131,
+     "total_bytes": 891025919,
+     "unique_dhash64": 130,
+     "mean_megapixels": 28.147,
+     "mean_quant_luma": 4.759,
+     "mean_bpp": 1.9357,
+     "progressive_count": 130,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0496",
+     "original_name": "鱼子酱Fish（私拍）- NO.007 灰[130P-847.6M]",
+     "file_count": 130,
+     "total_bytes": 888794016,
+     "unique_dhash64": 130,
+     "mean_megapixels": 28.147,
+     "mean_quant_luma": 4.734,
+     "mean_bpp": 1.9457,
+     "progressive_count": 130,
+     "image_probe_errors": 0
+    }
+   ],
+   "basis": "全量dHash显示组内不是一个统一图集：0117/0302/0353 与 0384/0496 两簇互覆盖率仅0.4–0.89，疑似相关但不同作品；整组5目录保留待确认，不自动合并。"
+  },
+  {
+   "group_id": "YZJ-G025",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0354",
+   "members": [
+    {
+     "record_id": "0118",
+     "original_name": "2023.08.18 No.7254 鱼子酱[84+1P217M]",
+     "file_count": 85,
+     "total_bytes": 227863150,
+     "unique_dhash64": 85,
+     "mean_megapixels": 19.137,
+     "mean_quant_luma": 5.833,
+     "mean_bpp": 1.1204,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0354",
+     "original_name": "鱼子酱Fish-NO.7254-私购-早秋-130P-1.46GB",
+     "file_count": 130,
+     "total_bytes": 1569930070,
+     "unique_dhash64": 130,
+     "mean_megapixels": 29.896,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.2463,
+     "progressive_count": 130,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0118": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（130 vs [85]），内容更完整；覆盖到保留件: {'0118': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G026",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0332",
+   "members": [
+    {
+     "record_id": "0119",
+     "original_name": "2023.08.25 No.7288 鱼子酱[77+1P278M]",
+     "file_count": 78,
+     "total_bytes": 291527107,
+     "unique_dhash64": 78,
+     "mean_megapixels": 19.162,
+     "mean_quant_luma": 5.84,
+     "mean_bpp": 1.5582,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0224",
+     "original_name": "[XiuRen秀人网] 2023.08.25 NO.7288 鱼子酱Fish [77+1P-239MB]",
+     "file_count": 79,
+     "total_bytes": 251205966,
+     "unique_dhash64": 78,
+     "mean_megapixels": 19.162,
+     "mean_quant_luma": 5.766,
+     "mean_bpp": 1.3564,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0332",
+     "original_name": "鱼子酱Fish--NO.7288-私购-雨后海滩【107P-1.14GB】",
+     "file_count": 107,
+     "total_bytes": 1233186836,
+     "unique_dhash64": 107,
+     "mean_megapixels": 29.88,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.0865,
+     "progressive_count": 107,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0119": 0.974,
+    "0224": 0.987
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（107 vs [78, 78]），内容更完整；覆盖到保留件: {'0119': 0.974, '0224': 0.987}"
+  },
+  {
+   "group_id": "YZJ-G027",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0467",
+   "members": [
+    {
+     "record_id": "0121",
+     "original_name": "2023.09.08 No.7361 鱼子酱[81+1P170M]",
+     "file_count": 82,
+     "total_bytes": 178624852,
+     "unique_dhash64": 82,
+     "mean_megapixels": 19.387,
+     "mean_quant_luma": 5.836,
+     "mean_bpp": 0.9001,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0467",
+     "original_name": "鱼子酱Fish-私购-电竞女孩-NO.7361",
+     "file_count": 120,
+     "total_bytes": 1542211971,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.896,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.4373,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0121": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [82]），内容更完整；覆盖到保留件: {'0121': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G028",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0361",
+   "members": [
+    {
+     "record_id": "0122",
+     "original_name": "2023.09.15 No.7397 鱼子酱[85+1P223M]",
+     "file_count": 86,
+     "total_bytes": 234152467,
+     "unique_dhash64": 86,
+     "mean_megapixels": 19.256,
+     "mean_quant_luma": 5.833,
+     "mean_bpp": 1.1339,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0361",
+     "original_name": "鱼子酱Fish-NO7397-私购-小奶狗-125P-1.6GB",
+     "file_count": 125,
+     "total_bytes": 1728178155,
+     "unique_dhash64": 125,
+     "mean_megapixels": 30.14,
+     "mean_quant_luma": 1.034,
+     "mean_bpp": 3.6698,
+     "progressive_count": 6,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0122": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（125 vs [86]），内容更完整；覆盖到保留件: {'0122': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G029",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0355",
+   "members": [
+    {
+     "record_id": "0126",
+     "original_name": "2023.10.13 No.7507 鱼子酱[77+1P209M]",
+     "file_count": 78,
+     "total_bytes": 219601938,
+     "unique_dhash64": 76,
+     "mean_megapixels": 19.171,
+     "mean_quant_luma": 5.84,
+     "mean_bpp": 1.1762,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0355",
+     "original_name": "鱼子酱Fish-NO.7507-私购-长乐未央-120P-2.7GB",
+     "file_count": 120,
+     "total_bytes": 2902829997,
+     "unique_dhash64": 120,
+     "mean_megapixels": 43.24,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 4.4775,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0126": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [76]），内容更完整；覆盖到保留件: {'0126': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G030",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0411",
+   "members": [
+    {
+     "record_id": "0127",
+     "original_name": "2023.10.20 No.7544 鱼子酱[87+1P232M]",
+     "file_count": 88,
+     "total_bytes": 244260907,
+     "unique_dhash64": 88,
+     "mean_megapixels": 19.244,
+     "mean_quant_luma": 5.831,
+     "mean_bpp": 1.1557,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0411",
+     "original_name": "鱼子酱Fish-私购-NO.7544-冰蓝睡衣-121P-1.33GB",
+     "file_count": 121,
+     "total_bytes": 1436232527,
+     "unique_dhash64": 121,
+     "mean_megapixels": 29.734,
+     "mean_quant_luma": 1.691,
+     "mean_bpp": 3.176,
+     "progressive_count": 119,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0127": 0.989
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（121 vs [88]），内容更完整；覆盖到保留件: {'0127': 0.989}"
+  },
+  {
+   "group_id": "YZJ-G031",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0429",
+   "members": [
+    {
+     "record_id": "0128",
+     "original_name": "2023.10.27 NO.7576 鱼子酱Fish[84+1P／834MB]",
+     "file_count": 85,
+     "total_bytes": 875482099,
+     "unique_dhash64": 85,
+     "mean_megapixels": 19.38,
+     "mean_quant_luma": 1.008,
+     "mean_bpp": 4.2509,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0429",
+     "original_name": "鱼子酱Fish-私购-万圣节特辑警小囚-NO.7576-154P-2.11GB",
+     "file_count": 154,
+     "total_bytes": 2268083670,
+     "unique_dhash64": 154,
+     "mean_megapixels": 28.716,
+     "mean_quant_luma": 1.689,
+     "mean_bpp": 4.0787,
+     "progressive_count": 151,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0128": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（154 vs [85]），内容更完整；覆盖到保留件: {'0128': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G032",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0311",
+   "members": [
+    {
+     "record_id": "0129",
+     "original_name": "2023.11.03 NO.7614 鱼子酱Fish[80+1P／691MB]",
+     "file_count": 81,
+     "total_bytes": 725264412,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.399,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.6943,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0311",
+     "original_name": "鱼子酱Fish NO.049 内购 绿色薄纱 [120P2GB]",
+     "file_count": 121,
+     "total_bytes": 2185602103,
+     "unique_dhash64": 121,
+     "mean_megapixels": 41.353,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.4956,
+     "progressive_count": 120,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0475",
+     "original_name": "鱼子酱Fish-私购-绿色薄纱-NO.7614-120P-2GB",
+     "file_count": 120,
+     "total_bytes": 2186681163,
+     "unique_dhash64": 120,
+     "mean_megapixels": 41.696,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.5047,
+     "progressive_count": 120,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0129": 0.988,
+    "0475": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（121 vs [81, 120]），内容更完整；覆盖到保留件: {'0129': 0.988, '0475': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G033",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0301",
+   "members": [
+    {
+     "record_id": "0130",
+     "original_name": "2023.11.10 NO.7648 鱼子酱Fish[79+1P／718MB]",
+     "file_count": 80,
+     "total_bytes": 753591998,
+     "unique_dhash64": 80,
+     "mean_megapixels": 19.423,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.8804,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0301",
+     "original_name": "鱼子酱Fish NO.039 内购 嫁衣 [120P 1.53 GB]",
+     "file_count": 121,
+     "total_bytes": 1640876065,
+     "unique_dhash64": 121,
+     "mean_megapixels": 32.323,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.3037,
+     "progressive_count": 120,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0412",
+     "original_name": "鱼子酱Fish-私购-NO.7648-嫁衣-120P-1.52GB",
+     "file_count": 120,
+     "total_bytes": 1642699048,
+     "unique_dhash64": 120,
+     "mean_megapixels": 32.591,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.3136,
+     "progressive_count": 120,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0130": 1.0,
+    "0412": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（121 vs [80, 120]），内容更完整；覆盖到保留件: {'0130': 1.0, '0412': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G034",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0413",
+   "members": [
+    {
+     "record_id": "0132",
+     "original_name": "2023.11.24 NO.7721 鱼子酱Fish[79+1P／725MB]",
+     "file_count": 80,
+     "total_bytes": 760991075,
+     "unique_dhash64": 80,
+     "mean_megapixels": 19.44,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.9145,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0413",
+     "original_name": "鱼子酱Fish-私购-NO.7721-海棠-120P-1.54GB",
+     "file_count": 120,
+     "total_bytes": 1662848353,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.266,
+     "mean_quant_luma": 1.685,
+     "mean_bpp": 3.7751,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0132": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [80]），内容更完整；覆盖到保留件: {'0132': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G035",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0238",
+   "members": [
+    {
+     "record_id": "0133",
+     "original_name": "2023.12.01 NO.7752 鱼子酱Fish[80+1P／635MB]",
+     "file_count": 81,
+     "total_bytes": 666285702,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.44,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.385,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0238",
+     "original_name": "[Xiuren秀人网]2023.12.01 NO.7752 鱼子酱Fish[80+1P／635MB]",
+     "file_count": 81,
+     "total_bytes": 667392567,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.44,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.3906,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0133": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（81）；按真实画质/量化/bpp/来源干净择优保留0238。覆盖到保留件: {'0133': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G036",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0335",
+   "members": [
+    {
+     "record_id": "0134",
+     "original_name": "2023.12.08 NO.7786 鱼子酱Fish[80+1P／634MB]",
+     "file_count": 81,
+     "total_bytes": 665065188,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.426,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.3813,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0335",
+     "original_name": "鱼子酱Fish-7786-私拍-旖旎120p--1.42GB",
+     "file_count": 120,
+     "total_bytes": 1530703415,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.126,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.5073,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0479",
+     "original_name": "鱼子酱Fish-私购-花瓣旖旎-NO.7786-120P-1.27GB",
+     "file_count": 120,
+     "total_bytes": 1368988528,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.138,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.1364,
+     "progressive_count": 120,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0134": 0.988,
+    "0479": 0.992
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（120）；按真实画质/量化/bpp/来源干净择优保留0335。覆盖到保留件: {'0134': 0.988, '0479': 0.992}"
+  },
+  {
+   "group_id": "YZJ-G037",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0336",
+   "members": [
+    {
+     "record_id": "0135",
+     "original_name": "2023.12.15 NO.7817 鱼子酱Fish[84+1P／753MB]",
+     "file_count": 85,
+     "total_bytes": 790463955,
+     "unique_dhash64": 85,
+     "mean_megapixels": 19.455,
+     "mean_quant_luma": 1.008,
+     "mean_bpp": 3.8241,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0225",
+     "original_name": "[XiuRen秀人网] 2023.12.15 No.7817 鱼子酱Fish [84+1P----177MB]",
+     "file_count": 85,
+     "total_bytes": 185720532,
+     "unique_dhash64": 85,
+     "mean_megapixels": 8.647,
+     "mean_quant_luma": 1.751,
+     "mean_bpp": 2.0216,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0336",
+     "original_name": "鱼子酱Fish-7817-私购-第一次被强夺130P--2.42GB",
+     "file_count": 130,
+     "total_bytes": 2599993080,
+     "unique_dhash64": 130,
+     "mean_megapixels": 43.202,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.7061,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0135": 0.988,
+    "0225": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（130 vs [85, 85]），内容更完整；覆盖到保留件: {'0135': 0.988, '0225': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G038",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0274",
+   "members": [
+    {
+     "record_id": "0137",
+     "original_name": "2023.12.29 NO.7888 鱼子酱Fish[83+1P／702MB]",
+     "file_count": 84,
+     "total_bytes": 737005942,
+     "unique_dhash64": 84,
+     "mean_megapixels": 19.409,
+     "mean_quant_luma": 1.008,
+     "mean_bpp": 3.6178,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0226",
+     "original_name": "[XiuRen秀人网] 2023.12.29 No.7888 鱼子酱Fish [83+1P----169MB]",
+     "file_count": 84,
+     "total_bytes": 177219048,
+     "unique_dhash64": 84,
+     "mean_megapixels": 8.626,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 1.9577,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0274",
+     "original_name": "鱼子酱Fish NO.006 内购无水印 暗墙五 尾随 [130P 1.33 GB]",
+     "file_count": 131,
+     "total_bytes": 1433424647,
+     "unique_dhash64": 131,
+     "mean_megapixels": 28.892,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.0314,
+     "progressive_count": 130,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0356",
+     "original_name": "鱼子酱Fish-NO.7888-内购-暗墙五-尾随 [130P-1.33GB-无水印]",
+     "file_count": 131,
+     "total_bytes": 1435005365,
+     "unique_dhash64": 130,
+     "mean_megapixels": 29.113,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.0357,
+     "progressive_count": 130,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0137": 0.988,
+    "0226": 0.988,
+    "0356": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（131 vs [84, 84, 130]），内容更完整；覆盖到保留件: {'0137': 0.988, '0226': 0.988, '0356': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G039",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0294",
+   "members": [
+    {
+     "record_id": "0138",
+     "original_name": "2024.01.05 NO.7920 鱼子酱Fish[81+1P／682MB]",
+     "file_count": 82,
+     "total_bytes": 716375668,
+     "unique_dhash64": 82,
+     "mean_megapixels": 19.44,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.5952,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0294",
+     "original_name": "鱼子酱Fish NO.029 内购无水印 粉色比基尼 [124P 1.30 GB]",
+     "file_count": 125,
+     "total_bytes": 1392078111,
+     "unique_dhash64": 125,
+     "mean_megapixels": 29.056,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.0609,
+     "progressive_count": 124,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0357",
+     "original_name": "鱼子酱Fish-NO.7920-内购-粉色比基尼-124P-1.29GB",
+     "file_count": 125,
+     "total_bytes": 1393827509,
+     "unique_dhash64": 124,
+     "mean_megapixels": 29.289,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.0659,
+     "progressive_count": 124,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0138": 0.976,
+    "0357": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（125 vs [82, 124]），内容更完整；覆盖到保留件: {'0138': 0.976, '0357': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G040",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0337",
+   "members": [
+    {
+     "record_id": "0141",
+     "original_name": "2024.01.26 NO.8026 鱼子酱Fish[80+1P／581MB]",
+     "file_count": 82,
+     "total_bytes": 610320505,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.429,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.0992,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0337",
+     "original_name": "鱼子酱Fish-8026-内购-危险边缘",
+     "file_count": 121,
+     "total_bytes": 1391578539,
+     "unique_dhash64": 121,
+     "mean_megapixels": 29.29,
+     "mean_quant_luma": 1.672,
+     "mean_bpp": 3.1452,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0141": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（121 vs [81]），内容更完整；覆盖到保留件: {'0141': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G041",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0358",
+   "members": [
+    {
+     "record_id": "0142",
+     "original_name": "2024.02.02 NO.8056 鱼子酱Fish[80+1P／694MB]",
+     "file_count": 82,
+     "total_bytes": 729141169,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.441,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.6998,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0358",
+     "original_name": "鱼子酱Fish-NO.8056-内购-黑色轻透 [100P-1.2GB]",
+     "file_count": 100,
+     "total_bytes": 1288877361,
+     "unique_dhash64": 100,
+     "mean_megapixels": 30.063,
+     "mean_quant_luma": 1.224,
+     "mean_bpp": 3.4421,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0392",
+     "original_name": "鱼子酱Fish-内购-黑色轻透-NO.8056 [100P-1.2GB]",
+     "file_count": 101,
+     "total_bytes": 1289755441,
+     "unique_dhash64": 100,
+     "mean_megapixels": 30.063,
+     "mean_quant_luma": 1.224,
+     "mean_bpp": 3.4421,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0142": 1.0,
+    "0392": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（100）；按真实画质/量化/bpp/来源干净择优保留0358。覆盖到保留件: {'0142': 1.0, '0392': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G042",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0239",
+   "members": [
+    {
+     "record_id": "0147",
+     "original_name": "2024.03.15 NO.8244 鱼子酱Fish[80+1P／629MB]",
+     "file_count": 81,
+     "total_bytes": 660456367,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.393,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.3638,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0239",
+     "original_name": "[Xiuren秀人网]2024.03.15 NO.8244 鱼子酱Fish[80+1P／629MB]",
+     "file_count": 81,
+     "total_bytes": 661563232,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.393,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.3694,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0147": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（81）；按真实画质/量化/bpp/来源干净择优保留0239。覆盖到保留件: {'0147': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G043",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0240",
+   "members": [
+    {
+     "record_id": "0148",
+     "original_name": "2024.03.22 NO.8278 鱼子酱Fish[80+1P／718MB]",
+     "file_count": 81,
+     "total_bytes": 753641083,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.44,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.8289,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0240",
+     "original_name": "[Xiuren秀人网]2024.03.22 NO.8278 鱼子酱Fish[80+1P／718MB]",
+     "file_count": 81,
+     "total_bytes": 754747964,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.44,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.8345,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0148": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（81）；按真实画质/量化/bpp/来源干净择优保留0240。覆盖到保留件: {'0148': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G044",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0359",
+   "members": [
+    {
+     "record_id": "0151",
+     "original_name": "2024.04.19 NO.8428 鱼子酱Fish[81+1P／709MB]",
+     "file_count": 82,
+     "total_bytes": 743682087,
+     "unique_dhash64": 82,
+     "mean_megapixels": 19.44,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.7323,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0241",
+     "original_name": "[Xiuren秀人网]2024.04.19 NO.8428 鱼子酱Fish[81+1P／709MB]",
+     "file_count": 82,
+     "total_bytes": 744802617,
+     "unique_dhash64": 82,
+     "mean_megapixels": 19.44,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.7379,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0359",
+     "original_name": "鱼子酱Fish-NO.8428-私购-花瓣浴 [120P-1.31GB]",
+     "file_count": 120,
+     "total_bytes": 1449578575,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.261,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.303,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0151": 0.988,
+    "0241": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [82, 82]），内容更完整；覆盖到保留件: {'0151': 0.988, '0241': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G045",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0360",
+   "members": [
+    {
+     "record_id": "0153",
+     "original_name": "2024.05.10 NO.8516 鱼子酱Fish[80+1P／674MB]",
+     "file_count": 81,
+     "total_bytes": 706972570,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.427,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.5938,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0360",
+     "original_name": "鱼子酱Fish-NO.8516-内购-破碎衬衫 [120P-1.31GB]",
+     "file_count": 120,
+     "total_bytes": 1414413315,
+     "unique_dhash64": 119,
+     "mean_megapixels": 29.031,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.2463,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0153": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（119 vs [81]），内容更完整；覆盖到保留件: {'0153': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G046",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0242",
+   "members": [
+    {
+     "record_id": "0156",
+     "original_name": "2024.05.31 NO.8639 鱼子酱Fish[80+1P／673MB]",
+     "file_count": 81,
+     "total_bytes": 706492884,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.44,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.5894,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0242",
+     "original_name": "[Xiuren秀人网]2024.05.31 NO.8639 鱼子酱Fish[80+1P／673MB]",
+     "file_count": 81,
+     "total_bytes": 707599765,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.44,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.595,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0156": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（81）；按真实画质/量化/bpp/来源干净择优保留0242。覆盖到保留件: {'0156': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G047",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0268",
+   "members": [
+    {
+     "record_id": "0157",
+     "original_name": "2024.06.07 NO.8675 鱼子酱Fish[80+1P／676MB]",
+     "file_count": 81,
+     "total_bytes": 709988895,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.376,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.619,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0268",
+     "original_name": "鱼子酱-内购-8675-性感秘书[80P+40P--1.44GB]",
+     "file_count": 120,
+     "total_bytes": 1549973075,
+     "unique_dhash64": 120,
+     "mean_megapixels": 32.159,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.2049,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0157": 0.975
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [81]），内容更完整；覆盖到保留件: {'0157': 0.975}"
+  },
+  {
+   "group_id": "YZJ-G048",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0243",
+   "members": [
+    {
+     "record_id": "0158",
+     "original_name": "2024.06.14 NO.8709 鱼子酱Fish[79+1P／688MB]",
+     "file_count": 80,
+     "total_bytes": 722294187,
+     "unique_dhash64": 80,
+     "mean_megapixels": 19.38,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.7274,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0243",
+     "original_name": "[Xiuren秀人网]2024.06.14 NO.8709 鱼子酱Fish[79+1P／688MB]",
+     "file_count": 80,
+     "total_bytes": 723829867,
+     "unique_dhash64": 80,
+     "mean_megapixels": 19.38,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.7353,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0158": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（80）；按真实画质/量化/bpp/来源干净择优保留0243。覆盖到保留件: {'0158': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G049",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0244",
+   "members": [
+    {
+     "record_id": "0159",
+     "original_name": "2024.06.21 NO.8743 鱼子酱Fish[80+1P／656MB]",
+     "file_count": 81,
+     "total_bytes": 689014079,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.37,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.5127,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0244",
+     "original_name": "[Xiuren秀人网]2024.06.21 NO.8743 鱼子酱Fish[80+1P／656MB]",
+     "file_count": 81,
+     "total_bytes": 690568955,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.37,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.5206,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0159": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（81）；按真实画质/量化/bpp/来源干净择优保留0244。覆盖到保留件: {'0159': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G050",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0245",
+   "members": [
+    {
+     "record_id": "0160",
+     "original_name": "2024.06.28 NO.8778 鱼子酱Fish[80+1P／726MB]",
+     "file_count": 81,
+     "total_bytes": 762169677,
+     "unique_dhash64": 80,
+     "mean_megapixels": 19.408,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.8791,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0245",
+     "original_name": "[Xiuren秀人网]2024.06.28 NO.8778 鱼子酱Fish[80+1P／726MB]",
+     "file_count": 81,
+     "total_bytes": 763724553,
+     "unique_dhash64": 80,
+     "mean_megapixels": 19.408,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.887,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0160": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（80）；按真实画质/量化/bpp/来源干净择优保留0245。覆盖到保留件: {'0160': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G051",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0247",
+   "members": [
+    {
+     "record_id": "0162",
+     "original_name": "2024.07.19 NO.8892 鱼子酱Fish[80+1P／696MB]",
+     "file_count": 81,
+     "total_bytes": 730800445,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.418,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.7166,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0247",
+     "original_name": "[Xiuren秀人网]2024.07.19 NO.8892 鱼子酱Fish[80+1P／696MB]",
+     "file_count": 81,
+     "total_bytes": 732355321,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.418,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.7245,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0162": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（81）；按真实画质/量化/bpp/来源干净择优保留0247。覆盖到保留件: {'0162': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G052",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0248",
+   "members": [
+    {
+     "record_id": "0163",
+     "original_name": "2024.07.26 NO.8927 鱼子酱Fish[80+1P／779MB]",
+     "file_count": 81,
+     "total_bytes": 817354645,
+     "unique_dhash64": 80,
+     "mean_megapixels": 19.392,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 4.1621,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0248",
+     "original_name": "[Xiuren秀人网]2024.07.26 NO.8927 鱼子酱Fish[80+1P／779MB]",
+     "file_count": 81,
+     "total_bytes": 818909521,
+     "unique_dhash64": 80,
+     "mean_megapixels": 19.392,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 4.1701,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0163": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（80）；按真实画质/量化/bpp/来源干净择优保留0248。覆盖到保留件: {'0163': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G053",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0227",
+   "members": [
+    {
+     "record_id": "0185",
+     "original_name": "2025.01.26 NO.9835 鱼子酱Fish[80+1P／678MB]",
+     "file_count": 81,
+     "total_bytes": 711344521,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.236,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.6488,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0227",
+     "original_name": "[XiuRen秀人网] 2025.01.26 No.9835 鱼子酱Fish 《释放的秘密》[120P／1.03GB]",
+     "file_count": 120,
+     "total_bytes": 1113837612,
+     "unique_dhash64": 120,
+     "mean_megapixels": 27.756,
+     "mean_quant_luma": 2.47,
+     "mean_bpp": 2.6417,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0185": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [81]），内容更完整；覆盖到保留件: {'0185': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G054",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0228",
+   "members": [
+    {
+     "record_id": "0186",
+     "original_name": "2025.02.19 NO.9907 鱼子酱Fish[80+1P／790MB]",
+     "file_count": 81,
+     "total_bytes": 829025450,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.384,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 4.2222,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0228",
+     "original_name": "[XiuRen秀人网] 2025.02.19 No.9907 鱼子酱Fish 《许愿》[160P／1.63GB]",
+     "file_count": 160,
+     "total_bytes": 1762706497,
+     "unique_dhash64": 160,
+     "mean_megapixels": 32.141,
+     "mean_quant_luma": 3.044,
+     "mean_bpp": 2.6081,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0186": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（160 vs [81]），内容更完整；覆盖到保留件: {'0186': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G055",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0229",
+   "members": [
+    {
+     "record_id": "0187",
+     "original_name": "2025.02.28 NO.9953 鱼子酱Fish[80+1P／713MB]",
+     "file_count": 81,
+     "total_bytes": 748258665,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.398,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.809,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0229",
+     "original_name": "[XiuRen秀人网] 2025.02.28 No.9953 鱼子酱Fish 《女士优先》[120P／1.19GB]",
+     "file_count": 120,
+     "total_bytes": 1280018614,
+     "unique_dhash64": 120,
+     "mean_megapixels": 28.192,
+     "mean_quant_luma": 2.148,
+     "mean_bpp": 3.0126,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0187": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [81]），内容更完整；覆盖到保留件: {'0187': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G056",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0231",
+   "members": [
+    {
+     "record_id": "0188",
+     "original_name": "2025.03.14 NO.10023 鱼子酱Fish[80+1P／682MB]",
+     "file_count": 81,
+     "total_bytes": 716272526,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.516,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.6289,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0231",
+     "original_name": "[XiuRen秀人网] 2025.03.14 No.10023 鱼子酱Fish 《三月一》写真[120P／1.30GB]",
+     "file_count": 120,
+     "total_bytes": 1405782231,
+     "unique_dhash64": 120,
+     "mean_megapixels": 28.125,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 3.3436,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0188": 0.988
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [81]），内容更完整；覆盖到保留件: {'0188': 0.988}"
+  },
+  {
+   "group_id": "YZJ-G057",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0369",
+   "members": [
+    {
+     "record_id": "0196",
+     "original_name": "2025.07.11 NO.10542 鱼子酱Fish[80+1P／743MB]",
+     "file_count": 81,
+     "total_bytes": 779362458,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.377,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.973,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0369",
+     "original_name": "鱼子酱Fish-内购--10542-披萨pizza [120P+1.24G]",
+     "file_count": 120,
+     "total_bytes": 1332204798,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.316,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 3.0386,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0196": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [81]），内容更完整；覆盖到保留件: {'0196': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G058",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0362",
+   "members": [
+    {
+     "record_id": "0200",
+     "original_name": "2025.08.08 NO.10635 鱼子酱Fish[79+1P／743MB]",
+     "file_count": 84,
+     "total_bytes": 780275157,
+     "unique_dhash64": 81,
+     "mean_megapixels": 19.016,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 4.0439,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0362",
+     "original_name": "鱼子酱Fish-《按摩》-内购",
+     "file_count": 120,
+     "total_bytes": 1865273618,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.175,
+     "mean_quant_luma": null,
+     "mean_bpp": 4.2806,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0376",
+     "original_name": "鱼子酱Fish-内购-NO.215-10635按摩 [120P 1.14GB]",
+     "file_count": 120,
+     "total_bytes": 1228028559,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.175,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 2.816,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0200": 0.988,
+    "0376": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（120）；按真实画质/量化/bpp/来源干净择优保留0362。覆盖到保留件: {'0200': 0.988, '0376': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G059",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0397",
+   "members": [
+    {
+     "record_id": "0203",
+     "original_name": "2025.08.29 NO.10711 鱼子酱Fish[74+1P／641MB]",
+     "file_count": 79,
+     "total_bytes": 673395802,
+     "unique_dhash64": 76,
+     "mean_megapixels": 18.977,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 3.7299,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0397",
+     "original_name": "鱼子酱Fish-白护士-内购",
+     "file_count": 120,
+     "total_bytes": 3531417162,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.344,
+     "mean_quant_luma": null,
+     "mean_bpp": 8.0328,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0203": 0.987
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [76]），内容更完整；覆盖到保留件: {'0203': 0.987}"
+  },
+  {
+   "group_id": "YZJ-G060",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0390",
+   "members": [
+    {
+     "record_id": "0207",
+     "original_name": "2025.10.24 NO.10911 鱼子酱Fish[76+1P／722MB]",
+     "file_count": 77,
+     "total_bytes": 757771526,
+     "unique_dhash64": 77,
+     "mean_megapixels": 19.43,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 4.0518,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0390",
+     "original_name": "鱼子酱Fish-内购-跳蛋-NO.247",
+     "file_count": 123,
+     "total_bytes": 860399268,
+     "unique_dhash64": 122,
+     "mean_megapixels": 29.355,
+     "mean_quant_luma": 6.908,
+     "mean_bpp": 1.9234,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0207": 0.987
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（122 vs [77]），内容更完整；覆盖到保留件: {'0207': 0.987}"
+  },
+  {
+   "group_id": "YZJ-G061",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0326",
+   "members": [
+    {
+     "record_id": "0216",
+     "original_name": "2025.12.31 NO.11186 鱼子酱Fish[78+1P／812MB]",
+     "file_count": 79,
+     "total_bytes": 852409172,
+     "unique_dhash64": 79,
+     "mean_megapixels": 19.478,
+     "mean_quant_luma": 1.009,
+     "mean_bpp": 4.4347,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0326",
+     "original_name": "鱼子酱Fish NO.231 11186 催眠地铁 [120P 1.28GB]",
+     "file_count": 120,
+     "total_bytes": 1379137579,
+     "unique_dhash64": 120,
+     "mean_megapixels": 26.32,
+     "mean_quant_luma": 1.473,
+     "mean_bpp": 3.4933,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0216": 0.987
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [79]），内容更完整；覆盖到保留件: {'0216': 0.987}"
+  },
+  {
+   "group_id": "YZJ-G062",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0308",
+   "members": [
+    {
+     "record_id": "0223",
+     "original_name": "[XIUREN秀人网] 2023.03.17 NO.6436 鱼子酱Fish [82P-790MB]",
+     "file_count": 83,
+     "total_bytes": 827103596,
+     "unique_dhash64": 83,
+     "mean_megapixels": 19.4,
+     "mean_quant_luma": 1.008,
+     "mean_bpp": 4.1095,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0308",
+     "original_name": "鱼子酱Fish NO.046 内购 考试危机 [145P／1.65GB]",
+     "file_count": 146,
+     "total_bytes": 1915500446,
+     "unique_dhash64": 146,
+     "mean_megapixels": 27.93,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 3.7463,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0368",
+     "original_name": "鱼子酱Fish-内购- NO.013 考试危机[145P-906.8M]",
+     "file_count": 145,
+     "total_bytes": 950830369,
+     "unique_dhash64": 145,
+     "mean_megapixels": 28.121,
+     "mean_quant_luma": 6.891,
+     "mean_bpp": 1.8624,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0424",
+     "original_name": "鱼子酱Fish-私购-《考试危机》[145P1.65GB]",
+     "file_count": 145,
+     "total_bytes": 1916434396,
+     "unique_dhash64": 145,
+     "mean_megapixels": 28.121,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 3.7561,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0223": 0.988,
+    "0368": 1.0,
+    "0424": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（146 vs [83, 145, 145]），内容更完整；覆盖到保留件: {'0223': 0.988, '0368': 1.0, '0424': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G063",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0317",
+   "members": [
+    {
+     "record_id": "0252",
+     "original_name": "鱼子酱 Fish-私购- 奶液喷射裸体【1.65GB (130P)】",
+     "file_count": 260,
+     "total_bytes": 1782429779,
+     "unique_dhash64": 130,
+     "mean_megapixels": 29.379,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.732,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0317",
+     "original_name": "鱼子酱Fish NO.059 内购 奶液喷射 模特招聘 [130P 1.66GB]",
+     "file_count": 131,
+     "total_bytes": 1764006902,
+     "unique_dhash64": 131,
+     "mean_megapixels": 29.156,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 3.6871,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0420",
+     "original_name": "鱼子酱Fish-私购-《用爱发电》[130P1.62GB]",
+     "file_count": 130,
+     "total_bytes": 1764838822,
+     "unique_dhash64": 130,
+     "mean_megapixels": 29.379,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 3.6973,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0442",
+     "original_name": "鱼子酱Fish-私购-奶液喷射 [130P1.66GB]",
+     "file_count": 130,
+     "total_bytes": 1788596503,
+     "unique_dhash64": 130,
+     "mean_megapixels": 29.379,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.7461,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0252": 1.0,
+    "0420": 1.0,
+    "0442": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（131 vs [130, 130, 130]），内容更完整；覆盖到保留件: {'0252': 1.0, '0420': 1.0, '0442': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G064",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0318",
+   "members": [
+    {
+     "record_id": "0253",
+     "original_name": "鱼子酱 Fish-私购- 真空露奶【120P-216M】",
+     "file_count": 240,
+     "total_bytes": 227024670,
+     "unique_dhash64": 119,
+     "mean_megapixels": 28.655,
+     "mean_quant_luma": 23.078,
+     "mean_bpp": 0.5293,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0318",
+     "original_name": "鱼子酱Fish NO.060 内购 牛仔情趣真空 [120P 705MB]",
+     "file_count": 121,
+     "total_bytes": 741152178,
+     "unique_dhash64": 120,
+     "mean_megapixels": 28.419,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 1.7376,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0463",
+     "original_name": "鱼子酱Fish-私购-牛仔情趣真空 [120P705MB]",
+     "file_count": 120,
+     "total_bytes": 740973478,
+     "unique_dhash64": 119,
+     "mean_megapixels": 28.655,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 1.7299,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0253": 1.0,
+    "0463": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [119, 119]），内容更完整；覆盖到保留件: {'0253': 1.0, '0463': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G065",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0254",
+   "members": [
+    {
+     "record_id": "0254",
+     "original_name": "鱼子酱 Fish-私购-《一点甜》 【2.12G】",
+     "file_count": 260,
+     "total_bytes": 2286311781,
+     "unique_dhash64": 130,
+     "mean_megapixels": 28.603,
+     "mean_quant_luma": null,
+     "mean_bpp": 4.9786,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0428",
+     "original_name": "鱼子酱Fish-私购-一点甜 [130P838MB]",
+     "file_count": 130,
+     "total_bytes": 878717063,
+     "unique_dhash64": 130,
+     "mean_megapixels": 28.603,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 1.9109,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0428": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（130）；按真实画质/量化/bpp/来源干净择优保留0254。覆盖到保留件: {'0428': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G066",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0436",
+   "members": [
+    {
+     "record_id": "0255",
+     "original_name": "鱼子酱 Fish-私购-《入学体检》【140P-2.13GB】",
+     "file_count": 280,
+     "total_bytes": 2297095703,
+     "unique_dhash64": 140,
+     "mean_megapixels": 29.359,
+     "mean_quant_luma": null,
+     "mean_bpp": 4.505,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0436",
+     "original_name": "鱼子酱Fish-私购-入学体检[140P3.42GB]",
+     "file_count": 140,
+     "total_bytes": 3680899885,
+     "unique_dhash64": 140,
+     "mean_megapixels": 29.359,
+     "mean_quant_luma": null,
+     "mean_bpp": 7.2142,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0255": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（140）；按真实画质/量化/bpp/来源干净择优保留0436。覆盖到保留件: {'0255': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G067",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0257",
+   "members": [
+    {
+     "record_id": "0257",
+     "original_name": "鱼子酱 Fish-私购-《我准备了一个小惊喜》【127P1.23G】",
+     "file_count": 254,
+     "total_bytes": 1322626866,
+     "unique_dhash64": 120,
+     "mean_megapixels": 23.677,
+     "mean_quant_luma": 1.507,
+     "mean_bpp": 3.3196,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0303",
+     "original_name": "鱼子酱Fish NO.041 内购 锦绣性感 [127P 1.23GB]",
+     "file_count": 128,
+     "total_bytes": 1343582541,
+     "unique_dhash64": 119,
+     "mean_megapixels": 23.494,
+     "mean_quant_luma": 1.343,
+     "mean_bpp": 3.4001,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0487",
+     "original_name": "鱼子酱Fish-私购-锦绣性感 [127P1.23GB]",
+     "file_count": 127,
+     "total_bytes": 1343495498,
+     "unique_dhash64": 118,
+     "mean_megapixels": 23.677,
+     "mean_quant_luma": 1.343,
+     "mean_bpp": 3.4064,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0303": 0.992,
+    "0487": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（120 vs [119, 118]），内容更完整；覆盖到保留件: {'0303': 0.992, '0487': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G068",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0259",
+   "members": [
+    {
+     "record_id": "0258",
+     "original_name": "鱼子酱 Fish-私购-《毛绒情趣番外》",
+     "file_count": 262,
+     "total_bytes": 1309804960,
+     "unique_dhash64": 131,
+     "mean_megapixels": 23.238,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.2303,
+     "progressive_count": 131,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0259",
+     "original_name": "鱼子酱 Fish-私购-《毛绒情趣番外》 【131P-1.34G】",
+     "file_count": 262,
+     "total_bytes": 1440377243,
+     "unique_dhash64": 131,
+     "mean_megapixels": 23.239,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.59,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0258": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（131）；按真实画质/量化/bpp/来源干净择优保留0259。覆盖到保留件: {'0258': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G069",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0290",
+   "members": [
+    {
+     "record_id": "0260",
+     "original_name": "鱼子酱 Fish-私购-《独角戏》【1.51GB (110P)】",
+     "file_count": 220,
+     "total_bytes": 1628059885,
+     "unique_dhash64": 110,
+     "mean_megapixels": 27.95,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 4.2398,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0290",
+     "original_name": "鱼子酱Fish NO.025 内购无水印 独角戏 [110P 1.51GB]",
+     "file_count": 111,
+     "total_bytes": 1634576046,
+     "unique_dhash64": 111,
+     "mean_megapixels": 27.7,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 4.2426,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0465",
+     "original_name": "鱼子酱Fish-私购-独角戏 [110P1.51GB]",
+     "file_count": 110,
+     "total_bytes": 1634407986,
+     "unique_dhash64": 110,
+     "mean_megapixels": 27.95,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 4.2571,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0260": 1.0,
+    "0465": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（111 vs [110, 110]），内容更完整；覆盖到保留件: {'0260': 1.0, '0465': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G070",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0278",
+   "members": [
+    {
+     "record_id": "0261",
+     "original_name": "鱼子酱 Fish-私购-《白丝雪花》[117P-1.11GB]",
+     "file_count": 117,
+     "total_bytes": 1192857036,
+     "unique_dhash64": 116,
+     "mean_megapixels": 22.056,
+     "mean_quant_luma": 1.697,
+     "mean_bpp": 3.7179,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0278",
+     "original_name": "鱼子酱Fish NO.010 内购无水印 白丝雪花 写真[117P／1.11GB]",
+     "file_count": 118,
+     "total_bytes": 1190449067,
+     "unique_dhash64": 117,
+     "mean_megapixels": 21.871,
+     "mean_quant_luma": 1.341,
+     "mean_bpp": 3.709,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0261": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（117 vs [116]），内容更完整；覆盖到保留件: {'0261': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G071",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0262",
+   "members": [
+    {
+     "record_id": "0262",
+     "original_name": "鱼子酱 Fish-私购-《禁的十三天》 [124P-3.11G]",
+     "file_count": 249,
+     "total_bytes": 6689416858,
+     "unique_dhash64": 124,
+     "mean_megapixels": 29.438,
+     "mean_quant_luma": null,
+     "mean_bpp": 7.3577,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0267",
+     "original_name": "鱼子酱 Fish-私购-禁的十三天 [124P-3.11G]",
+     "file_count": 248,
+     "total_bytes": 3345214285,
+     "unique_dhash64": 124,
+     "mean_megapixels": 29.438,
+     "mean_quant_luma": null,
+     "mean_bpp": 7.3577,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0304",
+     "original_name": "鱼子酱Fish NO.042 内购 禁的十三天 [122P 3.09GB]",
+     "file_count": 123,
+     "total_bytes": 3327723797,
+     "unique_dhash64": 123,
+     "mean_megapixels": 29.177,
+     "mean_quant_luma": null,
+     "mean_bpp": 7.4035,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0400",
+     "original_name": "鱼子酱Fish-私房- NO.009 禁的十三天[124P-1.93G]",
+     "file_count": 124,
+     "total_bytes": 2073195591,
+     "unique_dhash64": 124,
+     "mean_megapixels": 29.438,
+     "mean_quant_luma": null,
+     "mean_bpp": 4.5584,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0470",
+     "original_name": "鱼子酱Fish-私购-禁的十三天 [122P3.09GB]",
+     "file_count": 122,
+     "total_bytes": 3327671457,
+     "unique_dhash64": 122,
+     "mean_megapixels": 29.415,
+     "mean_quant_luma": null,
+     "mean_bpp": 7.4427,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0267": 1.0,
+    "0304": 0.992,
+    "0400": 1.0,
+    "0470": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（124）；按真实画质/量化/bpp/来源干净择优保留0262。覆盖到保留件: {'0267': 1.0, '0304': 0.992, '0400': 1.0, '0470': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G072",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0490",
+   "members": [
+    {
+     "record_id": "0265",
+     "original_name": "鱼子酱 Fish-私购-《雨后彩虹》 [140P-895MB]",
+     "file_count": 280,
+     "total_bytes": 939612212,
+     "unique_dhash64": 139,
+     "mean_megapixels": 28.067,
+     "mean_quant_luma": 5.592,
+     "mean_bpp": 1.9393,
+     "progressive_count": 3,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0490",
+     "original_name": "鱼子酱Fish-私购-雨后彩虹 [140P1.62GB]",
+     "file_count": 140,
+     "total_bytes": 1745592782,
+     "unique_dhash64": 140,
+     "mean_megapixels": 28.056,
+     "mean_quant_luma": 1.773,
+     "mean_bpp": 3.5559,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0265": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（140 vs [139]），内容更完整；覆盖到保留件: {'0265': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G073",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0270",
+   "members": [
+    {
+     "record_id": "0270",
+     "original_name": "鱼子酱Fish NO.001 内购无水印 JK写真 游乐园 [120P／1.32GB]",
+     "file_count": 121,
+     "total_bytes": 1426883253,
+     "unique_dhash64": 121,
+     "mean_megapixels": 28.897,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.2644,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0329",
+     "original_name": "鱼子酱Fish 内购无水印 制服短裙JK 黑色蕾丝内衣[120P 1.3G]",
+     "file_count": 120,
+     "total_bytes": 1426830913,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.136,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.2698,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0372",
+     "original_name": "鱼子酱Fish-内购-JK写真[120P-1.27GB]",
+     "file_count": 120,
+     "total_bytes": 1371811296,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.136,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 3.1455,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0329": 1.0,
+    "0372": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（121 vs [120, 120]），内容更完整；覆盖到保留件: {'0329': 1.0, '0372': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G074",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0271",
+   "members": [
+    {
+     "record_id": "0271",
+     "original_name": "鱼子酱Fish NO.002 内购无水印 K透明内衣 [104P1.19GB]",
+     "file_count": 105,
+     "total_bytes": 1280545480,
+     "unique_dhash64": 105,
+     "mean_megapixels": 26.718,
+     "mean_quant_luma": 1.007,
+     "mean_bpp": 3.5953,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0328",
+     "original_name": "鱼子酱Fish 内购无水印 制服短裙JK 灰色透明内衣[104P 1.2G]",
+     "file_count": 104,
+     "total_bytes": 1280493140,
+     "unique_dhash64": 104,
+     "mean_megapixels": 26.973,
+     "mean_quant_luma": 1.007,
+     "mean_bpp": 3.6047,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0406",
+     "original_name": "鱼子酱Fish-私购-JK透明内衣套装【104P1.18G】",
+     "file_count": 104,
+     "total_bytes": 1282285356,
+     "unique_dhash64": 104,
+     "mean_megapixels": 26.973,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.6096,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0328": 1.0,
+    "0406": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（105 vs [104, 104]），内容更完整；覆盖到保留件: {'0328': 1.0, '0406': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G075",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0272",
+   "members": [
+    {
+     "record_id": "0272",
+     "original_name": "鱼子酱Fish NO.004 内购无水印 埃吉桑 [120P 1.50 GB]",
+     "file_count": 121,
+     "total_bytes": 1613564461,
+     "unique_dhash64": 121,
+     "mean_megapixels": 29.194,
+     "mean_quant_luma": 1.685,
+     "mean_bpp": 3.6489,
+     "progressive_count": 117,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0330",
+     "original_name": "鱼子酱Fish 内购无水印 透明白衬红带黑丝[120P 1.5G]",
+     "file_count": 120,
+     "total_bytes": 1613512121,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.436,
+     "mean_quant_luma": 1.685,
+     "mean_bpp": 3.6575,
+     "progressive_count": 117,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0330": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（121 vs [120]），内容更完整；覆盖到保留件: {'0330': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G076",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0273",
+   "members": [
+    {
+     "record_id": "0273",
+     "original_name": "鱼子酱Fish NO.005 内购无水印 暗墙 [168P 4.97GB]",
+     "file_count": 169,
+     "total_bytes": 5339035532,
+     "unique_dhash64": 165,
+     "mean_megapixels": 28.678,
+     "mean_quant_luma": null,
+     "mean_bpp": 8.8262,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0455",
+     "original_name": "鱼子酱Fish-私购-暗墙 [168P4.97GB]",
+     "file_count": 168,
+     "total_bytes": 5338983192,
+     "unique_dhash64": 164,
+     "mean_megapixels": 28.848,
+     "mean_quant_luma": null,
+     "mean_bpp": 8.8631,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0455": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（165 vs [164]），内容更完整；覆盖到保留件: {'0455': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G077",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0275",
+   "members": [
+    {
+     "record_id": "0275",
+     "original_name": "鱼子酱Fish NO.007 内购无水印 白の梦  [106P／1.104GB]",
+     "file_count": 107,
+     "total_bytes": 1126373909,
+     "unique_dhash64": 107,
+     "mean_megapixels": 28.782,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 2.9289,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0421",
+     "original_name": "鱼子酱Fish-私购-《白の梦》 [106P1.104GB]",
+     "file_count": 106,
+     "total_bytes": 1127042793,
+     "unique_dhash64": 106,
+     "mean_megapixels": 29.052,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 2.9337,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0468",
+     "original_name": "鱼子酱Fish-私购-白の梦 [106P1.104GB]",
+     "file_count": 106,
+     "total_bytes": 1127042793,
+     "unique_dhash64": 106,
+     "mean_megapixels": 29.052,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 2.9337,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0421": 1.0,
+    "0468": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（107 vs [106, 106]），内容更完整；覆盖到保留件: {'0421': 1.0, '0468': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G078",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0286",
+   "members": [
+    {
+     "record_id": "0286",
+     "original_name": "鱼子酱Fish NO.020 内购无水印 大秀透明内衣 [150P 1.88GB]",
+     "file_count": 151,
+     "total_bytes": 2026731296,
+     "unique_dhash64": 151,
+     "mean_megapixels": 27.221,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.9536,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0440",
+     "original_name": "鱼子酱Fish-私购-大秀透明内衣 [150P1.88GB]",
+     "file_count": 150,
+     "total_bytes": 2026521306,
+     "unique_dhash64": 150,
+     "mean_megapixels": 27.401,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.9621,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0440": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（151 vs [150]），内容更完整；覆盖到保留件: {'0440': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G079",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0287",
+   "members": [
+    {
+     "record_id": "0287",
+     "original_name": "鱼子酱Fish NO.021 内购无水印 等下班的人 [130P654MB]",
+     "file_count": 131,
+     "total_bytes": 686347846,
+     "unique_dhash64": 131,
+     "mean_megapixels": 30.127,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 1.3939,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0471",
+     "original_name": "鱼子酱Fish-私购-等下班的人",
+     "file_count": 130,
+     "total_bytes": 849242498,
+     "unique_dhash64": 130,
+     "mean_megapixels": 30.358,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 1.715,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0471": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（131 vs [130]），内容更完整；覆盖到保留件: {'0471': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G080",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0289",
+   "members": [
+    {
+     "record_id": "0289",
+     "original_name": "鱼子酱Fish NO.024 内购无水印 都市丽人 [130P 1.56GB]",
+     "file_count": 131,
+     "total_bytes": 1670800090,
+     "unique_dhash64": 130,
+     "mean_megapixels": 29.025,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.5074,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0485",
+     "original_name": "鱼子酱Fish-私购-都市丽人 [130P1.55GB]",
+     "file_count": 130,
+     "total_bytes": 1673210775,
+     "unique_dhash64": 129,
+     "mean_megapixels": 29.247,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.5194,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0485": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（130 vs [129]），内容更完整；覆盖到保留件: {'0485': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G081",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0291",
+   "members": [
+    {
+     "record_id": "0291",
+     "original_name": "鱼子酱Fish NO.026 内购无水印 独居快乐 [148P1.03GB]",
+     "file_count": 149,
+     "total_bytes": 1113642833,
+     "unique_dhash64": 149,
+     "mean_megapixels": 26.985,
+     "mean_quant_luma": 5.766,
+     "mean_bpp": 2.2178,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0427",
+     "original_name": "鱼子酱Fish-私购-一个人的生活[148P1.87GB]",
+     "file_count": 148,
+     "total_bytes": 2015925584,
+     "unique_dhash64": 148,
+     "mean_megapixels": 27.166,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 4.0103,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0464",
+     "original_name": "鱼子酱Fish-私购-独居快乐 [148P1.03GB]",
+     "file_count": 148,
+     "total_bytes": 1114597337,
+     "unique_dhash64": 148,
+     "mean_megapixels": 27.166,
+     "mean_quant_luma": 5.766,
+     "mean_bpp": 2.2172,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0427": 1.0,
+    "0464": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（149 vs [148, 148]），内容更完整；覆盖到保留件: {'0427': 1.0, '0464': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G082",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0292",
+   "members": [
+    {
+     "record_id": "0292",
+     "original_name": "鱼子酱Fish NO.027 内购无水印 发烧 [120P1.41G]",
+     "file_count": 121,
+     "total_bytes": 1517701362,
+     "unique_dhash64": 121,
+     "mean_megapixels": 28.466,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 3.5189,
+     "progressive_count": 120,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0371",
+     "original_name": "鱼子酱Fish-内购-B发烧",
+     "file_count": 120,
+     "total_bytes": 1668698091,
+     "unique_dhash64": 120,
+     "mean_megapixels": 28.702,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.8755,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0371": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（121 vs [120]），内容更完整；覆盖到保留件: {'0371': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G083",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0296",
+   "members": [
+    {
+     "record_id": "0296",
+     "original_name": "鱼子酱Fish NO.032 内购古风如画 原版 [118P 1.43GB]",
+     "file_count": 119,
+     "total_bytes": 1538293526,
+     "unique_dhash64": 119,
+     "mean_megapixels": 27.536,
+     "mean_quant_luma": 1.673,
+     "mean_bpp": 3.7359,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0438",
+     "original_name": "鱼子酱Fish-私购-古风如画[118P1.43GB]",
+     "file_count": 118,
+     "total_bytes": 1540209620,
+     "unique_dhash64": 118,
+     "mean_megapixels": 27.768,
+     "mean_quant_luma": 1.673,
+     "mean_bpp": 3.7513,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0438": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（119 vs [118]），内容更完整；覆盖到保留件: {'0438': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G084",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0300",
+   "members": [
+    {
+     "record_id": "0300",
+     "original_name": "鱼子酱Fish NO.038 内购 灰色地带 [116P／1.48GB]",
+     "file_count": 117,
+     "total_bytes": 1596221039,
+     "unique_dhash64": 117,
+     "mean_megapixels": 28.666,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 3.7963,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0462",
+     "original_name": "鱼子酱Fish-私购-灰色地带[116P1.48GB]",
+     "file_count": 116,
+     "total_bytes": 1596957847,
+     "unique_dhash64": 116,
+     "mean_megapixels": 28.912,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 3.8084,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0462": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（117 vs [116]），内容更完整；覆盖到保留件: {'0462': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G085",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0305",
+   "members": [
+    {
+     "record_id": "0305",
+     "original_name": "鱼子酱Fish NO.043 内购 京都信条 [145P／1.2GB]",
+     "file_count": 146,
+     "total_bytes": 1287355121,
+     "unique_dhash64": 146,
+     "mean_megapixels": 28.611,
+     "mean_quant_luma": 3.308,
+     "mean_bpp": 2.4694,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0432",
+     "original_name": "鱼子酱Fish-私购-京都信条 [145P1.2GB]",
+     "file_count": 145,
+     "total_bytes": 1290080430,
+     "unique_dhash64": 145,
+     "mean_megapixels": 28.807,
+     "mean_quant_luma": 3.308,
+     "mean_bpp": 2.4737,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0432": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（146 vs [145]），内容更完整；覆盖到保留件: {'0432': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G086",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0306",
+   "members": [
+    {
+     "record_id": "0306",
+     "original_name": "鱼子酱Fish NO.044 内购 酒意迷情 [130P／1.71GB]",
+     "file_count": 131,
+     "total_bytes": 1854253011,
+     "unique_dhash64": 131,
+     "mean_megapixels": 29.115,
+     "mean_quant_luma": 1.347,
+     "mean_bpp": 3.8789,
+     "progressive_count": 1,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0425",
+     "original_name": "鱼子酱Fish-私购-《酒意迷情》写真[129P1.71GB]",
+     "file_count": 129,
+     "total_bytes": 1840823728,
+     "unique_dhash64": 129,
+     "mean_megapixels": 29.333,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 3.8912,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0425": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（131 vs [129]），内容更完整；覆盖到保留件: {'0425': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G087",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0307",
+   "members": [
+    {
+     "record_id": "0307",
+     "original_name": "鱼子酱Fish NO.045 内购 居之味 [113P 970MB]",
+     "file_count": 114,
+     "total_bytes": 1018814997,
+     "unique_dhash64": 114,
+     "mean_megapixels": 28.631,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 2.5268,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0446",
+     "original_name": "鱼子酱Fish-私购-居之味 [113P970MB]",
+     "file_count": 113,
+     "total_bytes": 1019531735,
+     "unique_dhash64": 113,
+     "mean_megapixels": 28.883,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 2.5279,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0446": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（114 vs [113]），内容更完整；覆盖到保留件: {'0446': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G088",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0310",
+   "members": [
+    {
+     "record_id": "0310",
+     "original_name": "鱼子酱Fish NO.048 内购 洛神玫瑰 [121P 1001.58 MB]",
+     "file_count": 122,
+     "total_bytes": 1050281030,
+     "unique_dhash64": 121,
+     "mean_megapixels": 29.891,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 2.3066,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0459",
+     "original_name": "鱼子酱Fish-私购-洛神玫瑰121P-970MB",
+     "file_count": 121,
+     "total_bytes": 1016603673,
+     "unique_dhash64": 120,
+     "mean_megapixels": 30.137,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 2.2303,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0459": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（121 vs [120]），内容更完整；覆盖到保留件: {'0459': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G089",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0312",
+   "members": [
+    {
+     "record_id": "0312",
+     "original_name": "鱼子酱Fish NO.051 内购 魅影之梦 [132P／1.82GB]",
+     "file_count": 133,
+     "total_bytes": 1963512985,
+     "unique_dhash64": 133,
+     "mean_megapixels": 29.153,
+     "mean_quant_luma": null,
+     "mean_bpp": 4.0468,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0426",
+     "original_name": "鱼子酱Fish-私购-《魅影之梦》【132P1.82G】",
+     "file_count": 132,
+     "total_bytes": 1963460645,
+     "unique_dhash64": 132,
+     "mean_megapixels": 29.373,
+     "mean_quant_luma": null,
+     "mean_bpp": 4.0577,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0426": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（133 vs [132]），内容更完整；覆盖到保留件: {'0426': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G090",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0314",
+   "members": [
+    {
+     "record_id": "0314",
+     "original_name": "鱼子酱Fish NO.055 内购 棉花宝宝 [130P 1.38 GB]",
+     "file_count": 131,
+     "total_bytes": 1480865678,
+     "unique_dhash64": 131,
+     "mean_megapixels": 29.335,
+     "mean_quant_luma": 1.814,
+     "mean_bpp": 3.0946,
+     "progressive_count": 130,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0457",
+     "original_name": "鱼子酱Fish-私购-棉花宝宝-120P-1.38GB",
+     "file_count": 130,
+     "total_bytes": 1482735447,
+     "unique_dhash64": 130,
+     "mean_megapixels": 29.56,
+     "mean_quant_luma": 1.814,
+     "mean_bpp": 3.1024,
+     "progressive_count": 130,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0457": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（131 vs [130]），内容更完整；覆盖到保留件: {'0457': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G091",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0315",
+   "members": [
+    {
+     "record_id": "0315",
+     "original_name": "鱼子酱Fish NO.057 内购 明姝 [156P2.11GB]",
+     "file_count": 154,
+     "total_bytes": 2274329003,
+     "unique_dhash64": 154,
+     "mean_megapixels": 29.342,
+     "mean_quant_luma": 1.311,
+     "mean_bpp": 4.02,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0450",
+     "original_name": "鱼子酱Fish-私购-情欲百合 [153P2.21GB]",
+     "file_count": 153,
+     "total_bytes": 2379347712,
+     "unique_dhash64": 153,
+     "mean_megapixels": 29.533,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 4.2124,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0453",
+     "original_name": "鱼子酱Fish-私购-明姝 [156P2.11GB]",
+     "file_count": 153,
+     "total_bytes": 2274276663,
+     "unique_dhash64": 153,
+     "mean_megapixels": 29.533,
+     "mean_quant_luma": 1.311,
+     "mean_bpp": 4.0291,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0450": 1.0,
+    "0453": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（154 vs [153, 153]），内容更完整；覆盖到保留件: {'0450': 1.0, '0453': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G092",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0324",
+   "members": [
+    {
+     "record_id": "0324",
+     "original_name": "鱼子酱Fish NO.067 内购 情趣兔女郎 兔子 [122P 1.47GB]",
+     "file_count": 123,
+     "total_bytes": 1590474890,
+     "unique_dhash64": 123,
+     "mean_megapixels": 29.343,
+     "mean_quant_luma": 1.192,
+     "mean_bpp": 3.5205,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0435",
+     "original_name": "鱼子酱Fish-私购-兔女郎 [122P--1.48GB--无水印]",
+     "file_count": 122,
+     "total_bytes": 1590293962,
+     "unique_dhash64": 122,
+     "mean_megapixels": 29.582,
+     "mean_quant_luma": 1.192,
+     "mean_bpp": 3.5276,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0451",
+     "original_name": "鱼子酱Fish-私购-情趣兔女郎 [122P1.47GB]",
+     "file_count": 122,
+     "total_bytes": 1590293962,
+     "unique_dhash64": 122,
+     "mean_megapixels": 29.582,
+     "mean_quant_luma": 1.192,
+     "mean_bpp": 3.5276,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0435": 1.0,
+    "0451": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（123 vs [122, 122]），内容更完整；覆盖到保留件: {'0435': 1.0, '0451': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G093",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0419",
+   "members": [
+    {
+     "record_id": "0325",
+     "original_name": "鱼子酱Fish NO.074 内购 生日篇",
+     "file_count": 143,
+     "total_bytes": 334526920,
+     "unique_dhash64": 140,
+     "mean_megapixels": 11.327,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 1.0736,
+     "progressive_count": 140,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0419",
+     "original_name": "鱼子酱Fish-私购-《生日篇》[143P320MB]",
+     "file_count": 143,
+     "total_bytes": 335738889,
+     "unique_dhash64": 140,
+     "mean_megapixels": 11.327,
+     "mean_quant_luma": 1.703,
+     "mean_bpp": 1.0799,
+     "progressive_count": 140,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0325": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（140）；按真实画质/量化/bpp/来源干净择优保留0419。覆盖到保留件: {'0325': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G094",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0327",
+   "members": [
+    {
+     "record_id": "0327",
+     "original_name": "鱼子酱Fish 内购 轻纱透明连衣睡裙[131P 4G]",
+     "file_count": 131,
+     "total_bytes": 4306177842,
+     "unique_dhash64": 131,
+     "mean_megapixels": 29.1,
+     "mean_quant_luma": null,
+     "mean_bpp": 9.0574,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0394",
+     "original_name": "鱼子酱Fish-匿名",
+     "file_count": 262,
+     "total_bytes": 2564275671,
+     "unique_dhash64": 131,
+     "mean_megapixels": 29.1,
+     "mean_quant_luma": null,
+     "mean_bpp": 5.3992,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0488",
+     "original_name": "鱼子酱Fish-私购-阿芙洛狄忒 [131P4.0GB]",
+     "file_count": 131,
+     "total_bytes": 4306177842,
+     "unique_dhash64": 131,
+     "mean_megapixels": 29.1,
+     "mean_quant_luma": null,
+     "mean_bpp": 9.0574,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0394": 1.0,
+    "0488": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（131）；按真实画质/量化/bpp/来源干净择优保留0327。覆盖到保留件: {'0394': 1.0, '0488': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G095",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0433",
+   "members": [
+    {
+     "record_id": "0331",
+     "original_name": "鱼子酱Fish 鱼子酱侘びの教室 [128P 1.54GB]",
+     "file_count": 128,
+     "total_bytes": 1660700855,
+     "unique_dhash64": 128,
+     "mean_megapixels": 27.996,
+     "mean_quant_luma": 1.757,
+     "mean_bpp": 3.6899,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0433",
+     "original_name": "鱼子酱Fish-私购-侘びの教室  [128P1.54GB]",
+     "file_count": 128,
+     "total_bytes": 1661895819,
+     "unique_dhash64": 128,
+     "mean_megapixels": 27.996,
+     "mean_quant_luma": 1.681,
+     "mean_bpp": 3.6989,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0331": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（128）；按真实画质/量化/bpp/来源干净择优保留0433。覆盖到保留件: {'0331': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G096",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0422",
+   "members": [
+    {
+     "record_id": "0363",
+     "original_name": "鱼子酱Fish-内购- NO.003 白色礼服[123P-1010.2M]",
+     "file_count": 123,
+     "total_bytes": 1059272291,
+     "unique_dhash64": 123,
+     "mean_megapixels": 29.062,
+     "mean_quant_luma": 4.562,
+     "mean_bpp": 2.3767,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0422",
+     "original_name": "鱼子酱Fish-私购-《知江晚》[123P1.46GB]",
+     "file_count": 123,
+     "total_bytes": 1577622114,
+     "unique_dhash64": 123,
+     "mean_megapixels": 29.062,
+     "mean_quant_luma": 1.344,
+     "mean_bpp": 3.5319,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0363": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（123）；按真实画质/量化/bpp/来源干净择优保留0422。覆盖到保留件: {'0363': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G097",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0474",
+   "members": [
+    {
+     "record_id": "0367",
+     "original_name": "鱼子酱Fish-内购- NO.011 剧情跳蛋啪啪[120P-1.64G]",
+     "file_count": 120,
+     "total_bytes": 1760094775,
+     "unique_dhash64": 120,
+     "mean_megapixels": 28.822,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 4.0684,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0474",
+     "original_name": "鱼子酱Fish-私购-绳艺女警 [120P1.63GB]",
+     "file_count": 120,
+     "total_bytes": 1762869459,
+     "unique_dhash64": 120,
+     "mean_megapixels": 28.822,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 4.0748,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0367": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（120）；按真实画质/量化/bpp/来源干净择优保留0474。覆盖到保留件: {'0367': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G098",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0452",
+   "members": [
+    {
+     "record_id": "0374",
+     "original_name": "鱼子酱Fish-内购-NO.012 剧情跳蛋啪啪2[150P-1.91G]",
+     "file_count": 150,
+     "total_bytes": 2045833503,
+     "unique_dhash64": 150,
+     "mean_megapixels": 28.491,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.8279,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0452",
+     "original_name": "鱼子酱Fish-私购-情迷书屋 [150P1.90GB]",
+     "file_count": 150,
+     "total_bytes": 2050082548,
+     "unique_dhash64": 150,
+     "mean_megapixels": 28.491,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.8356,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0374": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（150）；按真实画质/量化/bpp/来源干净择优保留0452。覆盖到保留件: {'0374': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G099",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0385",
+   "members": [
+    {
+     "record_id": "0377",
+     "original_name": "鱼子酱Fish-内购-NO.224",
+     "file_count": 121,
+     "total_bytes": 1387958811,
+     "unique_dhash64": 119,
+     "mean_megapixels": 28.929,
+     "mean_quant_luma": 1.588,
+     "mean_bpp": 3.1969,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0385",
+     "original_name": "鱼子酱Fish-内购-眼镜娘 120P-1.29G",
+     "file_count": 120,
+     "total_bytes": 1388580504,
+     "unique_dhash64": 119,
+     "mean_megapixels": 28.929,
+     "mean_quant_luma": 1.588,
+     "mean_bpp": 3.1984,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0401",
+     "original_name": "鱼子酱Fish-私拍-NO.192-眼镜娘 [120P-1.29GB]",
+     "file_count": 120,
+     "total_bytes": 1388580504,
+     "unique_dhash64": 119,
+     "mean_megapixels": 28.929,
+     "mean_quant_luma": 1.588,
+     "mean_bpp": 3.1984,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0377": 1.0,
+    "0401": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（119）；按真实画质/量化/bpp/来源干净择优保留0385。覆盖到保留件: {'0377': 1.0, '0401': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G100",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0439",
+   "members": [
+    {
+     "record_id": "0439",
+     "original_name": "鱼子酱Fish-私购-四季 春夏秋冬 [120P1.64GB]",
+     "file_count": 120,
+     "total_bytes": 1769588149,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.444,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 4.0037,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0454",
+     "original_name": "鱼子酱Fish-私购-春夏秋冬",
+     "file_count": 120,
+     "total_bytes": 1764720524,
+     "unique_dhash64": 120,
+     "mean_megapixels": 29.444,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.9926,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0454": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（120）；按真实画质/量化/bpp/来源干净择优保留0439。覆盖到保留件: {'0454': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G101",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0449",
+   "members": [
+    {
+     "record_id": "0449",
+     "original_name": "鱼子酱Fish-私购-情欲OL [108P1.39GB]",
+     "file_count": 108,
+     "total_bytes": 1498466254,
+     "unique_dhash64": 108,
+     "mean_megapixels": 29.72,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.7356,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0473",
+     "original_name": "鱼子酱Fish-私购-紫衣佳人【107P 1.35GB】",
+     "file_count": 107,
+     "total_bytes": 1451567282,
+     "unique_dhash64": 107,
+     "mean_megapixels": 29.386,
+     "mean_quant_luma": 1.795,
+     "mean_bpp": 3.7027,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0473": 0.991
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（108 vs [107]），内容更完整；覆盖到保留件: {'0473': 0.991}"
+  },
+  {
+   "group_id": "YZJ-G102",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0482",
+   "members": [
+    {
+     "record_id": "0469",
+     "original_name": "鱼子酱Fish-私购-睡裸出镜 [125P1.64GB]",
+     "file_count": 125,
+     "total_bytes": 1775104562,
+     "unique_dhash64": 125,
+     "mean_megapixels": 28.883,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 3.9291,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0482",
+     "original_name": "鱼子酱Fish-私购-裸睡出镜 [125P-1.7G]",
+     "file_count": 125,
+     "total_bytes": 1832185795,
+     "unique_dhash64": 125,
+     "mean_megapixels": 28.883,
+     "mean_quant_luma": 1.0,
+     "mean_bpp": 4.0539,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0469": 1.0
+   },
+   "basis": "同图集；唯一dHash照片数并列最高（125）；按真实画质/量化/bpp/来源干净择优保留0482。覆盖到保留件: {'0469': 1.0}"
+  },
+  {
+   "group_id": "YZJ-G103",
+   "decision": "process_clear_keeper",
+   "keeper_record_id": "0495",
+   "members": [
+    {
+     "record_id": "0484",
+     "original_name": "鱼子酱Fish-私购-透明白虎 [126P3.61GB]",
+     "file_count": 126,
+     "total_bytes": 3880427673,
+     "unique_dhash64": 126,
+     "mean_megapixels": 28.221,
+     "mean_quant_luma": null,
+     "mean_bpp": 8.7506,
+     "progressive_count": 0,
+     "image_probe_errors": 0
+    },
+    {
+     "record_id": "0495",
+     "original_name": "鱼子酱Fish（私拍）- NO.002 白虎鲍鱼[131P-481.9M]",
+     "file_count": 131,
+     "total_bytes": 505283592,
+     "unique_dhash64": 127,
+     "mean_megapixels": 28.059,
+     "mean_quant_luma": 6.066,
+     "mean_bpp": 1.0989,
+     "progressive_count": 1,
+     "image_probe_errors": 0
+    }
+   ],
+   "coverage_to_keeper": {
+    "0484": 1.0
+   },
+   "basis": "同图集；保留件唯一dHash照片数最多（127 vs [126]），内容更完整；覆盖到保留件: {'0484': 1.0}"
+  }
+ ],
+ "priority": [
+  "内容完整度",
+  "真实画质",
+  "来源干净",
+  "包内信息完整",
+  "命名信息完整",
+  "不确定保留全部"
+ ]
+}

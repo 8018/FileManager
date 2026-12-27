@@ -1,0 +1,425 @@
+{
+"schema": "yangchenchen-candidate-manifest-v1",
+"workspace_id": "yuzijiang_20261226_174256",
+"record_id": "0005",
+"original_name": "2020.12.16 No.2904 鱼子酱[66+1P764M]",
+"original_path": "Z:\\写真\\Model\\鱼子酱\\2020.12.16 No.2904 鱼子酱[66+1P764M]",
+"hash_algorithm": "SHA-256",
+"chunk_bytes": 8388608,
+"started_at": "2026-12-26T17:59:53+08:00",
+"finished_at": "2026-12-26T17:59:58+08:00",
+"elapsed_seconds": 5.45,
+"file_count": 68,
+"total_bytes": 801855801,
+"files": [
+{
+"relative_path": "Thumbs.db",
+"size_bytes": 697856,
+"mtime_ns": 1728016800769363600,
+"sha256": "7dc908c46ab12aa593f6d140e68ffd11299d5bc8d282d85537d94c9bac7f6825"
+},
+{
+"relative_path": "鱼子酱 (1).jpg",
+"size_bytes": 408539,
+"mtime_ns": 1612269733558936200,
+"sha256": "150266df24e1df4894e0dfdfac2df9223ae2fb9e9c79cd380ebfed8484a89f7e"
+},
+{
+"relative_path": "鱼子酱 (10).jpg",
+"size_bytes": 11766568,
+"mtime_ns": 1612052943871523500,
+"sha256": "095b5fcec86535213d8c291e002fe18c57dd014f1e0d935011c67af6b5fc38e5"
+},
+{
+"relative_path": "鱼子酱 (11).jpg",
+"size_bytes": 12803959,
+"mtime_ns": 1612052915365133700,
+"sha256": "7734c80979b9324d0952d159ee9b3dd04eb05769fcdcf38c949ebcd4d98d0af3"
+},
+{
+"relative_path": "鱼子酱 (12).jpg",
+"size_bytes": 11235541,
+"mtime_ns": 1612052886931269800,
+"sha256": "da3bf0a6a60fb38d76fce89c6e0352696484fdccd3b0b1ffbf51637bca290560"
+},
+{
+"relative_path": "鱼子酱 (13).jpg",
+"size_bytes": 13569564,
+"mtime_ns": 1612052858277618800,
+"sha256": "e21bb480242f41d0fcc7727b1a06793e6b1135af1b9e7753f81cbea7cf5ab034"
+},
+{
+"relative_path": "鱼子酱 (14).jpg",
+"size_bytes": 10204465,
+"mtime_ns": 1612052829739184900,
+"sha256": "35b5ae1d6c952151fc4325b9b4355c82358600387758d6abe27565d0bcb896f0"
+},
+{
+"relative_path": "鱼子酱 (15).jpg",
+"size_bytes": 11712912,
+"mtime_ns": 1612052801349919600,
+"sha256": "a84131c08726ea6f350b2b52d4240bd1c9f94578b55d88aede305ab17bdd9416"
+},
+{
+"relative_path": "鱼子酱 (16).jpg",
+"size_bytes": 13728433,
+"mtime_ns": 1612052772980378400,
+"sha256": "67713e7c675e6ef140200325786f73798872087f0322d813343b605d2724a98e"
+},
+{
+"relative_path": "鱼子酱 (17).jpg",
+"size_bytes": 13217330,
+"mtime_ns": 1612052744331435300,
+"sha256": "9cd2f2a2b5b55f916edd6a2e232071bcc5a735d8e4f849770b0b5d1b1cf25b43"
+},
+{
+"relative_path": "鱼子酱 (18).jpg",
+"size_bytes": 13995215,
+"mtime_ns": 1612052715993768800,
+"sha256": "5e1d3c2606ba72691b005dcd14fc530afce58b148f764c39372cbc1c381be85e"
+},
+{
+"relative_path": "鱼子酱 (19).jpg",
+"size_bytes": 13481651,
+"mtime_ns": 1612052687568049800,
+"sha256": "eaae96915a1cee814237130dfa714aa8c10c6cfb3bd880b085a0f0c593d7287f"
+},
+{
+"relative_path": "鱼子酱 (2).jpg",
+"size_bytes": 12532708,
+"mtime_ns": 1612053172081308400,
+"sha256": "5cee0e91f7605d7c45de71846909650aeba1c821114d002bb1676b6fd607b385"
+},
+{
+"relative_path": "鱼子酱 (20).jpg",
+"size_bytes": 12245504,
+"mtime_ns": 1612052658971695400,
+"sha256": "f465c602e7169828804438f58aaac2c2b419433169d1b17f63c005a42ceb7769"
+},
+{
+"relative_path": "鱼子酱 (21).jpg",
+"size_bytes": 12581286,
+"mtime_ns": 1612052630401881200,
+"sha256": "3e4d7fa47ed56c39e149640c53381cb050543a4365e2f72c3d9eb738dc2e80d6"
+},
+{
+"relative_path": "鱼子酱 (22).jpg",
+"size_bytes": 13799364,
+"mtime_ns": 1612052601850148700,
+"sha256": "10e965754d47321dc71f6371ec5c1bd3a77d43a126e702267ae88a9ad3648c76"
+},
+{
+"relative_path": "鱼子酱 (23).jpg",
+"size_bytes": 12990888,
+"mtime_ns": 1612052573276504600,
+"sha256": "462b3f92a3fb86239451e91680ffca401697ec044ab208402a67b8412b7fc559"
+},
+{
+"relative_path": "鱼子酱 (24).jpg",
+"size_bytes": 14490893,
+"mtime_ns": 1612052544806460600,
+"sha256": "3a7745ba2cdaab4251925cdd72537f138e1ecca9c4380c864ac9528ec86b4011"
+},
+{
+"relative_path": "鱼子酱 (25).jpg",
+"size_bytes": 12736062,
+"mtime_ns": 1612052516166293600,
+"sha256": "1650be4ba1758a4648ba4e23c783cb410de8e9cb45ad198adda94a2437196fa9"
+},
+{
+"relative_path": "鱼子酱 (26).jpg",
+"size_bytes": 13152161,
+"mtime_ns": 1612052487803255500,
+"sha256": "e23acb5271a161e3a7db157e041fe7dbd3b76b40fffbfa893a0c37e9a963e29e"
+},
+{
+"relative_path": "鱼子酱 (27).jpg",
+"size_bytes": 12873640,
+"mtime_ns": 1612052459166155900,
+"sha256": "b035dbe28ed76c77e87bc62eb543f3a832739ea3fa4ff00d3477295bd2059458"
+},
+{
+"relative_path": "鱼子酱 (28).jpg",
+"size_bytes": 12285393,
+"mtime_ns": 1612052430677083000,
+"sha256": "e793c96c9506bcd8c8c56e14575f07c4d1aee339ed9c129ca008ea40894d0567"
+},
+{
+"relative_path": "鱼子酱 (29).jpg",
+"size_bytes": 12656408,
+"mtime_ns": 1612052402064649200,
+"sha256": "003a1d6faa8808d8db869a88c50a54127fcb0a21bae6a91e0afb91fc94a5fe20"
+},
+{
+"relative_path": "鱼子酱 (3).jpg",
+"size_bytes": 11545654,
+"mtime_ns": 1612053143594398900,
+"sha256": "303d8da8bacc31b62540e34e93f7522d8629b55413a26eea17f1fa1feb29cbdf"
+},
+{
+"relative_path": "鱼子酱 (30).jpg",
+"size_bytes": 12729854,
+"mtime_ns": 1612052373635479400,
+"sha256": "e37124ba92c3616abc865660a325dd4c187ab58861527de1236fc47a64183820"
+},
+{
+"relative_path": "鱼子酱 (31).jpg",
+"size_bytes": 13019787,
+"mtime_ns": 1612052345144688600,
+"sha256": "2356e07fc5c75c3338f4ec60578a79f45f0a453e3cfbdeef1fbf517fc6cc81ac"
+},
+{
+"relative_path": "鱼子酱 (32).jpg",
+"size_bytes": 12785814,
+"mtime_ns": 1612052316566298200,
+"sha256": "6729d72a40715b3bfb4b21b8a2b0d9d3ccbc17a24ec406123082f02712f1e85d"
+},
+{
+"relative_path": "鱼子酱 (33).jpg",
+"size_bytes": 12276061,
+"mtime_ns": 1612052288074397300,
+"sha256": "223bd470c265217bee17194c97b463ac89ddf680b0791a751b7904ec54f383b5"
+},
+{
+"relative_path": "鱼子酱 (34).jpg",
+"size_bytes": 15412791,
+"mtime_ns": 1612052259537606400,
+"sha256": "87e776b879be0496f9983b10d2992ff0be99d675633a8fb11345cb7014b7bac3"
+},
+{
+"relative_path": "鱼子酱 (35).jpg",
+"size_bytes": 13046044,
+"mtime_ns": 1612052231089963900,
+"sha256": "acea087fce632fe255547fde0f6021da48dab7742ee79ea7ebcb560e98b37d65"
+},
+{
+"relative_path": "鱼子酱 (36).jpg",
+"size_bytes": 11415818,
+"mtime_ns": 1612052202476745600,
+"sha256": "3109e06e75cc4d4779c31b28a8e54fbe28aed4aca9001635ee674a5074128a51"
+},
+{
+"relative_path": "鱼子酱 (37).jpg",
+"size_bytes": 13715062,
+"mtime_ns": 1612052174052881400,
+"sha256": "e54faee1542bd5ecdebb7dd7762805d90425231b47accdc13a43edfe3b29ffa5"
+},
+{
+"relative_path": "鱼子酱 (38).jpg",
+"size_bytes": 11110067,
+"mtime_ns": 1612052145581061400,
+"sha256": "deb55026bf7833402056c18e7a024d82d47c15a75692e50c585c676a20721849"
+},
+{
+"relative_path": "鱼子酱 (39).jpg",
+"size_bytes": 10492851,
+"mtime_ns": 1612052117220919900,
+"sha256": "aa75c7266f820ff4dd59a58bc61afab2199f9dd1297a6a304070a67982f5155e"
+},
+{
+"relative_path": "鱼子酱 (4).jpg",
+"size_bytes": 11380908,
+"mtime_ns": 1612053115134857800,
+"sha256": "b84ab584b380a879cec687966c4b6c6c52bfe60c3e7a93663d4b965e5b9333d5"
+},
+{
+"relative_path": "鱼子酱 (40).jpg",
+"size_bytes": 11671896,
+"mtime_ns": 1612052088790099100,
+"sha256": "5e6f485409570356f60c7f32d4fdffe85c4e2a8b325f8f99513406afcc2ebf79"
+},
+{
+"relative_path": "鱼子酱 (41).jpg",
+"size_bytes": 13160419,
+"mtime_ns": 1612052060335818800,
+"sha256": "f3957c27789ac428c6d9b69b1351c3cef519b8e8eeb441c0be2683b246dc56a2"
+},
+{
+"relative_path": "鱼子酱 (42).jpg",
+"size_bytes": 10136186,
+"mtime_ns": 1612052031932591100,
+"sha256": "5ab2a4aa50872464dc3134611efc005b8265175c93be62d8aa00579d8c68ee15"
+},
+{
+"relative_path": "鱼子酱 (43).jpg",
+"size_bytes": 10857096,
+"mtime_ns": 1612052003393393300,
+"sha256": "38be64217180b9a5a91a4cd2405cc98e6ae9e56d3a8f1fc295f75513034a2de6"
+},
+{
+"relative_path": "鱼子酱 (44).jpg",
+"size_bytes": 11128586,
+"mtime_ns": 1612051974961080200,
+"sha256": "1b69fdfd0e6e96a2d7abc359f35281f1e951b6293846fc8448f07dfa26455781"
+},
+{
+"relative_path": "鱼子酱 (45).jpg",
+"size_bytes": 11064220,
+"mtime_ns": 1612051946487992700,
+"sha256": "cb61a40a899c719ad3350636295970051a9684e1f1b2ce7563360575efd5b764"
+},
+{
+"relative_path": "鱼子酱 (46).jpg",
+"size_bytes": 11672047,
+"mtime_ns": 1612051912264756000,
+"sha256": "3adbf34d2f880d61a8a166f88e24441ba1d6a4db7a1b3a9e1e8aee7d2945a089"
+},
+{
+"relative_path": "鱼子酱 (47).jpg",
+"size_bytes": 11297217,
+"mtime_ns": 1612051883634609100,
+"sha256": "c95e80309a5bfe6b171a0a442627b213d3c53d6265ddd5671452b8ee76b98e4c"
+},
+{
+"relative_path": "鱼子酱 (48).jpg",
+"size_bytes": 10239435,
+"mtime_ns": 1612050039688268200,
+"sha256": "3ae0af64960a494e1aae0e82ba3fe2410a6b6f9ddc532ff91748a13c4c1fbbb4"
+},
+{
+"relative_path": "鱼子酱 (49).jpg",
+"size_bytes": 11006426,
+"mtime_ns": 1612050022179891300,
+"sha256": "7c396d4a98695f42d9b4beb10f97985a6c7fb56ceebbc7e64a38341df32921d6"
+},
+{
+"relative_path": "鱼子酱 (5).jpg",
+"size_bytes": 12515487,
+"mtime_ns": 1612053086626309100,
+"sha256": "6429080977e9b2a1dd66fae74b7925a715dc6044df6f5838a8b3c0f6ed069356"
+},
+{
+"relative_path": "鱼子酱 (50).jpg",
+"size_bytes": 11255256,
+"mtime_ns": 1612050004631621000,
+"sha256": "e7b3760e17c25ed8a508a90c23b67b2c69ab81c9890394390931f1f7ca856390"
+},
+{
+"relative_path": "鱼子酱 (51).jpg",
+"size_bytes": 11514900,
+"mtime_ns": 1612049986960429500,
+"sha256": "e96c7eeb890ec2a804ab2220b2d03d5c37da28eae66e25bb015f15b94b28ff7b"
+},
+{
+"relative_path": "鱼子酱 (52).jpg",
+"size_bytes": 10413895,
+"mtime_ns": 1612049969082687900,
+"sha256": "6fe56366e5ce0277724d02fe2158dc4bd03ba848c36ebc1c505565664891797b"
+},
+{
+"relative_path": "鱼子酱 (53).jpg",
+"size_bytes": 10790349,
+"mtime_ns": 1612049951269587500,
+"sha256": "7083ea7bae6d6ad1db01a9e3298b113368e1b9d3c2757a541109f88ae154b5df"
+},
+{
+"relative_path": "鱼子酱 (54).jpg",
+"size_bytes": 11067133,
+"mtime_ns": 1612049933634381000,
+"sha256": "77b2083ee9327bf4c9db755355c8d1764bd21ebbf5c78766b43974cfdf2bf04b"
+},
+{
+"relative_path": "鱼子酱 (55).jpg",
+"size_bytes": 10630523,
+"mtime_ns": 1612049916183511100,
+"sha256": "7f291d850181c523fe89c8d963edfbd762324881c007acecc019660af6a92695"
+},
+{
+"relative_path": "鱼子酱 (56).jpg",
+"size_bytes": 10958285,
+"mtime_ns": 1612049898662162800,
+"sha256": "f2ff806e66851171d323e6793e324d0e790e17e6fa452cd69dfd3c10f3fd8793"
+},
+{
+"relative_path": "鱼子酱 (57).jpg",
+"size_bytes": 11892722,
+"mtime_ns": 1612049880983595400,
+"sha256": "32f5eb2b382c4725691eeeab9d21fa9d8dd4cd30441862d3197fc711d7bea580"
+},
+{
+"relative_path": "鱼子酱 (58).jpg",
+"size_bytes": 12028565,
+"mtime_ns": 1612049863366729500,
+"sha256": "514716a55d0e73af0d152ba6255cf50005b9c7240ef6f0c0ab665aa13605ad1f"
+},
+{
+"relative_path": "鱼子酱 (59).jpg",
+"size_bytes": 11419829,
+"mtime_ns": 1612049845849831100,
+"sha256": "8f18be51c175e46eaf39c0c6760cc896c1800c330e599dbf8112e159c853e89b"
+},
+{
+"relative_path": "鱼子酱 (6).jpg",
+"size_bytes": 12693439,
+"mtime_ns": 1612053058159340800,
+"sha256": "62a500e3a78efb9d3131c132c99d2da5c2bf94492743035755254c0a91319592"
+},
+{
+"relative_path": "鱼子酱 (60).jpg",
+"size_bytes": 12395826,
+"mtime_ns": 1612049827891012000,
+"sha256": "3826db15b6be0287780e7ba1ed6205ff8d8de5826fc30078115c6b20bd3d5edd"
+},
+{
+"relative_path": "鱼子酱 (61).jpg",
+"size_bytes": 11079634,
+"mtime_ns": 1612049809834268300,
+"sha256": "c744e2dffd6540f11a4c0e8d1a6d3ebda2ca278b8bb19ac631adbf255c4973d9"
+},
+{
+"relative_path": "鱼子酱 (62).jpg",
+"size_bytes": 10680554,
+"mtime_ns": 1612049792767777900,
+"sha256": "db5dcfab2d2a7df63c51ff891f4ddb8b937d519ecc4eb41b7b8a40223a3ea96c"
+},
+{
+"relative_path": "鱼子酱 (63).jpg",
+"size_bytes": 11214289,
+"mtime_ns": 1612049775007138000,
+"sha256": "649a1124c92817c31aa06c953bf88f57c64fd4aaa880cbaa56a5e2b2f56a0150"
+},
+{
+"relative_path": "鱼子酱 (64).jpg",
+"size_bytes": 13896753,
+"mtime_ns": 1612049757362901200,
+"sha256": "bfe867118ae9453aa43732bf164afafd71ab3d6aa1a23c67e3aabd62e61cd575"
+},
+{
+"relative_path": "鱼子酱 (65).jpg",
+"size_bytes": 12885201,
+"mtime_ns": 1612049739964324500,
+"sha256": "13f11eff7e12e8f1f14b1b7a5c4beac9ac10226801e95483edfa8544af59349a"
+},
+{
+"relative_path": "鱼子酱 (66).jpg",
+"size_bytes": 10546821,
+"mtime_ns": 1612049722642459700,
+"sha256": "a7522daa7e8d609fe073ae0d17f5a6440c1b757f21d63511daf69e02990c7163"
+},
+{
+"relative_path": "鱼子酱 (67).jpg",
+"size_bytes": 11843796,
+"mtime_ns": 1612049705330130000,
+"sha256": "45f00b96bd09edb28e9a9ddd01b6297d856b5a18fedfcbdb462962aaec360cef"
+},
+{
+"relative_path": "鱼子酱 (7).jpg",
+"size_bytes": 11144703,
+"mtime_ns": 1612053029457910000,
+"sha256": "4374426069dbe134026006d54b161a3b58668fe0b37788d820d40f78de644378"
+},
+{
+"relative_path": "鱼子酱 (8).jpg",
+"size_bytes": 14025947,
+"mtime_ns": 1612053001054486100,
+"sha256": "1161ae03783f881f45cd5787b762cd9868c0e1963128f6db6c635b4e12cdb5b7"
+},
+{
+"relative_path": "鱼子酱 (9).jpg",
+"size_bytes": 14631315,
+"mtime_ns": 1612052972389367500,
+"sha256": "a09bbeee3f3c23bb5850d56db31f78e76cfd546d05399cff0f3ec4bc90d5e104"
+}
+],
+"errors": []
+}

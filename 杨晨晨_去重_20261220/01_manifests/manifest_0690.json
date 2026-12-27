@@ -1,0 +1,29 @@
+{
+"schema": "yangchenchen-candidate-manifest-v1",
+"workspace_id": "yangchenchen_20261220_173855",
+"record_id": "0690",
+"original_name": "[XIUREN]XR20180719N01089 2018.07.19 杨晨晨sugar",
+"original_path": "Z:\\写真\\Model\\杨晨晨\\[XIUREN]XR20180719N01089 2018.07.19 杨晨晨sugar",
+"hash_algorithm": "SHA-256",
+"chunk_bytes": 8388608,
+"started_at": "2026-12-20T18:00:33+08:00",
+"finished_at": "2026-12-20T18:00:33+08:00",
+"elapsed_seconds": 0.04,
+"file_count": 2,
+"total_bytes": 769020,
+"files": [
+{
+"relative_path": "._cover.jpg",
+"size_bytes": 4096,
+"mtime_ns": 1677485076690000000,
+"sha256": "0061d1c70c93c149b241f5dbbb69ff65595d5dc11e4169749228ae82d21e4ef2"
+},
+{
+"relative_path": "cover.jpg",
+"size_bytes": 764924,
+"mtime_ns": 1531989186000000000,
+"sha256": "b6249de33ddbadbb8c688d9d42728151e2405639c64d9dfb010294bfac514809"
+}
+],
+"errors": []
+}

@@ -1,0 +1,83 @@
+{
+ "all_passed": true,
+ "checked_at": "2026-12-25T20:52:36+08:00",
+ "checks": {
+  "baseline_equals_20261225_recheck": {
+   "passed": true,
+   "details": null
+  },
+  "no_duplicate_records_across_keepers_removals": {
+   "passed": true,
+   "details": null
+  },
+  "keeper_removal_counts": {
+   "passed": true,
+   "details": {
+    "keepers": 74,
+    "removals": 90
+   }
+  },
+  "summary_counts_consistent": {
+   "passed": true,
+   "details": null
+  },
+  "removal_totals_match_snapshot": {
+   "passed": true,
+   "details": {
+    "removal_files": 7053,
+    "removal_bytes": 31654253877
+   }
+  },
+  "all_keepers_exist": {
+   "passed": true,
+   "details": null
+  },
+  "all_removals_exist": {
+   "passed": true,
+   "details": null
+  },
+  "original_paths_unique": {
+   "passed": true,
+   "details": null
+  },
+  "quarantine_root_absent": {
+   "passed": true,
+   "details": "Z:\\写真\\_去重隔离\\杨晨晨_20261225_2049"
+  },
+  "quarantine_parent_absent": {
+   "passed": true,
+   "details": "Z:\\写真\\_去重隔离"
+  },
+  "quarantine_same_drive": {
+   "passed": true,
+   "details": {
+    "q": "Z:",
+    "src": "Z:"
+   }
+  },
+  "all_quarantine_targets_absent": {
+   "passed": true,
+   "details": null
+  },
+  "quarantine_targets_inside_new_root": {
+   "passed": true,
+   "details": null
+  },
+  "metadata_stat_matches_frozen_manifests": {
+   "passed": true,
+   "details": {
+    "records_checked": 164,
+    "files_checked": 13074,
+    "mismatch": []
+   }
+  },
+  "no_rename_actions": {
+   "passed": true,
+   "details": null
+  },
+  "source_file_count_765_still": {
+   "passed": true,
+   "details": null
+  }
+ }
+}

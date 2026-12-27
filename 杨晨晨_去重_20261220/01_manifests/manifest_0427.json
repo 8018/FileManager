@@ -1,0 +1,491 @@
+{
+"schema": "yangchenchen-candidate-manifest-v1",
+"workspace_id": "yangchenchen_20261220_173855",
+"record_id": "0427",
+"original_name": "[XIAOYU]2019.09.20 Vol.157 杨晨晨sugar[78+1P373M]",
+"original_path": "Z:\\写真\\Model\\杨晨晨\\[XIAOYU]2019.09.20 Vol.157 杨晨晨sugar[78+1P373M]",
+"hash_algorithm": "SHA-256",
+"chunk_bytes": 8388608,
+"started_at": "2026-12-20T17:59:06+08:00",
+"finished_at": "2026-12-20T17:59:08+08:00",
+"elapsed_seconds": 2.91,
+"file_count": 79,
+"total_bytes": 392063667,
+"files": [
+{
+"relative_path": "杨晨晨 (1).jpg",
+"size_bytes": 5812307,
+"mtime_ns": 1572761495615000000,
+"sha256": "4b4e9b768687de76a8c3a60418dc29e6e1cf1954451ec39a3f494150908bb344"
+},
+{
+"relative_path": "杨晨晨 (10).jpg",
+"size_bytes": 5127146,
+"mtime_ns": 1572761495512000000,
+"sha256": "b6679b500ce6599cfdfcf7ed42cfef80ce979484aed52ebd983b555b66519d65"
+},
+{
+"relative_path": "杨晨晨 (11).jpg",
+"size_bytes": 5746824,
+"mtime_ns": 1572761495502000000,
+"sha256": "fde451ea582c648ed5f1a6e209e1480085eae3809a791e101f3fa1a4c3cc93b7"
+},
+{
+"relative_path": "杨晨晨 (12).jpg",
+"size_bytes": 6052243,
+"mtime_ns": 1572761495491000000,
+"sha256": "f5d1d96b0fe1c40d6f7871e136333112c75aabe52125a2a6cc4f90923d4ad614"
+},
+{
+"relative_path": "杨晨晨 (13).jpg",
+"size_bytes": 5638435,
+"mtime_ns": 1572761495480000000,
+"sha256": "9688fa769ce00a7546e2c51805771c22d3d93bde29c5625a5eed5bca0b98cadd"
+},
+{
+"relative_path": "杨晨晨 (14).jpg",
+"size_bytes": 5975415,
+"mtime_ns": 1572761495470000000,
+"sha256": "99873811a6af2d7f09788bcfee416aaecb3e170962e1a800e06a27e22877e229"
+},
+{
+"relative_path": "杨晨晨 (15).jpg",
+"size_bytes": 5327075,
+"mtime_ns": 1572761495460000000,
+"sha256": "d9193646cfc602dd5b0fa1812776f648fc4a4df724435c049e3295dcf848e0a4"
+},
+{
+"relative_path": "杨晨晨 (16).jpg",
+"size_bytes": 5722751,
+"mtime_ns": 1572761495449000000,
+"sha256": "db3a56ce5f20d7f06ca930e1097e8ae38936aa3f7136c2c11008639fb82dae41"
+},
+{
+"relative_path": "杨晨晨 (17).jpg",
+"size_bytes": 5866529,
+"mtime_ns": 1572761495439000000,
+"sha256": "cd04cc35ae4b2ae9e3219a123be35a6a15f8e50391c286bfcc252224bd4ce8aa"
+},
+{
+"relative_path": "杨晨晨 (18).jpg",
+"size_bytes": 5957353,
+"mtime_ns": 1572761495429000000,
+"sha256": "3c369baa1f8fc1fbafc8926709d7aae8113b4c5d73bd386b3ce729b40d183d09"
+},
+{
+"relative_path": "杨晨晨 (19).jpg",
+"size_bytes": 5511935,
+"mtime_ns": 1572761495419000000,
+"sha256": "4bac35dc1d053adb8ca6d6f030a50aafccff2994692bfa3f9cdaa236d5cda06e"
+},
+{
+"relative_path": "杨晨晨 (2).jpg",
+"size_bytes": 5461817,
+"mtime_ns": 1572761495603000000,
+"sha256": "5637f9abaeb27e5668122b36844fff57c089b9757b5fe4c5748eadb9d0ca6a55"
+},
+{
+"relative_path": "杨晨晨 (20).jpg",
+"size_bytes": 5568990,
+"mtime_ns": 1572761495408000000,
+"sha256": "8ebdecdd1442fd15e080d6f6ebd1a6ed50b9fb9d59fa726a5b7a2723f0a7f0a8"
+},
+{
+"relative_path": "杨晨晨 (21).jpg",
+"size_bytes": 5704534,
+"mtime_ns": 1572761495398000000,
+"sha256": "6c52711929ed4bf2a0534a2ca79c71a37d0bc4b2609b0c24e8e613591921323d"
+},
+{
+"relative_path": "杨晨晨 (22).jpg",
+"size_bytes": 5470244,
+"mtime_ns": 1572761495388000000,
+"sha256": "c5535fb893646f2d5dc5013c01bb61075797f26623089d863c4652bae9a99a38"
+},
+{
+"relative_path": "杨晨晨 (23).jpg",
+"size_bytes": 5816655,
+"mtime_ns": 1572761495378000000,
+"sha256": "1541be42ce19b4d1c8e1ddfe4acc27835a74948d6699c258418495b305d3ea99"
+},
+{
+"relative_path": "杨晨晨 (24).jpg",
+"size_bytes": 6026198,
+"mtime_ns": 1572761495368000000,
+"sha256": "c7f5fb38dc815a5552f5003ae1efc3cf0a3938d4183fad4cdeb0abdf312b0402"
+},
+{
+"relative_path": "杨晨晨 (25).jpg",
+"size_bytes": 5917695,
+"mtime_ns": 1572761495358000000,
+"sha256": "43e531fa552c76eaa237722bdbd9f4319aa349b779ebfe9942db410cf8a7e27a"
+},
+{
+"relative_path": "杨晨晨 (26).jpg",
+"size_bytes": 5272051,
+"mtime_ns": 1572761495348000000,
+"sha256": "af901e1fe23f58b5ba8575a64bcc195c15d1a54b5860e0cb51b6c93c3d14c4b5"
+},
+{
+"relative_path": "杨晨晨 (27).jpg",
+"size_bytes": 5312559,
+"mtime_ns": 1572761495338000000,
+"sha256": "d872354d916298107f70e6260ba5d8b78a12a2728ae2b66fca702bebb7df9b69"
+},
+{
+"relative_path": "杨晨晨 (28).jpg",
+"size_bytes": 4544485,
+"mtime_ns": 1572761495328000000,
+"sha256": "51f5aaeeef5b766f4f5f163ccb2fe5f841198d5c2a46d09ae3e6b5cfb52b6f68"
+},
+{
+"relative_path": "杨晨晨 (29).jpg",
+"size_bytes": 4521882,
+"mtime_ns": 1572761495318000000,
+"sha256": "aa51a5710e752a1539f64f76c6cc24a90557cc3a781698b2cf30904b0d71f2b5"
+},
+{
+"relative_path": "杨晨晨 (3).jpg",
+"size_bytes": 5901627,
+"mtime_ns": 1572761495580000000,
+"sha256": "605488f134bd20d604b8e00f3e3859bfd3da8bf5981bd82a98fc7d68c1e7d19f"
+},
+{
+"relative_path": "杨晨晨 (30).jpg",
+"size_bytes": 4539000,
+"mtime_ns": 1572761495308000000,
+"sha256": "9b81abe394d10d1a6e359f1442f56009ca9aa695ce28c22be8a16774bc55d01c"
+},
+{
+"relative_path": "杨晨晨 (31).jpg",
+"size_bytes": 4623906,
+"mtime_ns": 1572761495297000000,
+"sha256": "9311c42eb601186d212a78a4d187ed21bb46f7b382525a82bd0b8d9766c734d6"
+},
+{
+"relative_path": "杨晨晨 (32).jpg",
+"size_bytes": 4593194,
+"mtime_ns": 1572761495287000000,
+"sha256": "957d1adc9abeba212938e00f2b0fea2060ff764a3a3b5df8e521e9b3e130d908"
+},
+{
+"relative_path": "杨晨晨 (33).jpg",
+"size_bytes": 3054091,
+"mtime_ns": 1572761495277000000,
+"sha256": "871c175c4148a081ba91af134c2bbbef97c0a589ea83e072c44f3953bda157dc"
+},
+{
+"relative_path": "杨晨晨 (34).jpg",
+"size_bytes": 3288515,
+"mtime_ns": 1572761495266000000,
+"sha256": "2478666a984a94674f76489887da023e3b44a5aa6861bffc1b26c34e2de18da5"
+},
+{
+"relative_path": "杨晨晨 (35).jpg",
+"size_bytes": 5011078,
+"mtime_ns": 1572761495256000000,
+"sha256": "f99538f66b9a2c2017fcf692f7f8c4f4ab6831fb146e7a3adff41459b133393a"
+},
+{
+"relative_path": "杨晨晨 (36).jpg",
+"size_bytes": 4762304,
+"mtime_ns": 1572761495245000000,
+"sha256": "fe460fa0b3cc2e443963a88db0af757d442f45de40d46576bc2c9769dbfa2507"
+},
+{
+"relative_path": "杨晨晨 (37).jpg",
+"size_bytes": 5302608,
+"mtime_ns": 1572761495235000000,
+"sha256": "84aebf5457d8f25c2e0ce86acc096a0265e52dbacd837f846c1f6509c978aed5"
+},
+{
+"relative_path": "杨晨晨 (38).jpg",
+"size_bytes": 6100226,
+"mtime_ns": 1572761495225000000,
+"sha256": "178bf9738b674980cabda1384930234824ef23bc5f45368178c237e048f5b8d5"
+},
+{
+"relative_path": "杨晨晨 (39).jpg",
+"size_bytes": 4220429,
+"mtime_ns": 1572761495220000000,
+"sha256": "3c17192e9807bb703a1bc732c152daf0a469a30358dbb728475f7272ed8424bb"
+},
+{
+"relative_path": "杨晨晨 (4).jpg",
+"size_bytes": 5876083,
+"mtime_ns": 1572761495567000000,
+"sha256": "69cf3a09c70ea29e2f052b47385e68a833e0f2b2e75669a7922dfc38b240ac62"
+},
+{
+"relative_path": "杨晨晨 (40).jpg",
+"size_bytes": 4316052,
+"mtime_ns": 1572761495210000000,
+"sha256": "e36c4ffa056d768f81d39c2a1311b7013f85356210a73e01fd8f2a42d1dd9847"
+},
+{
+"relative_path": "杨晨晨 (41).jpg",
+"size_bytes": 4703104,
+"mtime_ns": 1572761495199000000,
+"sha256": "b1970bbc0accdc2042eb73056329a018ef9e3ae919b288704b0f89ce910e2b12"
+},
+{
+"relative_path": "杨晨晨 (42).jpg",
+"size_bytes": 4598899,
+"mtime_ns": 1572761495189000000,
+"sha256": "01de14c7c04b9a6ac5a880047875e3af2374057bacbf6bb70f95db20ca92d39e"
+},
+{
+"relative_path": "杨晨晨 (43).jpg",
+"size_bytes": 4661418,
+"mtime_ns": 1572761495179000000,
+"sha256": "ec2a3af7c38ecfe163595d86d93636c35b689d87806cd0ba430aef95b368f699"
+},
+{
+"relative_path": "杨晨晨 (44).jpg",
+"size_bytes": 4970787,
+"mtime_ns": 1572761495168000000,
+"sha256": "a7f5d5ecf1661894879db0613d2bee8471ba1da4241ae7852e63d068ea67aa38"
+},
+{
+"relative_path": "杨晨晨 (45).jpg",
+"size_bytes": 3922549,
+"mtime_ns": 1572761495158000000,
+"sha256": "a8defc42516585ed8184184d599ef34ef5836503b7277d5fd86e812ba3524e5f"
+},
+{
+"relative_path": "杨晨晨 (46).jpg",
+"size_bytes": 4686528,
+"mtime_ns": 1572761495148000000,
+"sha256": "81d7a1174bd620964735ebafa3dc81225400e29b5aaef57db616f587dc984bb3"
+},
+{
+"relative_path": "杨晨晨 (47).jpg",
+"size_bytes": 795943,
+"mtime_ns": 1572761495137000000,
+"sha256": "c303309d08f71eacf50073ed87731245f53133a7b4ff87ac9d8883b9a2050d56"
+},
+{
+"relative_path": "杨晨晨 (48).jpg",
+"size_bytes": 5040410,
+"mtime_ns": 1572761495132000000,
+"sha256": "ee84b2f9ee0dfdce6c4c5dbc40e9ce52ba0a6e4d07143a57f37658332ef06f95"
+},
+{
+"relative_path": "杨晨晨 (49).jpg",
+"size_bytes": 4852425,
+"mtime_ns": 1572761495122000000,
+"sha256": "2a465ae6518970eb11642274d31ff086bbb833db88ced241e392036139f811b3"
+},
+{
+"relative_path": "杨晨晨 (5).jpg",
+"size_bytes": 5626566,
+"mtime_ns": 1572761495557000000,
+"sha256": "52e4fc72a376ee548522552737ae07b0827b1867ae6a2ed014e1b2422fe8e703"
+},
+{
+"relative_path": "杨晨晨 (50).jpg",
+"size_bytes": 4754465,
+"mtime_ns": 1572761495112000000,
+"sha256": "f16b71c7a2ba2ac175bb2d81bddbc633759b1aae2282068fdb74934c26cb0225"
+},
+{
+"relative_path": "杨晨晨 (51).jpg",
+"size_bytes": 4851853,
+"mtime_ns": 1572761495102000000,
+"sha256": "8256cc61b47ac264041b689543c38817a329c7140dfa5a579d4e32970b221abb"
+},
+{
+"relative_path": "杨晨晨 (52).jpg",
+"size_bytes": 4263046,
+"mtime_ns": 1572761495090000000,
+"sha256": "1657239c5eae9ea8246f260ec557c6b844bb02ccb978c1299096709ffd677bc1"
+},
+{
+"relative_path": "杨晨晨 (53).jpg",
+"size_bytes": 4418042,
+"mtime_ns": 1572761495080000000,
+"sha256": "8cce9bc09c63b480d0abe40bf30206755153fb1854939a10a8ffda4ef694f89c"
+},
+{
+"relative_path": "杨晨晨 (54).jpg",
+"size_bytes": 4731637,
+"mtime_ns": 1572761495070000000,
+"sha256": "82bc026a2113951b3d4a2bbecac11c2a3c74cc7b12c9218d225812bb44f456ef"
+},
+{
+"relative_path": "杨晨晨 (55).jpg",
+"size_bytes": 4272282,
+"mtime_ns": 1572761495059000000,
+"sha256": "b362308bf9bb1aeecde2622e46146cb0bc2db08d65b9b5d25ff8a72670e7ca91"
+},
+{
+"relative_path": "杨晨晨 (56).jpg",
+"size_bytes": 3742507,
+"mtime_ns": 1572761495049000000,
+"sha256": "a97002338f65fedf765ef5ddbd9fc5bd6b6733343c0ddde53c1153c43153869f"
+},
+{
+"relative_path": "杨晨晨 (57).jpg",
+"size_bytes": 3909082,
+"mtime_ns": 1572761495036000000,
+"sha256": "5807e0bcc3bcd0544f2abfb48e9820cbabbdf04949b930851c491f33705be4f2"
+},
+{
+"relative_path": "杨晨晨 (58).jpg",
+"size_bytes": 3398327,
+"mtime_ns": 1572761495025000000,
+"sha256": "68356f3c059d213d74d8ae496f00ff9daeb3d5e474e7bf648ddb8c4ece094930"
+},
+{
+"relative_path": "杨晨晨 (59).jpg",
+"size_bytes": 3297828,
+"mtime_ns": 1572761495013000000,
+"sha256": "96b03ac758834d931ee1349ca1468693bcb12b60df910461975f274a2ed076c5"
+},
+{
+"relative_path": "杨晨晨 (6).jpg",
+"size_bytes": 5323966,
+"mtime_ns": 1572761495547000000,
+"sha256": "6c05b1c07b3bb9a1e977bb1047b89d9574abd5ead36596d6bc4aa3bb6cd82ba9"
+},
+{
+"relative_path": "杨晨晨 (60).jpg",
+"size_bytes": 3411144,
+"mtime_ns": 1572761495002000000,
+"sha256": "0d2a63d0d70cabf66b55496497f5bde3373b800f22bdfee76321f087b82994f7"
+},
+{
+"relative_path": "杨晨晨 (61).jpg",
+"size_bytes": 4408813,
+"mtime_ns": 1572761494987000000,
+"sha256": "25f1fc771f711eca664b3715b0a67c029caa3c2c8638acb18ada66b0f313cab2"
+},
+{
+"relative_path": "杨晨晨 (62).jpg",
+"size_bytes": 4804659,
+"mtime_ns": 1572761494972000000,
+"sha256": "701ecaa192bcd2ca6b70fb8fbf929b161a4ebdf75db495119ef4f28aa3a252de"
+},
+{
+"relative_path": "杨晨晨 (63).jpg",
+"size_bytes": 4553163,
+"mtime_ns": 1572761494962000000,
+"sha256": "520a398bdbf9ee15488ee701c2ba887dca341032a5410fce19ffc5af0fccf6c7"
+},
+{
+"relative_path": "杨晨晨 (64).jpg",
+"size_bytes": 4722214,
+"mtime_ns": 1572761494951000000,
+"sha256": "8f406f2f665224776922a2e4b2f3f184424dbf2ecd6cc325034ef36a3d33f488"
+},
+{
+"relative_path": "杨晨晨 (65).jpg",
+"size_bytes": 4885638,
+"mtime_ns": 1572761494941000000,
+"sha256": "3911b5533fd479b41eff3b1ab172a7e08841e5fe2d2a7c113f2396b1136f373f"
+},
+{
+"relative_path": "杨晨晨 (66).jpg",
+"size_bytes": 5099326,
+"mtime_ns": 1572761494924000000,
+"sha256": "b5e5aa20ac90c831d99d697f7b4133befa51768573a78988f31c24c3d16b258f"
+},
+{
+"relative_path": "杨晨晨 (67).jpg",
+"size_bytes": 5292289,
+"mtime_ns": 1572761494907000000,
+"sha256": "24c8b53a79a9eefda333e0c12b90f30d3fe9b2136bac4991a028289e1c57e1ce"
+},
+{
+"relative_path": "杨晨晨 (68).jpg",
+"size_bytes": 5315436,
+"mtime_ns": 1572761494896000000,
+"sha256": "94a2998d2916a9ccff99b0eab0e7dcda864fc591e69a66cbf3e565d184eb9033"
+},
+{
+"relative_path": "杨晨晨 (69).jpg",
+"size_bytes": 4882728,
+"mtime_ns": 1572761494886000000,
+"sha256": "300652fe82c1ee4629324d4eebcc48c4e0389995337e090570456d2ad260aa18"
+},
+{
+"relative_path": "杨晨晨 (7).jpg",
+"size_bytes": 5557056,
+"mtime_ns": 1572761495537000000,
+"sha256": "0b43ab06f37ddfef7954918ee09c153fc0e58dc28b2579f0934843f6db04a80f"
+},
+{
+"relative_path": "杨晨晨 (70).jpg",
+"size_bytes": 5161437,
+"mtime_ns": 1572761494875000000,
+"sha256": "558bb4c438225fb9cae579327a08a251a7d493c26dc7a98b1a3c8749637667c3"
+},
+{
+"relative_path": "杨晨晨 (71).jpg",
+"size_bytes": 5127614,
+"mtime_ns": 1572761494861000000,
+"sha256": "3accc2cbc113543e6a08539cae8ba0579332994498be2d245a4f1d4c58775098"
+},
+{
+"relative_path": "杨晨晨 (72).jpg",
+"size_bytes": 4918402,
+"mtime_ns": 1572761494850000000,
+"sha256": "38ae70303be2cd65a64b34c6617aa4fac520d9c04f2b5f09000e879e06330d5f"
+},
+{
+"relative_path": "杨晨晨 (73).jpg",
+"size_bytes": 5122098,
+"mtime_ns": 1572761494834000000,
+"sha256": "aee70d7f49a28d429827b875c620c2e06016f387214cae8c5187bc24086aeecf"
+},
+{
+"relative_path": "杨晨晨 (74).jpg",
+"size_bytes": 5165566,
+"mtime_ns": 1572761494817000000,
+"sha256": "bed568a17aac2960548f42475a6bf5cc92df95d3fb71ee89df8854ecf9d422fd"
+},
+{
+"relative_path": "杨晨晨 (75).jpg",
+"size_bytes": 5048575,
+"mtime_ns": 1572761494805000000,
+"sha256": "741f4da6a841471b246bf53c4e28a591201e1bfa5c666f583a728ed9db754eb0"
+},
+{
+"relative_path": "杨晨晨 (76).jpg",
+"size_bytes": 5914754,
+"mtime_ns": 1572761494794000000,
+"sha256": "f98ebfc83839ea4df832fb459e8329e0f0b9ff46c082628d6bf62c1f7884de4e"
+},
+{
+"relative_path": "杨晨晨 (77).jpg",
+"size_bytes": 5506677,
+"mtime_ns": 1572761494782000000,
+"sha256": "b2be9ba5eb4f8fdc3c92533bd72a4077fc80cc7f1fe98ff4748422e38e31f5a9"
+},
+{
+"relative_path": "杨晨晨 (78).jpg",
+"size_bytes": 5492516,
+"mtime_ns": 1572761494763000000,
+"sha256": "b3edd49b10885d64cf8a2d0a9845e97a2cba69f46a32b41dbe45eb8e06e23cdb"
+},
+{
+"relative_path": "杨晨晨 (79).jpg",
+"size_bytes": 5960901,
+"mtime_ns": 1572761494746000000,
+"sha256": "d95816c13fe319f63a1461b0fd517f348f454524369c0d3e3910b1ee35b75bed"
+},
+{
+"relative_path": "杨晨晨 (8).jpg",
+"size_bytes": 5600158,
+"mtime_ns": 1572761495533000000,
+"sha256": "4a60a0e6fa11c75fe5abbfacc6d02cf62870653071b7a63894d079136f57361e"
+},
+{
+"relative_path": "杨晨晨 (9).jpg",
+"size_bytes": 5346603,
+"mtime_ns": 1572761495522000000,
+"sha256": "eaed0d8a4cd36380aaaa518c9a953e19e888159c6fe7c5341431563bcfd4397b"
+}
+],
+"errors": []
+}

@@ -1,0 +1,62 @@
+{
+  "workspace_id": "yuzijiang_20261226_174256",
+  "created_at": "2026-12-26T17:42:56+08:00",
+  "source": "Z:\\写真\\Model\\鱼子酱",
+  "protected_backup": null,
+  "protected_backup_note": "用户未声明备份路径；本轮不读取、不比较、不修改任何备份或源外目录。",
+  "workspace": "C:\\Users\\Neo\\code\\FileManager\\鱼子酱_去重_20261226",
+  "quarantine_root": "Z:\\写真\\_去重隔离\\鱼子酱_20261226_174256",
+  "scope": "仅 Z:\\写真\\Model\\鱼子酱 的 501 个一级子目录（以 W1 快照 record_id 为准）；顶层 7 个文件（4个视频+2个AppleDouble+1其他，以快照为准）不在范围内；不处理源外路径，不跟随重解析点。",
+  "allow_rename": false,
+  "allow_rename_note": "未明确授权改名；保留件保持原名，不改相册内部文件。",
+  "dedup_policy": [
+    "用户说“这个也取下重”：沿用上一轮已确认的推荐口径——同一主编号只保留一份",
+    "保留件按手册优先级：内容完整度 → 真实画质 → 来源干净 → 包内信息 → 命名信息；仍不能确定则保留全部并标待确认",
+    "不同主编号、编号冲突或身份不明的目录不自动合并"
+  ],
+  "identity_namespace_note": "待 W2 样本分析后补充；不照搬杨晨晨目录的编号、结论或清理名单。",
+  "system_cache_policy": "Thumbs.db、desktop.ini、.DS_Store、AppleDouble ._* 等系统/旁文件单列，不计入有效媒体；逐字节整目录比较仍按全量文件。",
+  "user_request_text": "Z:\\写真\\Model\\鱼子酱 这个也取下重",
+  "user_request_time": "2026-12-26T17:40:50+08:00",
+  "prior_context": "前一轮杨晨晨目录已按“同一主编号只保留一份”完成并复核；用户看过最终结果后要求这个目录也去重。",
+  "stage": "completed_final_verification_passed",
+  "completed_at": "2026-12-26T21:42:28+08:00",
+  "run_id": "yuzijiang_cleanup_20261226_2000",
+  "final_summary": {
+    "generated_at": "2026-12-26T21:38:08+08:00",
+    "run_id": "yuzijiang_cleanup_20261226_2000",
+    "source": "Z:\\写真\\Model\\鱼子酱",
+    "baseline": {
+      "directories": 501,
+      "files": 54287,
+      "bytes": 580705865698
+    },
+    "final": {
+      "directories": 357,
+      "files": 38078,
+      "bytes": 414416508492
+    },
+    "removed": {
+      "directories": 144,
+      "files": 16209,
+      "bytes": 166289357206
+    },
+    "keepers": {
+      "directories": 102,
+      "files": 12776,
+      "bytes": 162157519989
+    },
+    "deferred": {
+      "groups": 1,
+      "directories": 5
+    },
+    "non_candidates_directories": 250,
+    "candidate_groups": 103,
+    "decided_groups": 102,
+    "all_final_verification_passed": true,
+    "readonly_attributes_cleared": 1111
+  },
+  "final_verification_file": "03_logs/final_verification.json",
+  "final_report": "04_reports/final_report_20261226.md",
+  "final_snapshot": "00_baseline/source_snapshot_final_20261226.json"
+}

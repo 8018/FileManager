@@ -1,0 +1,103 @@
+{
+  "workspace_id": "yangchenchen_20261220_173855",
+  "created_at": "2026-12-20T17:38:55+08:00",
+  "source": "Z:\\写真\\Model\\杨晨晨",
+  "protected_backup": null,
+  "protected_backup_note": "用户未声明备份路径；本轮不读取、不比较、不修改任何备份或源外目录。",
+  "workspace": "C:\\Users\\Neo\\code\\FileManager\\杨晨晨_去重_20261220",
+  "quarantine_root": "Z:\\写真\\_去重隔离\\杨晨晨_20261225_2049",
+  "scope": "仅 Z:\\写真\\Model\\杨晨晨 的 765 个一级子目录（以 W1 快照 record_id 为准）；顶层 3 个 MP4 不在范围内；不处理源外路径，不跟随重解析点。",
+  "allow_rename": false,
+  "allow_rename_note": "用户未明确授权改名；保留件默认原样不动，不改相册内部文件。",
+  "dedup_policy": [
+    "只处理整目录逐字节完全相同的副本（相对路径、文件数、每个文件大小与 SHA-256 全一致）",
+    "同主标识的不同版本只列候选与证据，等待用户确认，不自动清理",
+    "主标识不同的不按重复处理",
+    "无主标识、同题无共同 ID、信息冲突的，保留并待确认"
+  ],
+  "identity_namespace_note": "待 W2 样本分析后补充；不照搬安然目录的 ID 假设与清理名单。",
+  "system_cache_policy": "Thumbs.db、desktop.ini、.DS_Store 等系统缓存单列，默认不计入有效内容比较；不得把系统文件作为删目录依据。整目录完全相同判断按原始全量文件清单进行。",
+  "user_request_text": "Z:\\写真\\Model\\杨晨晨 根据去重规则，处理下这个目录下的文件夹",
+  "user_request_time": "2026-12-20T17:36:41+08:00",
+  "stage": "completed_final_verification_passed",
+  "stage_updated_at": "2026-12-25T20:52:48+08:00",
+  "snapshot": {
+    "directory_count": 765,
+    "file_count": 63495,
+    "total_bytes": 356112243602,
+    "top_level_mp4_out_of_scope": 3
+  },
+  "final_candidate_summary": {
+    "groups": 83,
+    "directories": 182,
+    "files": 14601,
+    "total_bytes": 79240026601,
+    "relation_class_counts": {
+      "同图集候选（dHash近邻全互覆盖，编码/画质不同，非字节相同）": 38,
+      "有效媒体SHA-256多重集完全相同（文件名不同）": 9,
+      "单向覆盖候选（某版包含其他版全部照片并更多）": 34,
+      "同号但内容不匹配（疑似编号错位，待核实）": 2
+    }
+  },
+  "automatic_cleanup_candidates": 0,
+  "automatic_cleanup_note": "全部765目录轻量指纹预筛无逐路径逐字节全同的目录；候选内亦无 raw_full_manifest_equal。按默认安全口径没有可自动清理项，未执行隔离/删除/改名。",
+  "user_authorization": {
+    "reply": "继续",
+    "received_at": "2026-12-25T20:42:31+08:00",
+    "prior_recommended_option": "同一主编号只保留一份（按手册优先级逐组选主；无法确定保留全部）",
+    "interpretation": "读取为按推荐方案继续；冲突/取舍无法确定的组仍保留。"
+  },
+  "dedup_policy_final": "同一主编号只保留一份；74组证据清楚选主，9组因编号冲突或质量/完整度互有取舍按手册保留全部。",
+  "run_id": "yangchenchen_cleanup_20261225_2049",
+  "plan_summary": {
+    "decided_groups": 74,
+    "deferred_groups": 9,
+    "keepers": 74,
+    "removals": 90,
+    "removal_files": 7053,
+    "removal_bytes": 31654253877,
+    "expected_directories_after_move": 675
+  },
+  "completed_at": "2026-12-25T21:23:52+08:00",
+  "final_summary": {
+    "directories": 675,
+    "files": 56442,
+    "bytes": 324457989725,
+    "removed": {
+      "directories": 90,
+      "files": 7053,
+      "bytes": 31654253877,
+      "GiB": 29.48
+    },
+    "keepers": {
+      "directories": 74,
+      "files": 6021,
+      "bytes": 40290033606,
+      "GiB": 37.523
+    },
+    "deferred": {
+      "groups": 9,
+      "directories": 18,
+      "files": 1527,
+      "bytes": 7295739118
+    },
+    "candidate_groups": 83,
+    "decided_groups": 74
+  },
+  "run_outcome": "90个重复/较低优先级副本已按W5同盘隔离→W6全量复核→W7永久清理；74个保留件原名未改；9组18目录待确认未动；583个非候选目录未动。",
+  "remaining_deferred_group_ids": [
+    "YCC-G012",
+    "YCC-G015",
+    "YCC-G016",
+    "YCC-G018",
+    "YCC-G032",
+    "YCC-G039",
+    "YCC-G049",
+    "YCC-G050",
+    "YCC-G083"
+  ],
+  "quarantine_root_removed": true,
+  "final_verification_file": "03_logs/final_verification.json",
+  "final_report": "04_reports/final_report_20261225.md",
+  "final_snapshot": "00_baseline/source_snapshot_final_20261225.json"
+}

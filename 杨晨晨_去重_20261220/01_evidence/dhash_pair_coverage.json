@@ -1,0 +1,2918 @@
+{
+ "schema": "yangchenchen-dhash-pairs-v1",
+ "pairs": [
+  {
+   "group_id": "YCC-G001",
+   "a": "0318",
+   "b": "0702",
+   "a_count": 61,
+   "b_count": 62,
+   "a_to_b": {
+    "n_src": 61,
+    "near_le6": 61,
+    "near_le10": 61,
+    "near_le12": 61,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 62,
+    "near_le6": 61,
+    "near_le10": 61,
+    "near_le12": 61,
+    "min": 0,
+    "median": 0,
+    "max": 22
+   },
+   "dhash_shared_exact": 60,
+   "a_unique_hashes": 61,
+   "b_unique_hashes": 62
+  },
+  {
+   "group_id": "YCC-G002",
+   "a": "0003",
+   "b": "0703",
+   "a_count": 64,
+   "b_count": 64,
+   "a_to_b": {
+    "n_src": 64,
+    "near_le6": 64,
+    "near_le10": 64,
+    "near_le12": 64,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 64,
+    "near_le6": 64,
+    "near_le10": 64,
+    "near_le12": 64,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 64,
+   "a_unique_hashes": 64,
+   "b_unique_hashes": 64
+  },
+  {
+   "group_id": "YCC-G003",
+   "a": "0006",
+   "b": "0704",
+   "a_count": 49,
+   "b_count": 48,
+   "a_to_b": {
+    "n_src": 49,
+    "near_le6": 48,
+    "near_le10": 48,
+    "near_le12": 48,
+    "min": 0,
+    "median": 0,
+    "max": 21
+   },
+   "b_to_a": {
+    "n_src": 48,
+    "near_le6": 48,
+    "near_le10": 48,
+    "near_le12": 48,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 47,
+   "a_unique_hashes": 48,
+   "b_unique_hashes": 47
+  },
+  {
+   "group_id": "YCC-G004",
+   "a": "0012",
+   "b": "0705",
+   "a_count": 55,
+   "b_count": 55,
+   "a_to_b": {
+    "n_src": 55,
+    "near_le6": 55,
+    "near_le10": 55,
+    "near_le12": 55,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 55,
+    "near_le6": 55,
+    "near_le10": 55,
+    "near_le12": 55,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 55,
+   "a_unique_hashes": 55,
+   "b_unique_hashes": 55
+  },
+  {
+   "group_id": "YCC-G005",
+   "a": "0013",
+   "b": "0706",
+   "a_count": 102,
+   "b_count": 51,
+   "a_to_b": {
+    "n_src": 102,
+    "near_le6": 102,
+    "near_le10": 102,
+    "near_le12": 102,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 51,
+    "near_le6": 51,
+    "near_le10": 51,
+    "near_le12": 51,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 51,
+   "a_unique_hashes": 51,
+   "b_unique_hashes": 51
+  },
+  {
+   "group_id": "YCC-G006",
+   "a": "0014",
+   "b": "0707",
+   "a_count": 53,
+   "b_count": 53,
+   "a_to_b": {
+    "n_src": 53,
+    "near_le6": 53,
+    "near_le10": 53,
+    "near_le12": 53,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 53,
+    "near_le6": 53,
+    "near_le10": 53,
+    "near_le12": 53,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 53,
+   "a_unique_hashes": 53,
+   "b_unique_hashes": 53
+  },
+  {
+   "group_id": "YCC-G007",
+   "a": "0015",
+   "b": "0708",
+   "a_count": 51,
+   "b_count": 51,
+   "a_to_b": {
+    "n_src": 51,
+    "near_le6": 51,
+    "near_le10": 51,
+    "near_le12": 51,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 51,
+    "near_le6": 51,
+    "near_le10": 51,
+    "near_le12": 51,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "dhash_shared_exact": 31,
+   "a_unique_hashes": 51,
+   "b_unique_hashes": 51
+  },
+  {
+   "group_id": "YCC-G008",
+   "a": "0016",
+   "b": "0709",
+   "a_count": 54,
+   "b_count": 54,
+   "a_to_b": {
+    "n_src": 54,
+    "near_le6": 54,
+    "near_le10": 54,
+    "near_le12": 54,
+    "min": 0,
+    "median": 0,
+    "max": 1
+   },
+   "b_to_a": {
+    "n_src": 54,
+    "near_le6": 54,
+    "near_le10": 54,
+    "near_le12": 54,
+    "min": 0,
+    "median": 0,
+    "max": 1
+   },
+   "dhash_shared_exact": 38,
+   "a_unique_hashes": 54,
+   "b_unique_hashes": 54
+  },
+  {
+   "group_id": "YCC-G009",
+   "a": "0017",
+   "b": "0687",
+   "a_count": 49,
+   "b_count": 18,
+   "a_to_b": {
+    "n_src": 49,
+    "near_le6": 18,
+    "near_le10": 18,
+    "near_le12": 18,
+    "min": 0,
+    "median": 21,
+    "max": 28
+   },
+   "b_to_a": {
+    "n_src": 18,
+    "near_le6": 18,
+    "near_le10": 18,
+    "near_le12": 18,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 18,
+   "a_unique_hashes": 49,
+   "b_unique_hashes": 18
+  },
+  {
+   "group_id": "YCC-G009",
+   "a": "0017",
+   "b": "0710",
+   "a_count": 49,
+   "b_count": 49,
+   "a_to_b": {
+    "n_src": 49,
+    "near_le6": 49,
+    "near_le10": 49,
+    "near_le12": 49,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 49,
+    "near_le6": 49,
+    "near_le10": 49,
+    "near_le12": 49,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 49,
+   "a_unique_hashes": 49,
+   "b_unique_hashes": 49
+  },
+  {
+   "group_id": "YCC-G009",
+   "a": "0687",
+   "b": "0710",
+   "a_count": 18,
+   "b_count": 49,
+   "a_to_b": {
+    "n_src": 18,
+    "near_le6": 18,
+    "near_le10": 18,
+    "near_le12": 18,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 49,
+    "near_le6": 18,
+    "near_le10": 18,
+    "near_le12": 18,
+    "min": 0,
+    "median": 21,
+    "max": 28
+   },
+   "dhash_shared_exact": 18,
+   "a_unique_hashes": 18,
+   "b_unique_hashes": 49
+  },
+  {
+   "group_id": "YCC-G010",
+   "a": "0018",
+   "b": "0688",
+   "a_count": 54,
+   "b_count": 9,
+   "a_to_b": {
+    "n_src": 54,
+    "near_le6": 9,
+    "near_le10": 9,
+    "near_le12": 9,
+    "min": 0,
+    "median": 23,
+    "max": 31
+   },
+   "b_to_a": {
+    "n_src": 9,
+    "near_le6": 9,
+    "near_le10": 9,
+    "near_le12": 9,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 9,
+   "a_unique_hashes": 54,
+   "b_unique_hashes": 9
+  },
+  {
+   "group_id": "YCC-G010",
+   "a": "0018",
+   "b": "0711",
+   "a_count": 54,
+   "b_count": 54,
+   "a_to_b": {
+    "n_src": 54,
+    "near_le6": 54,
+    "near_le10": 54,
+    "near_le12": 54,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 54,
+    "near_le6": 54,
+    "near_le10": 54,
+    "near_le12": 54,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 54,
+   "a_unique_hashes": 54,
+   "b_unique_hashes": 54
+  },
+  {
+   "group_id": "YCC-G010",
+   "a": "0688",
+   "b": "0711",
+   "a_count": 9,
+   "b_count": 54,
+   "a_to_b": {
+    "n_src": 9,
+    "near_le6": 9,
+    "near_le10": 9,
+    "near_le12": 9,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 54,
+    "near_le6": 9,
+    "near_le10": 9,
+    "near_le12": 9,
+    "min": 0,
+    "median": 23,
+    "max": 31
+   },
+   "dhash_shared_exact": 9,
+   "a_unique_hashes": 9,
+   "b_unique_hashes": 54
+  },
+  {
+   "group_id": "YCC-G011",
+   "a": "0020",
+   "b": "0689",
+   "a_count": 52,
+   "b_count": 23,
+   "a_to_b": {
+    "n_src": 52,
+    "near_le6": 24,
+    "near_le10": 24,
+    "near_le12": 24,
+    "min": 0,
+    "median": 19,
+    "max": 26
+   },
+   "b_to_a": {
+    "n_src": 23,
+    "near_le6": 23,
+    "near_le10": 23,
+    "near_le12": 23,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 23,
+   "a_unique_hashes": 51,
+   "b_unique_hashes": 23
+  },
+  {
+   "group_id": "YCC-G011",
+   "a": "0020",
+   "b": "0712",
+   "a_count": 52,
+   "b_count": 52,
+   "a_to_b": {
+    "n_src": 52,
+    "near_le6": 52,
+    "near_le10": 52,
+    "near_le12": 52,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 52,
+    "near_le6": 52,
+    "near_le10": 52,
+    "near_le12": 52,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 51,
+   "a_unique_hashes": 51,
+   "b_unique_hashes": 51
+  },
+  {
+   "group_id": "YCC-G011",
+   "a": "0689",
+   "b": "0712",
+   "a_count": 23,
+   "b_count": 52,
+   "a_to_b": {
+    "n_src": 23,
+    "near_le6": 23,
+    "near_le10": 23,
+    "near_le12": 23,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 52,
+    "near_le6": 24,
+    "near_le10": 24,
+    "near_le12": 24,
+    "min": 0,
+    "median": 19,
+    "max": 26
+   },
+   "dhash_shared_exact": 23,
+   "a_unique_hashes": 23,
+   "b_unique_hashes": 51
+  },
+  {
+   "group_id": "YCC-G012",
+   "a": "0021",
+   "b": "0713",
+   "a_count": 61,
+   "b_count": 61,
+   "a_to_b": {
+    "n_src": 61,
+    "near_le6": 61,
+    "near_le10": 61,
+    "near_le12": 61,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 61,
+    "near_le6": 61,
+    "near_le10": 61,
+    "near_le12": 61,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 38,
+   "a_unique_hashes": 61,
+   "b_unique_hashes": 61
+  },
+  {
+   "group_id": "YCC-G013",
+   "a": "0022",
+   "b": "0690",
+   "a_count": 54,
+   "b_count": 1,
+   "a_to_b": {
+    "n_src": 54,
+    "near_le6": 2,
+    "near_le10": 2,
+    "near_le12": 2,
+    "min": 0,
+    "median": 28,
+    "max": 37
+   },
+   "b_to_a": {
+    "n_src": 1,
+    "near_le6": 1,
+    "near_le10": 1,
+    "near_le12": 1,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 1,
+   "a_unique_hashes": 54,
+   "b_unique_hashes": 1
+  },
+  {
+   "group_id": "YCC-G013",
+   "a": "0022",
+   "b": "0714",
+   "a_count": 54,
+   "b_count": 54,
+   "a_to_b": {
+    "n_src": 54,
+    "near_le6": 54,
+    "near_le10": 54,
+    "near_le12": 54,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 54,
+    "near_le6": 54,
+    "near_le10": 54,
+    "near_le12": 54,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 54,
+   "a_unique_hashes": 54,
+   "b_unique_hashes": 54
+  },
+  {
+   "group_id": "YCC-G013",
+   "a": "0690",
+   "b": "0714",
+   "a_count": 1,
+   "b_count": 54,
+   "a_to_b": {
+    "n_src": 1,
+    "near_le6": 1,
+    "near_le10": 1,
+    "near_le12": 1,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 54,
+    "near_le6": 2,
+    "near_le10": 2,
+    "near_le12": 2,
+    "min": 0,
+    "median": 28,
+    "max": 37
+   },
+   "dhash_shared_exact": 1,
+   "a_unique_hashes": 1,
+   "b_unique_hashes": 54
+  },
+  {
+   "group_id": "YCC-G014",
+   "a": "0023",
+   "b": "0715",
+   "a_count": 57,
+   "b_count": 34,
+   "a_to_b": {
+    "n_src": 57,
+    "near_le6": 35,
+    "near_le10": 35,
+    "near_le12": 37,
+    "min": 0,
+    "median": 2,
+    "max": 27
+   },
+   "b_to_a": {
+    "n_src": 34,
+    "near_le6": 34,
+    "near_le10": 34,
+    "near_le12": 34,
+    "min": 0,
+    "median": 1,
+    "max": 3
+   },
+   "dhash_shared_exact": 16,
+   "a_unique_hashes": 57,
+   "b_unique_hashes": 34
+  },
+  {
+   "group_id": "YCC-G014",
+   "a": "0023",
+   "b": "0716",
+   "a_count": 57,
+   "b_count": 57,
+   "a_to_b": {
+    "n_src": 57,
+    "near_le6": 57,
+    "near_le10": 57,
+    "near_le12": 57,
+    "min": 0,
+    "median": 1,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 57,
+    "near_le6": 57,
+    "near_le10": 57,
+    "near_le12": 57,
+    "min": 0,
+    "median": 1,
+    "max": 3
+   },
+   "dhash_shared_exact": 28,
+   "a_unique_hashes": 57,
+   "b_unique_hashes": 57
+  },
+  {
+   "group_id": "YCC-G014",
+   "a": "0715",
+   "b": "0716",
+   "a_count": 34,
+   "b_count": 57,
+   "a_to_b": {
+    "n_src": 34,
+    "near_le6": 34,
+    "near_le10": 34,
+    "near_le12": 34,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 57,
+    "near_le6": 35,
+    "near_le10": 36,
+    "near_le12": 37,
+    "min": 0,
+    "median": 0,
+    "max": 27
+   },
+   "dhash_shared_exact": 34,
+   "a_unique_hashes": 34,
+   "b_unique_hashes": 57
+  },
+  {
+   "group_id": "YCC-G015",
+   "a": "0024",
+   "b": "0717",
+   "a_count": 53,
+   "b_count": 53,
+   "a_to_b": {
+    "n_src": 53,
+    "near_le6": 53,
+    "near_le10": 53,
+    "near_le12": 53,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 53,
+    "near_le6": 53,
+    "near_le10": 53,
+    "near_le12": 53,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 31,
+   "a_unique_hashes": 53,
+   "b_unique_hashes": 53
+  },
+  {
+   "group_id": "YCC-G016",
+   "a": "0025",
+   "b": "0718",
+   "a_count": 73,
+   "b_count": 73,
+   "a_to_b": {
+    "n_src": 73,
+    "near_le6": 73,
+    "near_le10": 73,
+    "near_le12": 73,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 73,
+    "near_le6": 73,
+    "near_le10": 73,
+    "near_le12": 73,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 54,
+   "a_unique_hashes": 73,
+   "b_unique_hashes": 73
+  },
+  {
+   "group_id": "YCC-G017",
+   "a": "0026",
+   "b": "0719",
+   "a_count": 65,
+   "b_count": 65,
+   "a_to_b": {
+    "n_src": 65,
+    "near_le6": 65,
+    "near_le10": 65,
+    "near_le12": 65,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 65,
+    "near_le6": 65,
+    "near_le10": 65,
+    "near_le12": 65,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 65,
+   "a_unique_hashes": 65,
+   "b_unique_hashes": 65
+  },
+  {
+   "group_id": "YCC-G018",
+   "a": "0027",
+   "b": "0720",
+   "a_count": 51,
+   "b_count": 51,
+   "a_to_b": {
+    "n_src": 51,
+    "near_le6": 51,
+    "near_le10": 51,
+    "near_le12": 51,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 51,
+    "near_le6": 51,
+    "near_le10": 51,
+    "near_le12": 51,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 35,
+   "a_unique_hashes": 51,
+   "b_unique_hashes": 51
+  },
+  {
+   "group_id": "YCC-G019",
+   "a": "0030",
+   "b": "0691",
+   "a_count": 65,
+   "b_count": 65,
+   "a_to_b": {
+    "n_src": 65,
+    "near_le6": 65,
+    "near_le10": 65,
+    "near_le12": 65,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 65,
+    "near_le6": 65,
+    "near_le10": 65,
+    "near_le12": 65,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "dhash_shared_exact": 40,
+   "a_unique_hashes": 65,
+   "b_unique_hashes": 65
+  },
+  {
+   "group_id": "YCC-G020",
+   "a": "0043",
+   "b": "0320",
+   "a_count": 46,
+   "b_count": 46,
+   "a_to_b": {
+    "n_src": 46,
+    "near_le6": 46,
+    "near_le10": 46,
+    "near_le12": 46,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 46,
+    "near_le6": 46,
+    "near_le10": 46,
+    "near_le12": 46,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 37,
+   "a_unique_hashes": 46,
+   "b_unique_hashes": 46
+  },
+  {
+   "group_id": "YCC-G020",
+   "a": "0043",
+   "b": "0721",
+   "a_count": 46,
+   "b_count": 26,
+   "a_to_b": {
+    "n_src": 46,
+    "near_le6": 26,
+    "near_le10": 27,
+    "near_le12": 27,
+    "min": 0,
+    "median": 1,
+    "max": 27
+   },
+   "b_to_a": {
+    "n_src": 26,
+    "near_le6": 26,
+    "near_le10": 26,
+    "near_le12": 26,
+    "min": 0,
+    "median": 0,
+    "max": 1
+   },
+   "dhash_shared_exact": 19,
+   "a_unique_hashes": 46,
+   "b_unique_hashes": 26
+  },
+  {
+   "group_id": "YCC-G020",
+   "a": "0320",
+   "b": "0721",
+   "a_count": 46,
+   "b_count": 26,
+   "a_to_b": {
+    "n_src": 46,
+    "near_le6": 26,
+    "near_le10": 27,
+    "near_le12": 27,
+    "min": 0,
+    "median": 1,
+    "max": 27
+   },
+   "b_to_a": {
+    "n_src": 26,
+    "near_le6": 26,
+    "near_le10": 26,
+    "near_le12": 26,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 17,
+   "a_unique_hashes": 46,
+   "b_unique_hashes": 26
+  },
+  {
+   "group_id": "YCC-G021",
+   "a": "0046",
+   "b": "0722",
+   "a_count": 55,
+   "b_count": 27,
+   "a_to_b": {
+    "n_src": 55,
+    "near_le6": 26,
+    "near_le10": 29,
+    "near_le12": 32,
+    "min": 0,
+    "median": 10,
+    "max": 24
+   },
+   "b_to_a": {
+    "n_src": 27,
+    "near_le6": 26,
+    "near_le10": 26,
+    "near_le12": 26,
+    "min": 0,
+    "median": 0,
+    "max": 24
+   },
+   "dhash_shared_exact": 17,
+   "a_unique_hashes": 55,
+   "b_unique_hashes": 27
+  },
+  {
+   "group_id": "YCC-G022",
+   "a": "0199",
+   "b": "0200",
+   "a_count": 79,
+   "b_count": 79,
+   "a_to_b": {
+    "n_src": 79,
+    "near_le6": 79,
+    "near_le10": 79,
+    "near_le12": 79,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 79,
+    "near_le6": 79,
+    "near_le10": 79,
+    "near_le12": 79,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 77,
+   "a_unique_hashes": 79,
+   "b_unique_hashes": 79
+  },
+  {
+   "group_id": "YCC-G023",
+   "a": "0261",
+   "b": "0733",
+   "a_count": 82,
+   "b_count": 101,
+   "a_to_b": {
+    "n_src": 82,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 16
+   },
+   "b_to_a": {
+    "n_src": 101,
+    "near_le6": 80,
+    "near_le10": 80,
+    "near_le12": 80,
+    "min": 0,
+    "median": 1,
+    "max": 26
+   },
+   "dhash_shared_exact": 42,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 101
+  },
+  {
+   "group_id": "YCC-G024",
+   "a": "0262",
+   "b": "0692",
+   "a_count": 81,
+   "b_count": 81,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 79,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 81
+  },
+  {
+   "group_id": "YCC-G024",
+   "a": "0262",
+   "b": "0724",
+   "a_count": 81,
+   "b_count": 81,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 81,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 81
+  },
+  {
+   "group_id": "YCC-G024",
+   "a": "0692",
+   "b": "0724",
+   "a_count": 81,
+   "b_count": 81,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 79,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 81
+  },
+  {
+   "group_id": "YCC-G025",
+   "a": "0263",
+   "b": "0725",
+   "a_count": 83,
+   "b_count": 83,
+   "a_to_b": {
+    "n_src": 83,
+    "near_le6": 83,
+    "near_le10": 83,
+    "near_le12": 83,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 83,
+    "near_le6": 83,
+    "near_le10": 83,
+    "near_le12": 83,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "dhash_shared_exact": 47,
+   "a_unique_hashes": 83,
+   "b_unique_hashes": 83
+  },
+  {
+   "group_id": "YCC-G026",
+   "a": "0264",
+   "b": "0694",
+   "a_count": 81,
+   "b_count": 81,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "dhash_shared_exact": 53,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 81
+  },
+  {
+   "group_id": "YCC-G027",
+   "a": "0266",
+   "b": "0726",
+   "a_count": 82,
+   "b_count": 82,
+   "a_to_b": {
+    "n_src": 82,
+    "near_le6": 82,
+    "near_le10": 82,
+    "near_le12": 82,
+    "min": 0,
+    "median": 1,
+    "max": 5
+   },
+   "b_to_a": {
+    "n_src": 82,
+    "near_le6": 82,
+    "near_le10": 82,
+    "near_le12": 82,
+    "min": 0,
+    "median": 1,
+    "max": 5
+   },
+   "dhash_shared_exact": 41,
+   "a_unique_hashes": 82,
+   "b_unique_hashes": 82
+  },
+  {
+   "group_id": "YCC-G028",
+   "a": "0270",
+   "b": "0736",
+   "a_count": 83,
+   "b_count": 100,
+   "a_to_b": {
+    "n_src": 83,
+    "near_le6": 83,
+    "near_le10": 83,
+    "near_le12": 83,
+    "min": 0,
+    "median": 0,
+    "max": 6
+   },
+   "b_to_a": {
+    "n_src": 100,
+    "near_le6": 82,
+    "near_le10": 82,
+    "near_le12": 82,
+    "min": 0,
+    "median": 0,
+    "max": 25
+   },
+   "dhash_shared_exact": 52,
+   "a_unique_hashes": 83,
+   "b_unique_hashes": 100
+  },
+  {
+   "group_id": "YCC-G029",
+   "a": "0271",
+   "b": "0737",
+   "a_count": 81,
+   "b_count": 98,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 4
+   },
+   "b_to_a": {
+    "n_src": 98,
+    "near_le6": 80,
+    "near_le10": 80,
+    "near_le12": 80,
+    "min": 0,
+    "median": 0,
+    "max": 24
+   },
+   "dhash_shared_exact": 64,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 98
+  },
+  {
+   "group_id": "YCC-G030",
+   "a": "0274",
+   "b": "0738",
+   "a_count": 82,
+   "b_count": 109,
+   "a_to_b": {
+    "n_src": 82,
+    "near_le6": 82,
+    "near_le10": 82,
+    "near_le12": 82,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 109,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 1,
+    "max": 24
+   },
+   "dhash_shared_exact": 45,
+   "a_unique_hashes": 82,
+   "b_unique_hashes": 109
+  },
+  {
+   "group_id": "YCC-G031",
+   "a": "0277",
+   "b": "0740",
+   "a_count": 81,
+   "b_count": 100,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 80,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 7
+   },
+   "b_to_a": {
+    "n_src": 100,
+    "near_le6": 80,
+    "near_le10": 80,
+    "near_le12": 80,
+    "min": 0,
+    "median": 0,
+    "max": 23
+   },
+   "dhash_shared_exact": 53,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 100
+  },
+  {
+   "group_id": "YCC-G032",
+   "a": "0278",
+   "b": "0741",
+   "a_count": 84,
+   "b_count": 102,
+   "a_to_b": {
+    "n_src": 84,
+    "near_le6": 0,
+    "near_le10": 1,
+    "near_le12": 1,
+    "min": 10,
+    "median": 21,
+    "max": 25
+   },
+   "b_to_a": {
+    "n_src": 102,
+    "near_le6": 0,
+    "near_le10": 1,
+    "near_le12": 1,
+    "min": 10,
+    "median": 21,
+    "max": 25
+   },
+   "dhash_shared_exact": 0,
+   "a_unique_hashes": 84,
+   "b_unique_hashes": 102
+  },
+  {
+   "group_id": "YCC-G033",
+   "a": "0279",
+   "b": "0742",
+   "a_count": 81,
+   "b_count": 90,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 90,
+    "near_le6": 80,
+    "near_le10": 80,
+    "near_le12": 80,
+    "min": 0,
+    "median": 0,
+    "max": 26
+   },
+   "dhash_shared_exact": 50,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 90
+  },
+  {
+   "group_id": "YCC-G034",
+   "a": "0281",
+   "b": "0743",
+   "a_count": 81,
+   "b_count": 109,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 5
+   },
+   "b_to_a": {
+    "n_src": 109,
+    "near_le6": 80,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 24
+   },
+   "dhash_shared_exact": 56,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 109
+  },
+  {
+   "group_id": "YCC-G035",
+   "a": "0283",
+   "b": "0744",
+   "a_count": 82,
+   "b_count": 104,
+   "a_to_b": {
+    "n_src": 82,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 13
+   },
+   "b_to_a": {
+    "n_src": 104,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 23
+   },
+   "dhash_shared_exact": 57,
+   "a_unique_hashes": 82,
+   "b_unique_hashes": 104
+  },
+  {
+   "group_id": "YCC-G036",
+   "a": "0285",
+   "b": "0745",
+   "a_count": 81,
+   "b_count": 101,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 4
+   },
+   "b_to_a": {
+    "n_src": 101,
+    "near_le6": 80,
+    "near_le10": 80,
+    "near_le12": 80,
+    "min": 0,
+    "median": 0,
+    "max": 26
+   },
+   "dhash_shared_exact": 57,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 101
+  },
+  {
+   "group_id": "YCC-G037",
+   "a": "0286",
+   "b": "0734",
+   "a_count": 90,
+   "b_count": 100,
+   "a_to_b": {
+    "n_src": 90,
+    "near_le6": 90,
+    "near_le10": 90,
+    "near_le12": 90,
+    "min": 0,
+    "median": 0,
+    "max": 4
+   },
+   "b_to_a": {
+    "n_src": 100,
+    "near_le6": 89,
+    "near_le10": 89,
+    "near_le12": 90,
+    "min": 0,
+    "median": 0,
+    "max": 22
+   },
+   "dhash_shared_exact": 59,
+   "a_unique_hashes": 90,
+   "b_unique_hashes": 100
+  },
+  {
+   "group_id": "YCC-G038",
+   "a": "0289",
+   "b": "0746",
+   "a_count": 81,
+   "b_count": 100,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 80,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 7
+   },
+   "b_to_a": {
+    "n_src": 100,
+    "near_le6": 80,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 1,
+    "max": 24
+   },
+   "dhash_shared_exact": 49,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 100
+  },
+  {
+   "group_id": "YCC-G039",
+   "a": "0290",
+   "b": "0747",
+   "a_count": 83,
+   "b_count": 103,
+   "a_to_b": {
+    "n_src": 83,
+    "near_le6": 0,
+    "near_le10": 0,
+    "near_le12": 1,
+    "min": 11,
+    "median": 21,
+    "max": 25
+   },
+   "b_to_a": {
+    "n_src": 103,
+    "near_le6": 0,
+    "near_le10": 0,
+    "near_le12": 1,
+    "min": 11,
+    "median": 21,
+    "max": 26
+   },
+   "dhash_shared_exact": 0,
+   "a_unique_hashes": 83,
+   "b_unique_hashes": 103
+  },
+  {
+   "group_id": "YCC-G040",
+   "a": "0291",
+   "b": "0735",
+   "a_count": 100,
+   "b_count": 110,
+   "a_to_b": {
+    "n_src": 100,
+    "near_le6": 100,
+    "near_le10": 100,
+    "near_le12": 100,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 110,
+    "near_le6": 99,
+    "near_le10": 99,
+    "near_le12": 99,
+    "min": 0,
+    "median": 1,
+    "max": 22
+   },
+   "dhash_shared_exact": 51,
+   "a_unique_hashes": 100,
+   "b_unique_hashes": 110
+  },
+  {
+   "group_id": "YCC-G041",
+   "a": "0292",
+   "b": "0748",
+   "a_count": 86,
+   "b_count": 105,
+   "a_to_b": {
+    "n_src": 86,
+    "near_le6": 86,
+    "near_le10": 86,
+    "near_le12": 86,
+    "min": 0,
+    "median": 0,
+    "max": 5
+   },
+   "b_to_a": {
+    "n_src": 105,
+    "near_le6": 85,
+    "near_le10": 85,
+    "near_le12": 85,
+    "min": 0,
+    "median": 0,
+    "max": 25
+   },
+   "dhash_shared_exact": 53,
+   "a_unique_hashes": 85,
+   "b_unique_hashes": 105
+  },
+  {
+   "group_id": "YCC-G042",
+   "a": "0293",
+   "b": "0749",
+   "a_count": 81,
+   "b_count": 110,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 110,
+    "near_le6": 80,
+    "near_le10": 80,
+    "near_le12": 80,
+    "min": 0,
+    "median": 1,
+    "max": 26
+   },
+   "dhash_shared_exact": 55,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 110
+  },
+  {
+   "group_id": "YCC-G043",
+   "a": "0294",
+   "b": "0750",
+   "a_count": 81,
+   "b_count": 100,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 80,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 7
+   },
+   "b_to_a": {
+    "n_src": 100,
+    "near_le6": 80,
+    "near_le10": 80,
+    "near_le12": 80,
+    "min": 0,
+    "median": 1,
+    "max": 23
+   },
+   "dhash_shared_exact": 49,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 100
+  },
+  {
+   "group_id": "YCC-G044",
+   "a": "0295",
+   "b": "0753",
+   "a_count": 96,
+   "b_count": 95,
+   "a_to_b": {
+    "n_src": 96,
+    "near_le6": 96,
+    "near_le10": 96,
+    "near_le12": 96,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 95,
+    "near_le6": 95,
+    "near_le10": 95,
+    "near_le12": 95,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 60,
+   "a_unique_hashes": 96,
+   "b_unique_hashes": 95
+  },
+  {
+   "group_id": "YCC-G045",
+   "a": "0400",
+   "b": "0677",
+   "a_count": 67,
+   "b_count": 5,
+   "a_to_b": {
+    "n_src": 67,
+    "near_le6": 6,
+    "near_le10": 6,
+    "near_le12": 6,
+    "min": 0,
+    "median": 23,
+    "max": 31
+   },
+   "b_to_a": {
+    "n_src": 5,
+    "near_le6": 5,
+    "near_le10": 5,
+    "near_le12": 5,
+    "min": 0,
+    "median": 0,
+    "max": 1
+   },
+   "dhash_shared_exact": 4,
+   "a_unique_hashes": 67,
+   "b_unique_hashes": 5
+  },
+  {
+   "group_id": "YCC-G046",
+   "a": "0407",
+   "b": "0678",
+   "a_count": 66,
+   "b_count": 13,
+   "a_to_b": {
+    "n_src": 66,
+    "near_le6": 14,
+    "near_le10": 14,
+    "near_le12": 14,
+    "min": 0,
+    "median": 20,
+    "max": 30
+   },
+   "b_to_a": {
+    "n_src": 13,
+    "near_le6": 13,
+    "near_le10": 13,
+    "near_le12": 13,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 8,
+   "a_unique_hashes": 66,
+   "b_unique_hashes": 13
+  },
+  {
+   "group_id": "YCC-G047",
+   "a": "0413",
+   "b": "0679",
+   "a_count": 51,
+   "b_count": 23,
+   "a_to_b": {
+    "n_src": 51,
+    "near_le6": 22,
+    "near_le10": 22,
+    "near_le12": 23,
+    "min": 0,
+    "median": 15,
+    "max": 26
+   },
+   "b_to_a": {
+    "n_src": 23,
+    "near_le6": 22,
+    "near_le10": 22,
+    "near_le12": 22,
+    "min": 0,
+    "median": 1,
+    "max": 26
+   },
+   "dhash_shared_exact": 11,
+   "a_unique_hashes": 51,
+   "b_unique_hashes": 23
+  },
+  {
+   "group_id": "YCC-G048",
+   "a": "0427",
+   "b": "0695",
+   "a_count": 79,
+   "b_count": 79,
+   "a_to_b": {
+    "n_src": 79,
+    "near_le6": 79,
+    "near_le10": 79,
+    "near_le12": 79,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 79,
+    "near_le6": 79,
+    "near_le10": 79,
+    "near_le12": 79,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 79,
+   "a_unique_hashes": 79,
+   "b_unique_hashes": 79
+  },
+  {
+   "group_id": "YCC-G049",
+   "a": "0429",
+   "b": "0696",
+   "a_count": 91,
+   "b_count": 91,
+   "a_to_b": {
+    "n_src": 91,
+    "near_le6": 91,
+    "near_le10": 91,
+    "near_le12": 91,
+    "min": 0,
+    "median": 1,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 91,
+    "near_le6": 91,
+    "near_le10": 91,
+    "near_le12": 91,
+    "min": 0,
+    "median": 1,
+    "max": 3
+   },
+   "dhash_shared_exact": 43,
+   "a_unique_hashes": 90,
+   "b_unique_hashes": 91
+  },
+  {
+   "group_id": "YCC-G050",
+   "a": "0513",
+   "b": "0697",
+   "a_count": 64,
+   "b_count": 64,
+   "a_to_b": {
+    "n_src": 64,
+    "near_le6": 64,
+    "near_le10": 64,
+    "near_le12": 64,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 64,
+    "near_le6": 64,
+    "near_le10": 64,
+    "near_le12": 64,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 50,
+   "a_unique_hashes": 64,
+   "b_unique_hashes": 64
+  },
+  {
+   "group_id": "YCC-G051",
+   "a": "0616",
+   "b": "0680",
+   "a_count": 121,
+   "b_count": 121,
+   "a_to_b": {
+    "n_src": 121,
+    "near_le6": 121,
+    "near_le10": 121,
+    "near_le12": 121,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 121,
+    "near_le6": 121,
+    "near_le10": 121,
+    "near_le12": 121,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 98,
+   "a_unique_hashes": 121,
+   "b_unique_hashes": 121
+  },
+  {
+   "group_id": "YCC-G052",
+   "a": "0627",
+   "b": "0698",
+   "a_count": 93,
+   "b_count": 93,
+   "a_to_b": {
+    "n_src": 93,
+    "near_le6": 93,
+    "near_le10": 93,
+    "near_le12": 93,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 93,
+    "near_le6": 93,
+    "near_le10": 93,
+    "near_le12": 93,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "dhash_shared_exact": 62,
+   "a_unique_hashes": 93,
+   "b_unique_hashes": 93
+  },
+  {
+   "group_id": "YCC-G053",
+   "a": "0636",
+   "b": "0699",
+   "a_count": 88,
+   "b_count": 88,
+   "a_to_b": {
+    "n_src": 88,
+    "near_le6": 88,
+    "near_le10": 88,
+    "near_le12": 88,
+    "min": 0,
+    "median": 0,
+    "max": 4
+   },
+   "b_to_a": {
+    "n_src": 88,
+    "near_le6": 88,
+    "near_le10": 88,
+    "near_le12": 88,
+    "min": 0,
+    "median": 0,
+    "max": 4
+   },
+   "dhash_shared_exact": 55,
+   "a_unique_hashes": 87,
+   "b_unique_hashes": 87
+  },
+  {
+   "group_id": "YCC-G054",
+   "a": "0644",
+   "b": "0700",
+   "a_count": 84,
+   "b_count": 84,
+   "a_to_b": {
+    "n_src": 84,
+    "near_le6": 84,
+    "near_le10": 84,
+    "near_le12": 84,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 84,
+    "near_le6": 84,
+    "near_le10": 84,
+    "near_le12": 84,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 84,
+   "a_unique_hashes": 84,
+   "b_unique_hashes": 84
+  },
+  {
+   "group_id": "YCC-G055",
+   "a": "0645",
+   "b": "0701",
+   "a_count": 92,
+   "b_count": 92,
+   "a_to_b": {
+    "n_src": 92,
+    "near_le6": 92,
+    "near_le10": 92,
+    "near_le12": 92,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 92,
+    "near_le6": 92,
+    "near_le10": 92,
+    "near_le12": 92,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "dhash_shared_exact": 61,
+   "a_unique_hashes": 92,
+   "b_unique_hashes": 92
+  },
+  {
+   "group_id": "YCC-G056",
+   "a": "0665",
+   "b": "0764",
+   "a_count": 87,
+   "b_count": 87,
+   "a_to_b": {
+    "n_src": 87,
+    "near_le6": 87,
+    "near_le10": 87,
+    "near_le12": 87,
+    "min": 0,
+    "median": 0,
+    "max": 1
+   },
+   "b_to_a": {
+    "n_src": 87,
+    "near_le6": 87,
+    "near_le10": 87,
+    "near_le12": 87,
+    "min": 0,
+    "median": 0,
+    "max": 1
+   },
+   "dhash_shared_exact": 80,
+   "a_unique_hashes": 87,
+   "b_unique_hashes": 87
+  },
+  {
+   "group_id": "YCC-G057",
+   "a": "0668",
+   "b": "0681",
+   "a_count": 81,
+   "b_count": 81,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "dhash_shared_exact": 57,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 81
+  },
+  {
+   "group_id": "YCC-G058",
+   "a": "0669",
+   "b": "0682",
+   "a_count": 81,
+   "b_count": 81,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 58,
+   "a_unique_hashes": 80,
+   "b_unique_hashes": 80
+  },
+  {
+   "group_id": "YCC-G059",
+   "a": "0670",
+   "b": "0683",
+   "a_count": 84,
+   "b_count": 84,
+   "a_to_b": {
+    "n_src": 84,
+    "near_le6": 84,
+    "near_le10": 84,
+    "near_le12": 84,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 84,
+    "near_le6": 84,
+    "near_le10": 84,
+    "near_le12": 84,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "dhash_shared_exact": 64,
+   "a_unique_hashes": 84,
+   "b_unique_hashes": 83
+  },
+  {
+   "group_id": "YCC-G060",
+   "a": "0671",
+   "b": "0684",
+   "a_count": 81,
+   "b_count": 81,
+   "a_to_b": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 81,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "dhash_shared_exact": 57,
+   "a_unique_hashes": 81,
+   "b_unique_hashes": 81
+  },
+  {
+   "group_id": "YCC-G061",
+   "a": "0672",
+   "b": "0685",
+   "a_count": 82,
+   "b_count": 82,
+   "a_to_b": {
+    "n_src": 82,
+    "near_le6": 82,
+    "near_le10": 82,
+    "near_le12": 82,
+    "min": 0,
+    "median": 0,
+    "max": 5
+   },
+   "b_to_a": {
+    "n_src": 82,
+    "near_le6": 82,
+    "near_le10": 82,
+    "near_le12": 82,
+    "min": 0,
+    "median": 0,
+    "max": 5
+   },
+   "dhash_shared_exact": 51,
+   "a_unique_hashes": 82,
+   "b_unique_hashes": 82
+  },
+  {
+   "group_id": "YCC-G062",
+   "a": "0673",
+   "b": "0686",
+   "a_count": 83,
+   "b_count": 83,
+   "a_to_b": {
+    "n_src": 83,
+    "near_le6": 83,
+    "near_le10": 83,
+    "near_le12": 83,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 83,
+    "near_le6": 83,
+    "near_le10": 83,
+    "near_le12": 83,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "dhash_shared_exact": 52,
+   "a_unique_hashes": 83,
+   "b_unique_hashes": 83
+  },
+  {
+   "group_id": "YCC-G063",
+   "a": "0675",
+   "b": "0676",
+   "a_count": 82,
+   "b_count": 83,
+   "a_to_b": {
+    "n_src": 82,
+    "near_le6": 82,
+    "near_le10": 82,
+    "near_le12": 82,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 83,
+    "near_le6": 82,
+    "near_le10": 82,
+    "near_le12": 82,
+    "min": 0,
+    "median": 0,
+    "max": 24
+   },
+   "dhash_shared_exact": 82,
+   "a_unique_hashes": 82,
+   "b_unique_hashes": 83
+  },
+  {
+   "group_id": "YCC-G063",
+   "a": "0675",
+   "b": "0765",
+   "a_count": 82,
+   "b_count": 106,
+   "a_to_b": {
+    "n_src": 82,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 22
+   },
+   "b_to_a": {
+    "n_src": 106,
+    "near_le6": 80,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 25
+   },
+   "dhash_shared_exact": 54,
+   "a_unique_hashes": 82,
+   "b_unique_hashes": 106
+  },
+  {
+   "group_id": "YCC-G063",
+   "a": "0676",
+   "b": "0765",
+   "a_count": 83,
+   "b_count": 106,
+   "a_to_b": {
+    "n_src": 83,
+    "near_le6": 81,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 24
+   },
+   "b_to_a": {
+    "n_src": 106,
+    "near_le6": 80,
+    "near_le10": 81,
+    "near_le12": 81,
+    "min": 0,
+    "median": 0,
+    "max": 25
+   },
+   "dhash_shared_exact": 54,
+   "a_unique_hashes": 83,
+   "b_unique_hashes": 106
+  },
+  {
+   "group_id": "YCC-G064",
+   "a": "0324",
+   "b": "0334",
+   "a_count": 56,
+   "b_count": 64,
+   "a_to_b": {
+    "n_src": 56,
+    "near_le6": 56,
+    "near_le10": 56,
+    "near_le12": 56,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 64,
+    "near_le6": 56,
+    "near_le10": 58,
+    "near_le12": 58,
+    "min": 0,
+    "median": 0,
+    "max": 22
+   },
+   "dhash_shared_exact": 56,
+   "a_unique_hashes": 56,
+   "b_unique_hashes": 64
+  },
+  {
+   "group_id": "YCC-G065",
+   "a": "0325",
+   "b": "0370",
+   "a_count": 62,
+   "b_count": 62,
+   "a_to_b": {
+    "n_src": 62,
+    "near_le6": 62,
+    "near_le10": 62,
+    "near_le12": 62,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 62,
+    "near_le6": 62,
+    "near_le10": 62,
+    "near_le12": 62,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 62,
+   "a_unique_hashes": 62,
+   "b_unique_hashes": 62
+  },
+  {
+   "group_id": "YCC-G066",
+   "a": "0326",
+   "b": "0371",
+   "a_count": 51,
+   "b_count": 51,
+   "a_to_b": {
+    "n_src": 51,
+    "near_le6": 51,
+    "near_le10": 51,
+    "near_le12": 51,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 51,
+    "near_le6": 51,
+    "near_le10": 51,
+    "near_le12": 51,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 51,
+   "a_unique_hashes": 51,
+   "b_unique_hashes": 51
+  },
+  {
+   "group_id": "YCC-G067",
+   "a": "0327",
+   "b": "0372",
+   "a_count": 45,
+   "b_count": 45,
+   "a_to_b": {
+    "n_src": 45,
+    "near_le6": 45,
+    "near_le10": 45,
+    "near_le12": 45,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 45,
+    "near_le6": 45,
+    "near_le10": 45,
+    "near_le12": 45,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 45,
+   "a_unique_hashes": 45,
+   "b_unique_hashes": 45
+  },
+  {
+   "group_id": "YCC-G068",
+   "a": "0328",
+   "b": "0335",
+   "a_count": 55,
+   "b_count": 55,
+   "a_to_b": {
+    "n_src": 55,
+    "near_le6": 55,
+    "near_le10": 55,
+    "near_le12": 55,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 55,
+    "near_le6": 55,
+    "near_le10": 55,
+    "near_le12": 55,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 55,
+   "a_unique_hashes": 55,
+   "b_unique_hashes": 55
+  },
+  {
+   "group_id": "YCC-G068",
+   "a": "0328",
+   "b": "0373",
+   "a_count": 55,
+   "b_count": 55,
+   "a_to_b": {
+    "n_src": 55,
+    "near_le6": 55,
+    "near_le10": 55,
+    "near_le12": 55,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 55,
+    "near_le6": 55,
+    "near_le10": 55,
+    "near_le12": 55,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 55,
+   "a_unique_hashes": 55,
+   "b_unique_hashes": 55
+  },
+  {
+   "group_id": "YCC-G068",
+   "a": "0335",
+   "b": "0373",
+   "a_count": 55,
+   "b_count": 55,
+   "a_to_b": {
+    "n_src": 55,
+    "near_le6": 55,
+    "near_le10": 55,
+    "near_le12": 55,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 55,
+    "near_le6": 55,
+    "near_le10": 55,
+    "near_le12": 55,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 55,
+   "a_unique_hashes": 55,
+   "b_unique_hashes": 55
+  },
+  {
+   "group_id": "YCC-G069",
+   "a": "0329",
+   "b": "0379",
+   "a_count": 57,
+   "b_count": 60,
+   "a_to_b": {
+    "n_src": 57,
+    "near_le6": 57,
+    "near_le10": 57,
+    "near_le12": 57,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 60,
+    "near_le6": 57,
+    "near_le10": 57,
+    "near_le12": 57,
+    "min": 0,
+    "median": 0,
+    "max": 19
+   },
+   "dhash_shared_exact": 57,
+   "a_unique_hashes": 57,
+   "b_unique_hashes": 60
+  },
+  {
+   "group_id": "YCC-G070",
+   "a": "0330",
+   "b": "0342",
+   "a_count": 60,
+   "b_count": 60,
+   "a_to_b": {
+    "n_src": 60,
+    "near_le6": 60,
+    "near_le10": 60,
+    "near_le12": 60,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 60,
+    "near_le6": 60,
+    "near_le10": 60,
+    "near_le12": 60,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 59,
+   "a_unique_hashes": 60,
+   "b_unique_hashes": 60
+  },
+  {
+   "group_id": "YCC-G070",
+   "a": "0330",
+   "b": "0380",
+   "a_count": 60,
+   "b_count": 60,
+   "a_to_b": {
+    "n_src": 60,
+    "near_le6": 60,
+    "near_le10": 60,
+    "near_le12": 60,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 60,
+    "near_le6": 60,
+    "near_le10": 60,
+    "near_le12": 60,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 60,
+   "a_unique_hashes": 60,
+   "b_unique_hashes": 60
+  },
+  {
+   "group_id": "YCC-G070",
+   "a": "0342",
+   "b": "0380",
+   "a_count": 60,
+   "b_count": 60,
+   "a_to_b": {
+    "n_src": 60,
+    "near_le6": 60,
+    "near_le10": 60,
+    "near_le12": 60,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "b_to_a": {
+    "n_src": 60,
+    "near_le6": 60,
+    "near_le10": 60,
+    "near_le12": 60,
+    "min": 0,
+    "median": 0,
+    "max": 2
+   },
+   "dhash_shared_exact": 59,
+   "a_unique_hashes": 60,
+   "b_unique_hashes": 60
+  },
+  {
+   "group_id": "YCC-G071",
+   "a": "0331",
+   "b": "0359",
+   "a_count": 40,
+   "b_count": 80,
+   "a_to_b": {
+    "n_src": 40,
+    "near_le6": 40,
+    "near_le10": 40,
+    "near_le12": 40,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 80,
+    "near_le6": 80,
+    "near_le10": 80,
+    "near_le12": 80,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 40,
+   "a_unique_hashes": 40,
+   "b_unique_hashes": 40
+  },
+  {
+   "group_id": "YCC-G071",
+   "a": "0331",
+   "b": "0367",
+   "a_count": 40,
+   "b_count": 40,
+   "a_to_b": {
+    "n_src": 40,
+    "near_le6": 40,
+    "near_le10": 40,
+    "near_le12": 40,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 40,
+    "near_le6": 40,
+    "near_le10": 40,
+    "near_le12": 40,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 40,
+   "a_unique_hashes": 40,
+   "b_unique_hashes": 40
+  },
+  {
+   "group_id": "YCC-G071",
+   "a": "0359",
+   "b": "0367",
+   "a_count": 80,
+   "b_count": 40,
+   "a_to_b": {
+    "n_src": 80,
+    "near_le6": 80,
+    "near_le10": 80,
+    "near_le12": 80,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 40,
+    "near_le6": 40,
+    "near_le10": 40,
+    "near_le12": 40,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 40,
+   "a_unique_hashes": 40,
+   "b_unique_hashes": 40
+  },
+  {
+   "group_id": "YCC-G072",
+   "a": "0332",
+   "b": "0360",
+   "a_count": 37,
+   "b_count": 37,
+   "a_to_b": {
+    "n_src": 37,
+    "near_le6": 37,
+    "near_le10": 37,
+    "near_le12": 37,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 37,
+    "near_le6": 37,
+    "near_le10": 37,
+    "near_le12": 37,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 37,
+   "a_unique_hashes": 37,
+   "b_unique_hashes": 37
+  },
+  {
+   "group_id": "YCC-G072",
+   "a": "0332",
+   "b": "0368",
+   "a_count": 37,
+   "b_count": 37,
+   "a_to_b": {
+    "n_src": 37,
+    "near_le6": 37,
+    "near_le10": 37,
+    "near_le12": 37,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 37,
+    "near_le6": 37,
+    "near_le10": 37,
+    "near_le12": 37,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 37,
+   "a_unique_hashes": 37,
+   "b_unique_hashes": 37
+  },
+  {
+   "group_id": "YCC-G072",
+   "a": "0360",
+   "b": "0368",
+   "a_count": 37,
+   "b_count": 37,
+   "a_to_b": {
+    "n_src": 37,
+    "near_le6": 37,
+    "near_le10": 37,
+    "near_le12": 37,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 37,
+    "near_le6": 37,
+    "near_le10": 37,
+    "near_le12": 37,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 37,
+   "a_unique_hashes": 37,
+   "b_unique_hashes": 37
+  },
+  {
+   "group_id": "YCC-G073",
+   "a": "0333",
+   "b": "0361",
+   "a_count": 36,
+   "b_count": 72,
+   "a_to_b": {
+    "n_src": 36,
+    "near_le6": 36,
+    "near_le10": 36,
+    "near_le12": 36,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 72,
+    "near_le6": 72,
+    "near_le10": 72,
+    "near_le12": 72,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 36,
+   "a_unique_hashes": 36,
+   "b_unique_hashes": 36
+  },
+  {
+   "group_id": "YCC-G073",
+   "a": "0333",
+   "b": "0369",
+   "a_count": 36,
+   "b_count": 36,
+   "a_to_b": {
+    "n_src": 36,
+    "near_le6": 36,
+    "near_le10": 36,
+    "near_le12": 36,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 36,
+    "near_le6": 36,
+    "near_le10": 36,
+    "near_le12": 36,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 36,
+   "a_unique_hashes": 36,
+   "b_unique_hashes": 36
+  },
+  {
+   "group_id": "YCC-G073",
+   "a": "0361",
+   "b": "0369",
+   "a_count": 72,
+   "b_count": 36,
+   "a_to_b": {
+    "n_src": 72,
+    "near_le6": 72,
+    "near_le10": 72,
+    "near_le12": 72,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 36,
+    "near_le6": 36,
+    "near_le10": 36,
+    "near_le12": 36,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 36,
+   "a_unique_hashes": 36,
+   "b_unique_hashes": 36
+  },
+  {
+   "group_id": "YCC-G074",
+   "a": "0382",
+   "b": "0385",
+   "a_count": 60,
+   "b_count": 38,
+   "a_to_b": {
+    "n_src": 60,
+    "near_le6": 38,
+    "near_le10": 38,
+    "near_le12": 38,
+    "min": 0,
+    "median": 0,
+    "max": 27
+   },
+   "b_to_a": {
+    "n_src": 38,
+    "near_le6": 38,
+    "near_le10": 38,
+    "near_le12": 38,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "dhash_shared_exact": 38,
+   "a_unique_hashes": 60,
+   "b_unique_hashes": 38
+  },
+  {
+   "group_id": "YCC-G075",
+   "a": "0322",
+   "b": "0323",
+   "a_count": 10,
+   "b_count": 50,
+   "a_to_b": {
+    "n_src": 10,
+    "near_le6": 10,
+    "near_le10": 10,
+    "near_le12": 10,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 50,
+    "near_le6": 10,
+    "near_le10": 10,
+    "near_le12": 10,
+    "min": 0,
+    "median": 23,
+    "max": 29
+   },
+   "dhash_shared_exact": 10,
+   "a_unique_hashes": 10,
+   "b_unique_hashes": 50
+  },
+  {
+   "group_id": "YCC-G076",
+   "a": "0002",
+   "b": "0755",
+   "a_count": 103,
+   "b_count": 103,
+   "a_to_b": {
+    "n_src": 103,
+    "near_le6": 103,
+    "near_le10": 103,
+    "near_le12": 103,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "b_to_a": {
+    "n_src": 103,
+    "near_le6": 103,
+    "near_le10": 103,
+    "near_le12": 103,
+    "min": 0,
+    "median": 0,
+    "max": 3
+   },
+   "dhash_shared_exact": 80,
+   "a_unique_hashes": 103,
+   "b_unique_hashes": 103
+  },
+  {
+   "group_id": "CROSS-MISTAR-93-83",
+   "a": "0382",
+   "b": "0386",
+   "a_count": 60,
+   "b_count": 60,
+   "a_to_b": {
+    "n_src": 60,
+    "near_le6": 59,
+    "near_le10": 59,
+    "near_le12": 59,
+    "min": 0,
+    "median": 0,
+    "max": 18
+   },
+   "b_to_a": {
+    "n_src": 60,
+    "near_le6": 59,
+    "near_le10": 59,
+    "near_le12": 59,
+    "min": 0,
+    "median": 0,
+    "max": 23
+   },
+   "dhash_shared_exact": 59,
+   "a_unique_hashes": 60,
+   "b_unique_hashes": 60
+  },
+  {
+   "group_id": "CROSS-MISTAR-93-83",
+   "a": "0385",
+   "b": "0386",
+   "a_count": 38,
+   "b_count": 60,
+   "a_to_b": {
+    "n_src": 38,
+    "near_le6": 38,
+    "near_le10": 38,
+    "near_le12": 38,
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "b_to_a": {
+    "n_src": 60,
+    "near_le6": 38,
+    "near_le10": 38,
+    "near_le12": 38,
+    "min": 0,
+    "median": 0,
+    "max": 25
+   },
+   "dhash_shared_exact": 38,
+   "a_unique_hashes": 38,
+   "b_unique_hashes": 60
+  }
+ ],
+ "errors": []
+}

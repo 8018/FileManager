@@ -1,0 +1,114 @@
+{
+ "schema": "yangchenchen-candidate-manifest-index-v1",
+ "generated_at": "2026-12-20T23:23:36+08:00",
+ "candidate_record_count": 17,
+ "manifest_files": 17,
+ "total_files": 1857,
+ "total_bytes": 14011800213,
+ "snapshot_mismatch_or_errors": {},
+ "index": {
+  "0066": {
+   "manifest": "manifest_0066.json",
+   "file_count": 57,
+   "total_bytes": 118474408,
+   "errors": 0
+  },
+  "0258": {
+   "manifest": "manifest_0258.json",
+   "file_count": 86,
+   "total_bytes": 771834642,
+   "errors": 0
+  },
+  "0304": {
+   "manifest": "manifest_0304.json",
+   "file_count": 91,
+   "total_bytes": 743262912,
+   "errors": 0
+  },
+  "0316": {
+   "manifest": "manifest_0316.json",
+   "file_count": 132,
+   "total_bytes": 1909930909,
+   "errors": 0
+  },
+  "0660": {
+   "manifest": "manifest_0660.json",
+   "file_count": 84,
+   "total_bytes": 622127697,
+   "errors": 0
+  },
+  "0667": {
+   "manifest": "manifest_0667.json",
+   "file_count": 83,
+   "total_bytes": 670788198,
+   "errors": 0
+  },
+  "0727": {
+   "manifest": "manifest_0727.json",
+   "file_count": 96,
+   "total_bytes": 103140895,
+   "errors": 0
+  },
+  "0731": {
+   "manifest": "manifest_0731.json",
+   "file_count": 132,
+   "total_bytes": 1908911746,
+   "errors": 0
+  },
+  "0732": {
+   "manifest": "manifest_0732.json",
+   "file_count": 90,
+   "total_bytes": 294761787,
+   "errors": 0
+  },
+  "0751": {
+   "manifest": "manifest_0751.json",
+   "file_count": 102,
+   "total_bytes": 713231606,
+   "errors": 0
+  },
+  "0754": {
+   "manifest": "manifest_0754.json",
+   "file_count": 80,
+   "total_bytes": 335633489,
+   "errors": 0
+  },
+  "0756": {
+   "manifest": "manifest_0756.json",
+   "file_count": 103,
+   "total_bytes": 2782274243,
+   "errors": 0
+  },
+  "0757": {
+   "manifest": "manifest_0757.json",
+   "file_count": 225,
+   "total_bytes": 573596557,
+   "errors": 0
+  },
+  "0758": {
+   "manifest": "manifest_0758.json",
+   "file_count": 104,
+   "total_bytes": 1115018162,
+   "errors": 0
+  },
+  "0760": {
+   "manifest": "manifest_0760.json",
+   "file_count": 222,
+   "total_bytes": 552284094,
+   "errors": 0
+  },
+  "0761": {
+   "manifest": "manifest_0761.json",
+   "file_count": 105,
+   "total_bytes": 217635534,
+   "errors": 0
+  },
+  "0762": {
+   "manifest": "manifest_0762.json",
+   "file_count": 65,
+   "total_bytes": 578893334,
+   "errors": 0
+  }
+ },
+ "elapsed_seconds": 103.5
+}

@@ -1,0 +1,3488 @@
+{
+ "schema": "yangchenchen-image-probe-v1",
+ "generated_at": "2026-12-20T18:13:38+0800",
+ "records": {
+  "0002": {
+   "record_id": "0002",
+   "original_name": "009.杨晨晨 – 内购 VOL.1184 2024新春旗袍[103P-863.2M]",
+   "images_probed": 103,
+   "format_counts": {
+    "JPEG": 103
+   },
+   "dimension_counts": {
+    "3600x5400": 94,
+    "5400x3600": 7,
+    "3599x5400": 2
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 19434600,
+   "max_pixels": 19440000,
+   "mean_pixels": 19439895,
+   "mean_quant_luma": 1.703,
+   "mean_bpp": 3.616,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0003": {
+   "record_id": "0003",
+   "original_name": "2017.02.17 No.699 杨晨晨sugar[63+1P251M]",
+   "images_probed": 64,
+   "format_counts": {
+    "JPEG": 64
+   },
+   "dimension_counts": {
+    "3600x5400": 61,
+    "1200x1800": 1,
+    "5400x3600": 1,
+    "3578x5400": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19168144,
+   "mean_quant_luma": 8.184,
+   "mean_bpp": 1.7441,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0006": {
+   "record_id": "0006",
+   "original_name": "2017.06.09 No.768 杨晨晨sugar[48+1P112M]",
+   "images_probed": 49,
+   "format_counts": {
+    "JPEG": 49
+   },
+   "dimension_counts": {
+    "3600x5400": 45,
+    "5400x3600": 3,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19087347,
+   "mean_quant_luma": 8.131,
+   "mean_bpp": 1.0461,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0012": {
+   "record_id": "0012",
+   "original_name": "2018.01.31 No.919  杨晨晨sugar",
+   "images_probed": 55,
+   "format_counts": {
+    "JPEG": 55
+   },
+   "dimension_counts": {
+    "3600x5400": 45,
+    "5400x3600": 9,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19125818,
+   "mean_quant_luma": 8.156,
+   "mean_bpp": 1.5968,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0013": {
+   "record_id": "0013",
+   "original_name": "2018.04.25 No.993 杨晨晨sugar",
+   "images_probed": 102,
+   "format_counts": {
+    "JPEG": 102
+   },
+   "dimension_counts": {
+    "3600x5400": 76,
+    "5400x3600": 24,
+    "1200x1800": 2
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19101176,
+   "mean_quant_luma": 8.14,
+   "mean_bpp": 1.3793,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0014": {
+   "record_id": "0014",
+   "original_name": "2018.05.11 No.1013 杨晨晨sugar",
+   "images_probed": 53,
+   "format_counts": {
+    "JPEG": 53
+   },
+   "dimension_counts": {
+    "3600x5400": 34,
+    "5400x3600": 18,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19113962,
+   "mean_quant_luma": 8.148,
+   "mean_bpp": 1.9306,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0015": {
+   "record_id": "0015",
+   "original_name": "2018.05.25 No.1027 杨晨晨sugar",
+   "images_probed": 51,
+   "format_counts": {
+    "JPEG": 51
+   },
+   "dimension_counts": {
+    "3600x5400": 47,
+    "5400x3600": 3,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19101176,
+   "mean_quant_luma": 8.14,
+   "mean_bpp": 1.2929,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0016": {
+   "record_id": "0016",
+   "original_name": "2018.06.01 No.1033 杨晨晨sugar",
+   "images_probed": 54,
+   "format_counts": {
+    "JPEG": 54
+   },
+   "dimension_counts": {
+    "3600x5400": 45,
+    "5400x3600": 8,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19120000,
+   "mean_quant_luma": 8.152,
+   "mean_bpp": 1.9299,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0017": {
+   "record_id": "0017",
+   "original_name": "2018.06.08 No.1039 杨晨晨sugar",
+   "images_probed": 49,
+   "format_counts": {
+    "JPEG": 49
+   },
+   "dimension_counts": {
+    "3600x5400": 39,
+    "5400x3600": 9,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19087347,
+   "mean_quant_luma": 8.131,
+   "mean_bpp": 1.2696,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0018": {
+   "record_id": "0018",
+   "original_name": "2018.06.15 No.1045 杨晨晨sugar[53+1P236M]",
+   "images_probed": 54,
+   "format_counts": {
+    "JPEG": 54
+   },
+   "dimension_counts": {
+    "3600x5400": 39,
+    "5400x3600": 14,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19120000,
+   "mean_quant_luma": 8.152,
+   "mean_bpp": 1.9548,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0020": {
+   "record_id": "0020",
+   "original_name": "2018.06.29 No.1060 杨晨晨sugar[51+1P188M]",
+   "images_probed": 52,
+   "format_counts": {
+    "JPEG": 52
+   },
+   "dimension_counts": {
+    "3600x5400": 47,
+    "5400x3600": 4,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19107692,
+   "mean_quant_luma": 8.144,
+   "mean_bpp": 1.614,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0021": {
+   "record_id": "0021",
+   "original_name": "2018.07.12 No.1078 杨晨晨sugar [60+1P303M]",
+   "images_probed": 61,
+   "format_counts": {
+    "JPEG": 61
+   },
+   "dimension_counts": {
+    "3000x4500": 53,
+    "4500x3000": 7,
+    "2000x3000": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 6000000,
+   "max_pixels": 13500000,
+   "mean_pixels": 13377049,
+   "mean_quant_luma": 1.172,
+   "mean_bpp": 3.1041,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0022": {
+   "record_id": "0022",
+   "original_name": "2018.07.19 No.1089 杨晨晨sugar[53+1P218M]",
+   "images_probed": 54,
+   "format_counts": {
+    "JPEG": 54
+   },
+   "dimension_counts": {
+    "3600x5400": 50,
+    "5400x3600": 3,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19120000,
+   "mean_quant_luma": 8.152,
+   "mean_bpp": 1.796,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0023": {
+   "record_id": "0023",
+   "original_name": "2018.08.02 No.1108 杨晨晨sugar[56+1P125M]",
+   "images_probed": 57,
+   "format_counts": {
+    "JPEG": 57
+   },
+   "dimension_counts": {
+    "2000x3000": 53,
+    "3000x2000": 4
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 6000000,
+   "max_pixels": 6000000,
+   "mean_pixels": 6000000,
+   "mean_quant_luma": 1.145,
+   "mean_bpp": 3.0847,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0024": {
+   "record_id": "0024",
+   "original_name": "2018.08.10 No.1117 杨晨晨sugar[52P223M]",
+   "images_probed": 53,
+   "format_counts": {
+    "JPEG": 53
+   },
+   "dimension_counts": {
+    "2600x3900": 46,
+    "3900x2600": 6,
+    "2000x3000": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 6000000,
+   "max_pixels": 10140000,
+   "mean_pixels": 10061887,
+   "mean_quant_luma": 1.156,
+   "mean_bpp": 3.4973,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0025": {
+   "record_id": "0025",
+   "original_name": "2018.08.17 No.1125 杨晨晨sugar[72+1P213M]",
+   "images_probed": 73,
+   "format_counts": {
+    "JPEG": 73
+   },
+   "dimension_counts": {
+    "2400x3600": 60,
+    "2400x1600": 12,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 8640000,
+   "mean_pixels": 7762192,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 3.206,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0026": {
+   "record_id": "0026",
+   "original_name": "2018.08.24 No.1134 杨晨晨sugar[64+1P223M]",
+   "images_probed": 65,
+   "format_counts": {
+    "JPEG": 65
+   },
+   "dimension_counts": {
+    "3600x5400": 50,
+    "5400x3600": 14,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19174154,
+   "mean_quant_luma": 8.187,
+   "mean_bpp": 1.5208,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0027": {
+   "record_id": "0027",
+   "original_name": "2018.08.31 No.1144 杨晨晨sugar[50+1P159M]",
+   "images_probed": 51,
+   "format_counts": {
+    "JPEG": 51
+   },
+   "dimension_counts": {
+    "3000x4500": 38,
+    "4500x3000": 12,
+    "2000x3000": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 6000000,
+   "max_pixels": 13500000,
+   "mean_pixels": 13352941,
+   "mean_quant_luma": 1.162,
+   "mean_bpp": 1.958,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0030": {
+   "record_id": "0030",
+   "original_name": "2018.09.22 No.1169 杨晨晨sugar[64+1P294M]",
+   "images_probed": 65,
+   "format_counts": {
+    "JPEG": 65
+   },
+   "dimension_counts": {
+    "3600x5400": 50,
+    "5400x3600": 14,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19174154,
+   "mean_quant_luma": 1.057,
+   "mean_bpp": 1.9942,
+   "progressive_count": 1,
+   "errors": []
+  },
+  "0043": {
+   "record_id": "0043",
+   "original_name": "2019.02.12 No.1334 杨晨晨sugar[45+1P43M]",
+   "images_probed": 46,
+   "format_counts": {
+    "JPEG": 46
+   },
+   "dimension_counts": {
+    "2000x3000": 38,
+    "3000x2000": 8
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 6000000,
+   "max_pixels": 6000000,
+   "mean_pixels": 6000000,
+   "mean_quant_luma": 4.562,
+   "mean_bpp": 1.328,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0046": {
+   "record_id": "0046",
+   "original_name": "2019.05.07 No.1436 杨晨晨sugar[54+1P145M]",
+   "images_probed": 55,
+   "format_counts": {
+    "JPEG": 55
+   },
+   "dimension_counts": {
+    "2400x3600": 37,
+    "3600x2400": 17,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 8640000,
+   "mean_pixels": 8522182,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 2.6128,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0199": {
+   "record_id": "0199",
+   "original_name": "2022.04.26 NO.4928 杨晨晨Yome [78P-667MB]",
+   "images_probed": 79,
+   "format_counts": {
+    "JPEG": 79
+   },
+   "dimension_counts": {
+    "3600x5400": 74,
+    "5400x3600": 5
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.3,
+   "mean_bpp": 3.6449,
+   "progressive_count": 1,
+   "errors": []
+  },
+  "0200": {
+   "record_id": "0200",
+   "original_name": "2022.04.26 No.4928 杨晨晨[78+1P222M]",
+   "images_probed": 79,
+   "format_counts": {
+    "JPEG": 79
+   },
+   "dimension_counts": {
+    "3600x5400": 73,
+    "5400x3600": 5,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19221266,
+   "mean_quant_luma": 1.047,
+   "mean_bpp": 1.2424,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0261": {
+   "record_id": "0261",
+   "original_name": "2024.03.05 NO.8182 杨晨晨Yome[81+1P／567MB]",
+   "images_probed": 82,
+   "format_counts": {
+    "JPEG": 82
+   },
+   "dimension_counts": {
+    "3600x5400": 75,
+    "5400x3600": 7
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 2.9857,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0262": {
+   "record_id": "0262",
+   "original_name": "2024.03.26 NO.8294 杨晨晨Yome[80+1P／549MB]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 77,
+    "5400x3600": 3,
+    "3453x5400": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 18646200,
+   "max_pixels": 19440000,
+   "mean_pixels": 19430200,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 2.9314,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0263": {
+   "record_id": "0263",
+   "original_name": "2024.04.09 NO.8363 杨晨晨Yome[82+1P／625MB]",
+   "images_probed": 83,
+   "format_counts": {
+    "JPEG": 83
+   },
+   "dimension_counts": {
+    "3600x5400": 73,
+    "5400x3600": 7,
+    "3441x5400": 1,
+    "3429x5400": 1,
+    "3474x5400": 1
+   },
+   "distinct_dimensions": 5,
+   "min_pixels": 18516600,
+   "max_pixels": 19440000,
+   "mean_pixels": 19410333,
+   "mean_quant_luma": 1.008,
+   "mean_bpp": 3.2598,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0264": {
+   "record_id": "0264",
+   "original_name": "2024.04.16 NO.8403 杨晨晨Yome[80+1P／646MB]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 79,
+    "5400x3600": 2
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 3.4403,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0266": {
+   "record_id": "0266",
+   "original_name": "2024.05.14 NO.8538 杨晨晨Yome[81+1P／569MB]",
+   "images_probed": 82,
+   "format_counts": {
+    "JPEG": 82
+   },
+   "dimension_counts": {
+    "3600x5400": 79,
+    "5400x3600": 3
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 2.9989,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0270": {
+   "record_id": "0270",
+   "original_name": "2024.07.19 NO.8889 杨晨晨Yome[82+1P／806MB]",
+   "images_probed": 83,
+   "format_counts": {
+    "JPEG": 83
+   },
+   "dimension_counts": {
+    "3600x5400": 80,
+    "5400x3600": 3
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.008,
+   "mean_bpp": 4.1943,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0271": {
+   "record_id": "0271",
+   "original_name": "2024.07.26 NO.8926 杨晨晨Yome[80+1P／670MB]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 79,
+    "5400x3600": 2
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 3.5722,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0274": {
+   "record_id": "0274",
+   "original_name": "2024.08.09 NO.8996 杨晨晨Yome[81+1P／707MB]",
+   "images_probed": 82,
+   "format_counts": {
+    "JPEG": 82
+   },
+   "dimension_counts": {
+    "3600x5400": 80,
+    "5400x3600": 2
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 3.7259,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0277": {
+   "record_id": "0277",
+   "original_name": "2024.08.30 NO.9092 杨晨晨Yome[80+1P／597MB]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 74,
+    "5400x3600": 7
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 3.186,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0278": {
+   "record_id": "0278",
+   "original_name": "2024.09.06 NO.9123 杨晨晨Yome[83+1P／672MB]",
+   "images_probed": 84,
+   "format_counts": {
+    "JPEG": 84
+   },
+   "dimension_counts": {
+    "3600x5400": 76,
+    "5400x3600": 6,
+    "3438x5400": 1,
+    "3444x5400": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 18565200,
+   "max_pixels": 19440000,
+   "mean_pixels": 19419557,
+   "mean_quant_luma": 1.008,
+   "mean_bpp": 3.462,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0279": {
+   "record_id": "0279",
+   "original_name": "2024.09.10 NO.9140 杨晨晨Yome[80+1P／732MB]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 67,
+    "5400x3600": 13,
+    "3723x5400": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 19440000,
+   "max_pixels": 20104200,
+   "mean_pixels": 19448200,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 3.8994,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0281": {
+   "record_id": "0281",
+   "original_name": "2024.09.20 NO.9190 杨晨晨Yome[80+1P／639MB]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 73,
+    "5400x3600": 6,
+    "3444x5400": 1,
+    "5400x3420": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 18468000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19417600,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 3.4107,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0283": {
+   "record_id": "0283",
+   "original_name": "2024.09.30 NO.9239 杨晨晨Yome[82P-736.6M]",
+   "images_probed": 82,
+   "format_counts": {
+    "JPEG": 82
+   },
+   "dimension_counts": {
+    "3600x5400": 78,
+    "5400x3600": 4
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 3.8682,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0285": {
+   "record_id": "0285",
+   "original_name": "2024.10.14 NO.9282 杨晨晨Yome[80+1P／663MB]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 76,
+    "5400x3600": 3,
+    "3429x5400": 1,
+    "3501x5400": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 18516600,
+   "max_pixels": 19440000,
+   "mean_pixels": 19422000,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 3.54,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0286": {
+   "record_id": "0286",
+   "original_name": "2024.10.21 NO.9321 杨晨晨Yome[89+1P／857MB]",
+   "images_probed": 90,
+   "format_counts": {
+    "JPEG": 90
+   },
+   "dimension_counts": {
+    "3600x5400": 80,
+    "5400x3600": 10
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.008,
+   "mean_bpp": 4.1109,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0289": {
+   "record_id": "0289",
+   "original_name": "2024.11.08 NO.9421 杨晨晨Yome[82P-652M]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 81
+   },
+   "distinct_dimensions": 1,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 3.4612,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0290": {
+   "record_id": "0290",
+   "original_name": "2024.11.15 NO.9456 杨晨晨Yome[83P-664.1M]",
+   "images_probed": 83,
+   "format_counts": {
+    "JPEG": 83
+   },
+   "dimension_counts": {
+    "3600x5400": 76,
+    "5400x3600": 7
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.008,
+   "mean_bpp": 3.4536,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0291": {
+   "record_id": "0291",
+   "original_name": "2024.11.19 NO.9470 杨晨晨Yome[101P-1.22G]",
+   "images_probed": 100,
+   "format_counts": {
+    "JPEG": 100
+   },
+   "dimension_counts": {
+    "3600x5400": 87,
+    "5400x3600": 13
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.007,
+   "mean_bpp": 5.3807,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0292": {
+   "record_id": "0292",
+   "original_name": "2024.11.22 NO.9490 杨晨晨Yome[87P-793.1M]",
+   "images_probed": 86,
+   "format_counts": {
+    "JPEG": 86
+   },
+   "dimension_counts": {
+    "3600x5400": 79,
+    "5400x3600": 7
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.008,
+   "mean_bpp": 3.9673,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0293": {
+   "record_id": "0293",
+   "original_name": "2024.12.06 NO.9565 杨晨晨Yome[82P-671.9M]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 75,
+    "5400x3600": 6
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 3.5668,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0294": {
+   "record_id": "0294",
+   "original_name": "2024.12.13 NO.9599 杨晨晨Yome[82P-649.4M]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 76,
+    "5400x3600": 5
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 3.4471,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0295": {
+   "record_id": "0295",
+   "original_name": "2024.12.20 NO.9634 杨晨晨Yome[95+1P／817MB]",
+   "images_probed": 96,
+   "format_counts": {
+    "JPEG": 96
+   },
+   "dimension_counts": {
+    "3603x5400": 90,
+    "5400x3603": 5,
+    "3600x5397": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 19429200,
+   "max_pixels": 19456200,
+   "mean_pixels": 19455919,
+   "mean_quant_luma": 1.007,
+   "mean_bpp": 3.6711,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0318": {
+   "record_id": "0318",
+   "original_name": "No.667 sugar小甜心CC [60+1P-189M]",
+   "images_probed": 61,
+   "format_counts": {
+    "JPEG": 61
+   },
+   "dimension_counts": {
+    "3600x5400": 54,
+    "5400x3600": 6,
+    "590x885": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 522150,
+   "max_pixels": 19440000,
+   "mean_pixels": 19129871,
+   "mean_quant_luma": 7.96,
+   "mean_bpp": 1.3657,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0320": {
+   "record_id": "0320",
+   "original_name": "XiuRen-N01334-杨晨晨sugar[45+1P]",
+   "images_probed": 46,
+   "format_counts": {
+    "JPEG": 46
+   },
+   "dimension_counts": {
+    "3600x5400": 37,
+    "5400x3600": 8,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19064348,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 1.8745,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0322": {
+   "record_id": "0322",
+   "original_name": "[CANDY]CD20180209VOL0053 2018.02.09 VOL.053 杨晨晨sugar",
+   "images_probed": 10,
+   "format_counts": {
+    "JPEG": 10
+   },
+   "dimension_counts": {
+    "3600x5400": 10
+   },
+   "distinct_dimensions": 1,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 8.359,
+   "mean_bpp": 1.3952,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0323": {
+   "record_id": "0323",
+   "original_name": "[CANDY网红馆] 2018.02.09 Vol.053 杨晨晨sugar [49+1P-161M]",
+   "images_probed": 50,
+   "format_counts": {
+    "JPEG": 50
+   },
+   "dimension_counts": {
+    "3600x5400": 48,
+    "5400x3600": 1,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19094400,
+   "mean_quant_luma": 8.135,
+   "mean_bpp": 1.4566,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0324": {
+   "record_id": "0324",
+   "original_name": "[IMISS]IMS20160309VOL0069 2016.03.09 VOL.069 sugar小甜心CC",
+   "images_probed": 56,
+   "format_counts": {
+    "JPEG": 56
+   },
+   "dimension_counts": {
+    "3600x5400": 51,
+    "5400x3600": 5
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 8.266,
+   "mean_bpp": 2.1437,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0325": {
+   "record_id": "0325",
+   "original_name": "[IMISS]IMS20160323VOL0073 2016.03.23 VOL.073 sugar小甜心CC",
+   "images_probed": 63,
+   "format_counts": {
+    "JPEG": 62,
+    "PNG": 1
+   },
+   "dimension_counts": {
+    "3600x5400": 51,
+    "5400x3600": 10,
+    "1200x1800": 1,
+    "198x80": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 15840,
+   "max_pixels": 19440000,
+   "mean_pixels": 18857394,
+   "mean_quant_luma": 8.179,
+   "mean_bpp": 2.3229,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0326": {
+   "record_id": "0326",
+   "original_name": "[IMISS]IMS20160525VOL0093 2016.05.25 VOL.093 sugar小甜心CC",
+   "images_probed": 52,
+   "format_counts": {
+    "JPEG": 51,
+    "PNG": 1
+   },
+   "dimension_counts": {
+    "5400x3600": 29,
+    "3600x5400": 21,
+    "590x885": 1,
+    "198x80": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 15840,
+   "max_pixels": 19440000,
+   "mean_pixels": 18702654,
+   "mean_quant_luma": 8.206,
+   "mean_bpp": 1.8996,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0327": {
+   "record_id": "0327",
+   "original_name": "[IMISS]IMS20160622VOL0100 2016.06.22 VOL.100 sugar小甜心CC",
+   "images_probed": 46,
+   "format_counts": {
+    "JPEG": 45,
+    "PNG": 1
+   },
+   "dimension_counts": {
+    "3600x5400": 29,
+    "5400x3600": 15,
+    "590x885": 1,
+    "198x80": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 15840,
+   "max_pixels": 19440000,
+   "mean_pixels": 18606478,
+   "mean_quant_luma": 8.159,
+   "mean_bpp": 1.3227,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0328": {
+   "record_id": "0328",
+   "original_name": "[IMISS]IMS20160629VOL0101 2016.06.29 VOL.101 sugar小甜心CC",
+   "images_probed": 56,
+   "format_counts": {
+    "JPEG": 55,
+    "PNG": 1
+   },
+   "dimension_counts": {
+    "3600x5400": 44,
+    "5400x3600": 10,
+    "1200x1800": 1,
+    "198x80": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 15840,
+   "max_pixels": 19440000,
+   "mean_pixels": 18784569,
+   "mean_quant_luma": 8.293,
+   "mean_bpp": 1.6603,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0329": {
+   "record_id": "0329",
+   "original_name": "[IMISS]IMS20161025VOL0136 2016.10.25 VOL.136 sugar小甜心CC",
+   "images_probed": 58,
+   "format_counts": {
+    "JPEG": 57,
+    "PNG": 1
+   },
+   "dimension_counts": {
+    "3600x5400": 49,
+    "5400x3600": 7,
+    "1200x1800": 1,
+    "198x80": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 15840,
+   "max_pixels": 19440000,
+   "mean_pixels": 18807170,
+   "mean_quant_luma": 8.163,
+   "mean_bpp": 2.1914,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0330": {
+   "record_id": "0330",
+   "original_name": "[IMISS]IMS20161123VOL0140 2016.11.23 VOL.140 sugar小甜心CC",
+   "images_probed": 61,
+   "format_counts": {
+    "JPEG": 60,
+    "PNG": 1
+   },
+   "dimension_counts": {
+    "3600x5400": 49,
+    "5400x3600": 10,
+    "1200x1800": 1,
+    "198x80": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 15840,
+   "max_pixels": 19440000,
+   "mean_pixels": 18838292,
+   "mean_quant_luma": 8.173,
+   "mean_bpp": 1.9886,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0331": {
+   "record_id": "0331",
+   "original_name": "[IMISS]IMS20180103VOL0208 2018.01.03 VOL.208 杨晨晨sugar",
+   "images_probed": 41,
+   "format_counts": {
+    "JPEG": 40,
+    "PNG": 1
+   },
+   "dimension_counts": {
+    "3600x5400": 29,
+    "5400x3600": 10,
+    "1200x1800": 1,
+    "198x80": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 15840,
+   "max_pixels": 19440000,
+   "mean_pixels": 18544777,
+   "mean_quant_luma": 8.079,
+   "mean_bpp": 1.3187,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0332": {
+   "record_id": "0332",
+   "original_name": "[IMISS]IMS20180307VOL0220 2018.03.07 VOL.220 杨晨晨sugar",
+   "images_probed": 38,
+   "format_counts": {
+    "JPEG": 37,
+    "PNG": 1
+   },
+   "dimension_counts": {
+    "3600x5400": 28,
+    "5400x3600": 8,
+    "1200x1800": 1,
+    "198x80": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 15840,
+   "max_pixels": 19440000,
+   "mean_pixels": 18474101,
+   "mean_quant_luma": 8.057,
+   "mean_bpp": 1.6073,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0333": {
+   "record_id": "0333",
+   "original_name": "[IMISS]IMS20180411VOL0228 2018.04.11 VOL.228 杨晨晨sugar",
+   "images_probed": 37,
+   "format_counts": {
+    "JPEG": 36,
+    "PNG": 1
+   },
+   "dimension_counts": {
+    "3600x5400": 25,
+    "5400x3600": 10,
+    "1200x1800": 1,
+    "198x80": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 15840,
+   "max_pixels": 19440000,
+   "mean_pixels": 18447996,
+   "mean_quant_luma": 8.048,
+   "mean_bpp": 1.8149,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0334": {
+   "record_id": "0334",
+   "original_name": "[IMiss]2016.03.09 VOL.069 Sugar小甜心CC[63+1P309M]",
+   "images_probed": 64,
+   "format_counts": {
+    "JPEG": 64
+   },
+   "dimension_counts": {
+    "3600x5400": 56,
+    "5400x3600": 7,
+    "590x885": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 522150,
+   "max_pixels": 19440000,
+   "mean_pixels": 19144409,
+   "mean_quant_luma": 8.237,
+   "mean_bpp": 2.13,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0335": {
+   "record_id": "0335",
+   "original_name": "[IMiss]2016.06.29 VOL.101 sugar小甜心CC[54+1P193M]",
+   "images_probed": 55,
+   "format_counts": {
+    "JPEG": 55
+   },
+   "dimension_counts": {
+    "3600x5400": 44,
+    "5400x3600": 10,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19125818,
+   "mean_quant_luma": 8.293,
+   "mean_bpp": 1.5548,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0342": {
+   "record_id": "0342",
+   "original_name": "[IMiss]2016.11.23 VOL.140 sugar小甜心CC [59+1P-257M]",
+   "images_probed": 60,
+   "format_counts": {
+    "JPEG": 60
+   },
+   "dimension_counts": {
+    "3600x5400": 49,
+    "5400x3600": 10,
+    "590x885": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 522150,
+   "max_pixels": 19440000,
+   "mean_pixels": 19124702,
+   "mean_quant_luma": 8.195,
+   "mean_bpp": 1.8918,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0359": {
+   "record_id": "0359",
+   "original_name": "[IMiss]2018.01.03 VOL.208 杨晨晨sugar",
+   "images_probed": 80,
+   "format_counts": {
+    "JPEG": 80
+   },
+   "dimension_counts": {
+    "3600x5400": 58,
+    "5400x3600": 20,
+    "1200x1800": 2
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19008000,
+   "mean_quant_luma": 8.079,
+   "mean_bpp": 1.1652,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0360": {
+   "record_id": "0360",
+   "original_name": "[IMiss]2018.03.07 VOL.220 杨晨晨sugar",
+   "images_probed": 37,
+   "format_counts": {
+    "JPEG": 37
+   },
+   "dimension_counts": {
+    "3600x5400": 28,
+    "5400x3600": 8,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 18972973,
+   "mean_quant_luma": 8.057,
+   "mean_bpp": 1.4492,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0361": {
+   "record_id": "0361",
+   "original_name": "[IMiss]2018.04.11 VOL.228 杨晨晨sugar",
+   "images_probed": 72,
+   "format_counts": {
+    "JPEG": 72
+   },
+   "dimension_counts": {
+    "3600x5400": 50,
+    "5400x3600": 20,
+    "1200x1800": 2
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 18960000,
+   "mean_quant_luma": 8.048,
+   "mean_bpp": 1.6581,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0367": {
+   "record_id": "0367",
+   "original_name": "[IMiss爱蜜社] 2018.01.03 Vol.208 杨晨晨sugar [39+1P-103M]",
+   "images_probed": 40,
+   "format_counts": {
+    "JPEG": 40
+   },
+   "dimension_counts": {
+    "3600x5400": 29,
+    "5400x3600": 10,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19008000,
+   "mean_quant_luma": 8.079,
+   "mean_bpp": 1.1652,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0368": {
+   "record_id": "0368",
+   "original_name": "[IMiss爱蜜社] 2018.03.07 Vol.220 杨晨晨sugar [36+1P-118M]",
+   "images_probed": 37,
+   "format_counts": {
+    "JPEG": 37
+   },
+   "dimension_counts": {
+    "3600x5400": 28,
+    "5400x3600": 8,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 18972973,
+   "mean_quant_luma": 8.057,
+   "mean_bpp": 1.4492,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0369": {
+   "record_id": "0369",
+   "original_name": "[IMiss爱蜜社] 2018.04.11 Vol.228 杨晨晨sugar [35+1P-130M]",
+   "images_probed": 36,
+   "format_counts": {
+    "JPEG": 36
+   },
+   "dimension_counts": {
+    "3600x5400": 25,
+    "5400x3600": 10,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 18960000,
+   "mean_quant_luma": 8.048,
+   "mean_bpp": 1.6581,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0370": {
+   "record_id": "0370",
+   "original_name": "[IMiss爱蜜社]2016.03.23 VOL.073 sugar小甜心CC[61+1P313M]",
+   "images_probed": 62,
+   "format_counts": {
+    "JPEG": 62
+   },
+   "dimension_counts": {
+    "3600x5400": 51,
+    "5400x3600": 10,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19161290,
+   "mean_quant_luma": 8.179,
+   "mean_bpp": 2.2401,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0371": {
+   "record_id": "0371",
+   "original_name": "[IMiss爱蜜社]2016.05.25 VOL.093 sugar小甜心CC[50+1P206M]",
+   "images_probed": 51,
+   "format_counts": {
+    "JPEG": 51
+   },
+   "dimension_counts": {
+    "5400x3600": 29,
+    "3600x5400": 21,
+    "590x885": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 522150,
+   "max_pixels": 19440000,
+   "mean_pixels": 19069062,
+   "mean_quant_luma": 8.206,
+   "mean_bpp": 1.7906,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0372": {
+   "record_id": "0372",
+   "original_name": "[IMiss爱蜜社]2016.06.22 VOL.100 sugar小甜心CC [44+1P118M]",
+   "images_probed": 45,
+   "format_counts": {
+    "JPEG": 45
+   },
+   "dimension_counts": {
+    "3600x5400": 29,
+    "5400x3600": 15,
+    "590x885": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 522150,
+   "max_pixels": 19440000,
+   "mean_pixels": 19019603,
+   "mean_quant_luma": 8.159,
+   "mean_bpp": 1.1863,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0373": {
+   "record_id": "0373",
+   "original_name": "[IMiss爱蜜社]2016.06.29 VOL.101 sugar小甜心CC[54+1P193M]",
+   "images_probed": 55,
+   "format_counts": {
+    "JPEG": 55
+   },
+   "dimension_counts": {
+    "3600x5400": 44,
+    "5400x3600": 10,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19125818,
+   "mean_quant_luma": 8.293,
+   "mean_bpp": 1.5548,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0379": {
+   "record_id": "0379",
+   "original_name": "[IMiss爱蜜社]2016.10.25 VOL.136 sugar小甜心CC[59+1P275M]",
+   "images_probed": 60,
+   "format_counts": {
+    "JPEG": 60
+   },
+   "dimension_counts": {
+    "3600x5400": 51,
+    "5400x3600": 8,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19152000,
+   "mean_quant_luma": 8.173,
+   "mean_bpp": 2.0477,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0380": {
+   "record_id": "0380",
+   "original_name": "[IMiss爱蜜社]2016.11.23 Vol.140 sugar小甜心CC [59+1P257M]",
+   "images_probed": 60,
+   "format_counts": {
+    "JPEG": 60
+   },
+   "dimension_counts": {
+    "3600x5400": 49,
+    "5400x3600": 10,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19152000,
+   "mean_quant_luma": 8.173,
+   "mean_bpp": 1.8974,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0382": {
+   "record_id": "0382",
+   "original_name": "[MiStar]2016.06.20 VOL.093 sugar小甜心CC",
+   "images_probed": 60,
+   "format_counts": {
+    "JPEG": 60
+   },
+   "dimension_counts": {
+    "3600x5400": 38,
+    "5400x3600": 22
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 8.273,
+   "mean_bpp": 1.5807,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0385": {
+   "record_id": "0385",
+   "original_name": "[MiStar]IMS20160525VOL0093 2016.06.20 VOL.093 sugar小甜心CC",
+   "images_probed": 38,
+   "format_counts": {
+    "JPEG": 38
+   },
+   "dimension_counts": {
+    "5400x3600": 22,
+    "3600x5400": 16
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 8.291,
+   "mean_bpp": 1.5293,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0386": {
+   "record_id": "0386",
+   "original_name": "[MiStar魅妍社] 2016.05.16 VOL.083 sugar小甜心CC [58+1P178M]",
+   "images_probed": 60,
+   "format_counts": {
+    "JPEG": 60
+   },
+   "dimension_counts": {
+    "3600x5400": 37,
+    "5400x3600": 22,
+    "590x885": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 522150,
+   "max_pixels": 19440000,
+   "mean_pixels": 19124702,
+   "mean_quant_luma": 8.229,
+   "mean_bpp": 1.5952,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0400": {
+   "record_id": "0400",
+   "original_name": "[XIAOYU]2019.03.22 VOL.040 杨晨晨sugar",
+   "images_probed": 67,
+   "format_counts": {
+    "JPEG": 67
+   },
+   "dimension_counts": {
+    "3600x5400": 57,
+    "5400x3600": 9,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19182090,
+   "mean_quant_luma": 8.121,
+   "mean_bpp": 1.9164,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0407": {
+   "record_id": "0407",
+   "original_name": "[XIAOYU]2019.05.10 VOL.067 杨晨晨sugar[65+1P231M]",
+   "images_probed": 66,
+   "format_counts": {
+    "JPEG": 66
+   },
+   "dimension_counts": {
+    "2400x3600": 61,
+    "3600x2400": 4,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 8640000,
+   "mean_pixels": 8541818,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 3.4605,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0413": {
+   "record_id": "0413",
+   "original_name": "[XIAOYU]2019.06.21 VOL.094 杨晨晨sugar[50+1P162M]",
+   "images_probed": 51,
+   "format_counts": {
+    "JPEG": 51
+   },
+   "dimension_counts": {
+    "2400x3600": 49,
+    "1200x1800": 1,
+    "3600x2400": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 8640000,
+   "mean_pixels": 8512941,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 3.1594,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0427": {
+   "record_id": "0427",
+   "original_name": "[XIAOYU]2019.09.20 Vol.157 杨晨晨sugar[78+1P373M]",
+   "images_probed": 79,
+   "format_counts": {
+    "JPEG": 79
+   },
+   "dimension_counts": {
+    "3600x5400": 74,
+    "5400x3600": 4,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19221266,
+   "mean_quant_luma": 8.217,
+   "mean_bpp": 2.0755,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0429": {
+   "record_id": "0429",
+   "original_name": "[XIAOYU]2019.09.30 Vol.164 杨晨晨sugar[90+1P217M]",
+   "images_probed": 91,
+   "format_counts": {
+    "JPEG": 91
+   },
+   "dimension_counts": {
+    "2410x3616": 78,
+    "2410x1606": 12,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 8714560,
+   "mean_pixels": 8003749,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 2.5094,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0513": {
+   "record_id": "0513",
+   "original_name": "[XIAOYU]2021.02.08 Vol.469 杨晨晨sugar[63+1P684M]",
+   "images_probed": 64,
+   "format_counts": {
+    "JPEG": 64
+   },
+   "dimension_counts": {
+    "3600x5400": 48,
+    "5400x3598": 15,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19167469,
+   "mean_quant_luma": 1.164,
+   "mean_bpp": 4.6386,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0616": {
+   "record_id": "0616",
+   "original_name": "[XIAOYU]2023.01.06 Vol.941 杨晨晨[120+1P293M]",
+   "images_probed": 121,
+   "format_counts": {
+    "JPEG": 121
+   },
+   "dimension_counts": {
+    "3600x5400": 112,
+    "5400x3600": 8,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19297190,
+   "mean_quant_luma": 5.757,
+   "mean_bpp": 1.0675,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0627": {
+   "record_id": "0627",
+   "original_name": "[XIAOYU]2023.03.17 Vol.988 杨晨晨[92+1P257M]",
+   "images_probed": 93,
+   "format_counts": {
+    "JPEG": 93
+   },
+   "dimension_counts": {
+    "3600x5400": 89,
+    "5400x3600": 3,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19254194,
+   "mean_quant_luma": 5.755,
+   "mean_bpp": 1.2159,
+   "progressive_count": 1,
+   "errors": []
+  },
+  "0636": {
+   "record_id": "0636",
+   "original_name": "[XIAOYU]2023.06.09 Vol.1046 杨晨晨[87+1P211M]",
+   "images_probed": 88,
+   "format_counts": {
+    "JPEG": 88
+   },
+   "dimension_counts": {
+    "3600x5400": 80,
+    "5400x3600": 7,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19243636,
+   "mean_quant_luma": 5.831,
+   "mean_bpp": 1.0495,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0644": {
+   "record_id": "0644",
+   "original_name": "[XIAOYU]2023.08.11 Vol.1090 杨晨晨[83+1P240M]",
+   "images_probed": 84,
+   "format_counts": {
+    "JPEG": 84
+   },
+   "dimension_counts": {
+    "3600x5400": 80,
+    "5400x3600": 3,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19234286,
+   "mean_quant_luma": 5.834,
+   "mean_bpp": 1.2492,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0645": {
+   "record_id": "0645",
+   "original_name": "[XIAOYU]2023.08.18 Vol.1095 杨晨晨[91+1P258M]",
+   "images_probed": 92,
+   "format_counts": {
+    "JPEG": 92
+   },
+   "dimension_counts": {
+    "3600x5400": 84,
+    "5400x3600": 7,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19252174,
+   "mean_quant_luma": 5.828,
+   "mean_bpp": 1.2213,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0665": {
+   "record_id": "0665",
+   "original_name": "[XIAOYU]2024.02.23 VOL.1208 杨晨晨Yome[86+1P／649MB]",
+   "images_probed": 87,
+   "format_counts": {
+    "JPEG": 87
+   },
+   "dimension_counts": {
+    "3600x5400": 85,
+    "5400x3600": 2
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.008,
+   "mean_bpp": 3.2216,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0668": {
+   "record_id": "0668",
+   "original_name": "[XIAOYU]2024.03.22 VOL.1223 杨晨晨Yome[80+1P／571MB]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 75,
+    "5400x3600": 6
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 3.0432,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0669": {
+   "record_id": "0669",
+   "original_name": "[XIAOYU]2024.03.29 VOL.1227 杨晨晨Yome[80+1P／596MB]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 71,
+    "5400x3600": 6,
+    "3381x5400": 1,
+    "3393x5400": 1,
+    "3423x5400": 1,
+    "3405x5400": 1
+   },
+   "distinct_dimensions": 6,
+   "min_pixels": 18257400,
+   "max_pixels": 19440000,
+   "mean_pixels": 19386800,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 3.1879,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0670": {
+   "record_id": "0670",
+   "original_name": "[XIAOYU]2024.04.03 VOL.1230 杨晨晨Yome[83+1P／680MB]",
+   "images_probed": 84,
+   "format_counts": {
+    "JPEG": 84
+   },
+   "dimension_counts": {
+    "3600x5400": 79,
+    "5400x3600": 5
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.008,
+   "mean_bpp": 3.499,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0671": {
+   "record_id": "0671",
+   "original_name": "[XIAOYU]2024.04.12 VOL.1233 杨晨晨Yome[80+1P／679MB]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 78,
+    "5400x3600": 2,
+    "3450x5400": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 18630000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19430000,
+   "mean_quant_luma": 1.703,
+   "mean_bpp": 3.6159,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0672": {
+   "record_id": "0672",
+   "original_name": "[XIAOYU]2024.04.26 VOL.1238 杨晨晨Yome[81+1P／604MB]",
+   "images_probed": 82,
+   "format_counts": {
+    "JPEG": 82
+   },
+   "dimension_counts": {
+    "3600x5400": 79,
+    "5400x3600": 2,
+    "3471x5400": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 18743400,
+   "max_pixels": 19440000,
+   "mean_pixels": 19431505,
+   "mean_quant_luma": 1.703,
+   "mean_bpp": 3.1797,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0673": {
+   "record_id": "0673",
+   "original_name": "[XIAOYU]2024.05.10 VOL.1240 杨晨晨Yome[82+1P／641MB]",
+   "images_probed": 83,
+   "format_counts": {
+    "JPEG": 83
+   },
+   "dimension_counts": {
+    "3600x5400": 77,
+    "5400x3600": 5,
+    "3468x5400": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 18727200,
+   "max_pixels": 19440000,
+   "mean_pixels": 19431412,
+   "mean_quant_luma": 1.008,
+   "mean_bpp": 3.3386,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0675": {
+   "record_id": "0675",
+   "original_name": "[XIAOYU]2024.05.31 VOL.1243 杨晨晨Yome[81+1P／730MB]",
+   "images_probed": 82,
+   "format_counts": {
+    "JPEG": 82
+   },
+   "dimension_counts": {
+    "3600x5400": 69,
+    "5400x3600": 9,
+    "3438x5400": 1,
+    "3513x5400": 1,
+    "3384x5400": 1,
+    "3441x5400": 1
+   },
+   "distinct_dimensions": 6,
+   "min_pixels": 18273600,
+   "max_pixels": 19440000,
+   "mean_pixels": 19398907,
+   "mean_quant_luma": 1.703,
+   "mean_bpp": 3.8465,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0676": {
+   "record_id": "0676",
+   "original_name": "[XIAOYU画语界] 2024.05.31 VOL.1243 杨晨晨Yome [81+1P-730MB]",
+   "images_probed": 83,
+   "format_counts": {
+    "JPEG": 83
+   },
+   "dimension_counts": {
+    "3600x5400": 69,
+    "5400x3600": 9,
+    "3438x5400": 1,
+    "3513x5400": 1,
+    "3384x5400": 1,
+    "3441x5400": 1,
+    "430x700": 1
+   },
+   "distinct_dimensions": 7,
+   "min_pixels": 301000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19168812,
+   "mean_quant_luma": 1.695,
+   "mean_bpp": 3.9278,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0677": {
+   "record_id": "0677",
+   "original_name": "[XIAOYU语画界] 2019.03.22 VOL.040 杨晨晨sugar",
+   "images_probed": 5,
+   "format_counts": {
+    "JPEG": 5
+   },
+   "dimension_counts": {
+    "1200x1800": 4,
+    "1800x1200": 1
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 2160000,
+   "max_pixels": 2160000,
+   "mean_pixels": 2160000,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 3.4811,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0678": {
+   "record_id": "0678",
+   "original_name": "[XIAOYU语画界] 2019.05.10 VOL.067 杨晨晨sugar",
+   "images_probed": 13,
+   "format_counts": {
+    "JPEG": 13
+   },
+   "dimension_counts": {
+    "1200x1800": 13
+   },
+   "distinct_dimensions": 1,
+   "min_pixels": 2160000,
+   "max_pixels": 2160000,
+   "mean_pixels": 2160000,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 4.3146,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0679": {
+   "record_id": "0679",
+   "original_name": "[XIAOYU语画界] 2019.06.21 VOL.094 杨晨晨sugar",
+   "images_probed": 23,
+   "format_counts": {
+    "JPEG": 23
+   },
+   "dimension_counts": {
+    "1200x1800": 22,
+    "400x260": 1
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 104000,
+   "max_pixels": 2160000,
+   "mean_pixels": 2070609,
+   "mean_quant_luma": 1.232,
+   "mean_bpp": 6.1111,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0680": {
+   "record_id": "0680",
+   "original_name": "[XIAOYU语画界] 2023.01.06 VOL.941 杨晨晨Yome 长裙美臀",
+   "images_probed": 121,
+   "format_counts": {
+    "JPEG": 121
+   },
+   "dimension_counts": {
+    "3600x5400": 113,
+    "5400x3600": 8
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.006,
+   "mean_bpp": 3.5486,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0681": {
+   "record_id": "0681",
+   "original_name": "[XIAOYU语画界] 2024.03.22 VOL.1223 杨晨晨Yome [80+1P]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "2400x3600": 75,
+    "3600x2400": 6
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 8640000,
+   "max_pixels": 8640000,
+   "mean_pixels": 8640000,
+   "mean_quant_luma": 1.703,
+   "mean_bpp": 1.5213,
+   "progressive_count": 81,
+   "errors": []
+  },
+  "0682": {
+   "record_id": "0682",
+   "original_name": "[XIAOYU语画界] 2024.03.29 VOL.1227 杨晨晨Yome [80+1P]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "2400x3600": 71,
+    "3600x2400": 6,
+    "2254x3600": 1,
+    "2282x3600": 1,
+    "2270x3600": 1,
+    "2262x3600": 1
+   },
+   "distinct_dimensions": 6,
+   "min_pixels": 8114400,
+   "max_pixels": 8640000,
+   "mean_pixels": 8616356,
+   "mean_quant_luma": 1.344,
+   "mean_bpp": 2.2841,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0683": {
+   "record_id": "0683",
+   "original_name": "[XIAOYU语画界] 2024.04.03 VOL.1230 杨晨晨Yome [83+1P]",
+   "images_probed": 84,
+   "format_counts": {
+    "JPEG": 84
+   },
+   "dimension_counts": {
+    "2400x3600": 79,
+    "3600x2400": 5
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 8640000,
+   "max_pixels": 8640000,
+   "mean_pixels": 8640000,
+   "mean_quant_luma": 1.348,
+   "mean_bpp": 1.7936,
+   "progressive_count": 1,
+   "errors": []
+  },
+  "0684": {
+   "record_id": "0684",
+   "original_name": "[XIAOYU语画界] 2024.04.12 VOL.1233 杨晨晨Yome [80+1P]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "2400x3600": 78,
+    "3600x2400": 2,
+    "2300x3600": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 8280000,
+   "max_pixels": 8640000,
+   "mean_pixels": 8635556,
+   "mean_quant_luma": 1.348,
+   "mean_bpp": 2.1949,
+   "progressive_count": 1,
+   "errors": []
+  },
+  "0685": {
+   "record_id": "0685",
+   "original_name": "[XIAOYU语画界] 2024.04.26 VOL.1238 杨晨晨Yome [81+1P]",
+   "images_probed": 82,
+   "format_counts": {
+    "JPEG": 82
+   },
+   "dimension_counts": {
+    "2400x3600": 79,
+    "3600x2400": 2,
+    "2314x3600": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 8330400,
+   "max_pixels": 8640000,
+   "mean_pixels": 8636224,
+   "mean_quant_luma": 1.694,
+   "mean_bpp": 1.3586,
+   "progressive_count": 81,
+   "errors": []
+  },
+  "0686": {
+   "record_id": "0686",
+   "original_name": "[XIAOYU语画界] 2024.05.10 VOL.1240 杨晨晨Yome [82+1P]",
+   "images_probed": 83,
+   "format_counts": {
+    "JPEG": 83
+   },
+   "dimension_counts": {
+    "2400x3600": 77,
+    "3600x2400": 5,
+    "2312x3600": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 8323200,
+   "max_pixels": 8640000,
+   "mean_pixels": 8636183,
+   "mean_quant_luma": 1.348,
+   "mean_bpp": 2.0169,
+   "progressive_count": 1,
+   "errors": []
+  },
+  "0687": {
+   "record_id": "0687",
+   "original_name": "[XIUREN]XR20180608N01039 2018.06.08 杨晨晨sugar",
+   "images_probed": 18,
+   "format_counts": {
+    "JPEG": 18
+   },
+   "dimension_counts": {
+    "3600x5400": 16,
+    "5400x3600": 2
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 8.215,
+   "mean_bpp": 1.1765,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0688": {
+   "record_id": "0688",
+   "original_name": "[XIUREN]XR20180615N01045 2018.06.15 杨晨晨sugar",
+   "images_probed": 9,
+   "format_counts": {
+    "JPEG": 9
+   },
+   "dimension_counts": {
+    "3600x5400": 6,
+    "5400x3600": 2,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 17520000,
+   "mean_quant_luma": 7.692,
+   "mean_bpp": 1.7703,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0689": {
+   "record_id": "0689",
+   "original_name": "[XIUREN]XR20180629N01060 2018.06.29 杨晨晨sugar",
+   "images_probed": 23,
+   "format_counts": {
+    "JPEG": 23
+   },
+   "dimension_counts": {
+    "3600x5400": 20,
+    "5400x3600": 3
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 8.246,
+   "mean_bpp": 1.3894,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0690": {
+   "record_id": "0690",
+   "original_name": "[XIUREN]XR20180719N01089 2018.07.19 杨晨晨sugar",
+   "images_probed": 1,
+   "format_counts": {
+    "JPEG": 1
+   },
+   "dimension_counts": {
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 1,
+   "min_pixels": 2160000,
+   "max_pixels": 2160000,
+   "mean_pixels": 2160000,
+   "mean_quant_luma": 2.359,
+   "mean_bpp": 2.8331,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0691": {
+   "record_id": "0691",
+   "original_name": "[XIUREN]XR20180922N01169 2018.09.22 杨晨晨sugar",
+   "images_probed": 65,
+   "format_counts": {
+    "JPEG": 65
+   },
+   "dimension_counts": {
+    "3600x5400": 49,
+    "5400x3600": 14,
+    "3601x5400": 1,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 2160000,
+   "max_pixels": 19445400,
+   "mean_pixels": 19174237,
+   "mean_quant_luma": 8.187,
+   "mean_bpp": 1.4929,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0692": {
+   "record_id": "0692",
+   "original_name": "[XIUREN秀人网] 2024.03.26 No.8294 杨晨晨Yome [80+1P-589M]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 77,
+    "5400x3600": 3,
+    "3453x5400": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 18646200,
+   "max_pixels": 19440000,
+   "mean_pixels": 19430200,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 3.1427,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0694": {
+   "record_id": "0694",
+   "original_name": "[XIUREN秀人网]2024.04.16 NO.8403 杨晨晨Yome [80P410MB]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 79,
+    "5400x3600": 2
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 2.359,
+   "mean_bpp": 2.1886,
+   "progressive_count": 81,
+   "errors": []
+  },
+  "0695": {
+   "record_id": "0695",
+   "original_name": "[XiaoYu]画语界 2019-09-20 Vol.157 杨晨晨sugar",
+   "images_probed": 79,
+   "format_counts": {
+    "JPEG": 79
+   },
+   "dimension_counts": {
+    "3600x5400": 74,
+    "5400x3600": 4,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19221266,
+   "mean_quant_luma": 8.217,
+   "mean_bpp": 2.075,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0696": {
+   "record_id": "0696",
+   "original_name": "[XiaoYu]画语界 2019-09-30 Vol.164 杨晨晨sugar",
+   "images_probed": 91,
+   "format_counts": {
+    "JPEG": 91
+   },
+   "dimension_counts": {
+    "3600x5400": 78,
+    "5400x3600": 12,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19250110,
+   "mean_quant_luma": 8.236,
+   "mean_bpp": 1.3638,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0697": {
+   "record_id": "0697",
+   "original_name": "[XiaoYu]语画界 2021-02-08 Vol.469 杨晨晨sugar",
+   "images_probed": 64,
+   "format_counts": {
+    "JPEG": 64
+   },
+   "dimension_counts": {
+    "3600x5400": 49,
+    "5400x3600": 15
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 4.1284,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0698": {
+   "record_id": "0698",
+   "original_name": "[XiaoYu语画界] 2023.03.17 VOL.988 杨晨晨Yome 黑丝美臀 [92+1P-334MB]",
+   "images_probed": 93,
+   "format_counts": {
+    "JPEG": 93
+   },
+   "dimension_counts": {
+    "3600x5400": 89,
+    "5400x3600": 3,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19254194,
+   "mean_quant_luma": 5.766,
+   "mean_bpp": 1.5726,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0699": {
+   "record_id": "0699",
+   "original_name": "[XiaoYu语画界] 2023.06.09 VOL.1046 杨晨晨Yome [87+1P-270MB]",
+   "images_probed": 88,
+   "format_counts": {
+    "JPEG": 88
+   },
+   "dimension_counts": {
+    "3600x5400": 80,
+    "5400x3600": 7,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19243636,
+   "mean_quant_luma": 5.766,
+   "mean_bpp": 1.3441,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0700": {
+   "record_id": "0700",
+   "original_name": "[XiaoYu语画界] 2023.08.11 VOL.1090 杨晨晨[83+1P-240MB]",
+   "images_probed": 84,
+   "format_counts": {
+    "JPEG": 84
+   },
+   "dimension_counts": {
+    "3600x5400": 80,
+    "5400x3600": 3,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19234286,
+   "mean_quant_luma": 5.834,
+   "mean_bpp": 1.2468,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0701": {
+   "record_id": "0701",
+   "original_name": "[XiaoYu语画界] 2023.08.18 VOL.1095 杨晨晨Yome [91+1P-269MB]",
+   "images_probed": 92,
+   "format_counts": {
+    "JPEG": 92
+   },
+   "dimension_counts": {
+    "3600x5400": 84,
+    "5400x3600": 7,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19252174,
+   "mean_quant_luma": 5.766,
+   "mean_bpp": 1.2804,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0702": {
+   "record_id": "0702",
+   "original_name": "[XiuRen秀人网] 2016.12.26 No.667 sugar小甜心CC [60+1P-189M]",
+   "images_probed": 62,
+   "format_counts": {
+    "JPEG": 62
+   },
+   "dimension_counts": {
+    "3600x5400": 55,
+    "5400x3600": 6,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19161290,
+   "mean_quant_luma": 8.179,
+   "mean_bpp": 1.3468,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0703": {
+   "record_id": "0703",
+   "original_name": "[XiuRen秀人网] 2017.02.17 No.699 杨晨晨sugar [63+1P-254M]",
+   "images_probed": 64,
+   "format_counts": {
+    "JPEG": 64
+   },
+   "dimension_counts": {
+    "3600x5400": 61,
+    "3578x5400": 1,
+    "5400x3600": 1,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19168144,
+   "mean_quant_luma": 8.184,
+   "mean_bpp": 1.7441,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0704": {
+   "record_id": "0704",
+   "original_name": "[XiuRen秀人网] 2017.06.09 No.768 杨晨晨sugar [48+1P-110M]",
+   "images_probed": 48,
+   "format_counts": {
+    "JPEG": 48
+   },
+   "dimension_counts": {
+    "3600x5400": 44,
+    "5400x3600": 3,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19080000,
+   "mean_quant_luma": 8.126,
+   "mean_bpp": 1.0457,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0705": {
+   "record_id": "0705",
+   "original_name": "[XiuRen秀人网] 2018.01.31 No.919 杨晨晨sugar [54+1P-196M]",
+   "images_probed": 55,
+   "format_counts": {
+    "JPEG": 55
+   },
+   "dimension_counts": {
+    "3600x5400": 45,
+    "5400x3600": 9,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19125818,
+   "mean_quant_luma": 8.156,
+   "mean_bpp": 1.5968,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0706": {
+   "record_id": "0706",
+   "original_name": "[XiuRen秀人网] 2018.04.25 No.993 杨晨晨sugar [50+1P-154M]",
+   "images_probed": 51,
+   "format_counts": {
+    "JPEG": 51
+   },
+   "dimension_counts": {
+    "3600x5400": 38,
+    "5400x3600": 12,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19101176,
+   "mean_quant_luma": 8.14,
+   "mean_bpp": 1.3793,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0707": {
+   "record_id": "0707",
+   "original_name": "[XiuRen秀人网] 2018.05.11 No.1013 杨晨晨sugar [52+1P-227M]",
+   "images_probed": 53,
+   "format_counts": {
+    "JPEG": 53
+   },
+   "dimension_counts": {
+    "3600x5400": 34,
+    "5400x3600": 18,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19113962,
+   "mean_quant_luma": 8.148,
+   "mean_bpp": 1.9306,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0708": {
+   "record_id": "0708",
+   "original_name": "[XiuRen秀人网] 2018.05.25 No.1027 杨晨晨sugar [50+1P-146M]",
+   "images_probed": 51,
+   "format_counts": {
+    "JPEG": 51
+   },
+   "dimension_counts": {
+    "2000x3000": 48,
+    "3000x2000": 3
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 6000000,
+   "max_pixels": 6000000,
+   "mean_pixels": 6000000,
+   "mean_quant_luma": 11.5,
+   "mean_bpp": 1.0278,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0709": {
+   "record_id": "0709",
+   "original_name": "[XiuRen秀人网] 2018.06.01 No.1033 杨晨晨sugar [53+1P-234M]",
+   "images_probed": 54,
+   "format_counts": {
+    "JPEG": 54
+   },
+   "dimension_counts": {
+    "2400x3600": 46,
+    "3600x2400": 8
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 8640000,
+   "max_pixels": 8640000,
+   "mean_pixels": 8640000,
+   "mean_quant_luma": 11.5,
+   "mean_bpp": 0.6508,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0710": {
+   "record_id": "0710",
+   "original_name": "[XiuRen秀人网] 2018.06.08 No.1039 杨晨晨sugar [48+1P-139M]",
+   "images_probed": 49,
+   "format_counts": {
+    "JPEG": 49
+   },
+   "dimension_counts": {
+    "3600x5400": 39,
+    "5400x3600": 9,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19087347,
+   "mean_quant_luma": 8.131,
+   "mean_bpp": 1.2696,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0711": {
+   "record_id": "0711",
+   "original_name": "[XiuRen秀人网] 2018.06.15 No.1045 杨晨晨sugar [53+1P-236M]",
+   "images_probed": 54,
+   "format_counts": {
+    "JPEG": 54
+   },
+   "dimension_counts": {
+    "3600x5400": 39,
+    "5400x3600": 14,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19120000,
+   "mean_quant_luma": 8.152,
+   "mean_bpp": 1.9548,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0712": {
+   "record_id": "0712",
+   "original_name": "[XiuRen秀人网] 2018.06.29 No.1060 杨晨晨sugar [51+1P-188M]",
+   "images_probed": 52,
+   "format_counts": {
+    "JPEG": 52
+   },
+   "dimension_counts": {
+    "3600x5400": 47,
+    "5400x3600": 4,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19107692,
+   "mean_quant_luma": 8.144,
+   "mean_bpp": 1.614,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0713": {
+   "record_id": "0713",
+   "original_name": "[XiuRen秀人网] 2018.07.12 No.1078 杨晨晨sugar [60+1P-303M]",
+   "images_probed": 61,
+   "format_counts": {
+    "JPEG": 61
+   },
+   "dimension_counts": {
+    "3600x5400": 52,
+    "5400x3600": 7,
+    "3600x5399": 1,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19156662,
+   "mean_quant_luma": 8.176,
+   "mean_bpp": 1.8438,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0714": {
+   "record_id": "0714",
+   "original_name": "[XiuRen秀人网] 2018.07.19 No.1089 杨晨晨sugar [53+1P-218M]",
+   "images_probed": 54,
+   "format_counts": {
+    "JPEG": 54
+   },
+   "dimension_counts": {
+    "3600x5400": 50,
+    "5400x3600": 3,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19120000,
+   "mean_quant_luma": 8.152,
+   "mean_bpp": 1.796,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0715": {
+   "record_id": "0715",
+   "original_name": "[XiuRen秀人网] 2018.08.02 No.1108 杨晨晨sugar",
+   "images_probed": 34,
+   "format_counts": {
+    "JPEG": 34
+   },
+   "dimension_counts": {
+    "1200x1800": 30,
+    "1800x1200": 4
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 2160000,
+   "max_pixels": 2160000,
+   "mean_pixels": 2160000,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 3.2677,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0716": {
+   "record_id": "0716",
+   "original_name": "[XiuRen秀人网] 2018.08.02 No.1108 杨晨晨sugar [56+1P-125M]",
+   "images_probed": 57,
+   "format_counts": {
+    "JPEG": 57
+   },
+   "dimension_counts": {
+    "1200x1800": 53,
+    "1800x1200": 4
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 2160000,
+   "max_pixels": 2160000,
+   "mean_pixels": 2160000,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 3.1363,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0717": {
+   "record_id": "0717",
+   "original_name": "[XiuRen秀人网] 2018.08.10 No.1117 杨晨晨sugar [52+1P-223M]",
+   "images_probed": 53,
+   "format_counts": {
+    "JPEG": 53
+   },
+   "dimension_counts": {
+    "3600x5400": 46,
+    "5400x3600": 6,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19113962,
+   "mean_quant_luma": 8.148,
+   "mean_bpp": 1.5719,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0718": {
+   "record_id": "0718",
+   "original_name": "[XiuRen秀人网] 2018.08.17 No.1125 杨晨晨sugar [72+1P-213M]",
+   "images_probed": 73,
+   "format_counts": {
+    "JPEG": 73
+   },
+   "dimension_counts": {
+    "3600x5400": 60,
+    "5400x3600": 12,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19203288,
+   "mean_quant_luma": 8.206,
+   "mean_bpp": 1.3658,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0719": {
+   "record_id": "0719",
+   "original_name": "[XiuRen秀人网] 2018.08.24 No.1134 杨晨晨sugar [64+1P-223M]",
+   "images_probed": 65,
+   "format_counts": {
+    "JPEG": 65
+   },
+   "dimension_counts": {
+    "3600x5400": 50,
+    "5400x3600": 14,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19174154,
+   "mean_quant_luma": 8.187,
+   "mean_bpp": 1.5208,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0720": {
+   "record_id": "0720",
+   "original_name": "[XiuRen秀人网] 2018.08.31 No.1144 杨晨晨sugar [50+1P-159M]",
+   "images_probed": 51,
+   "format_counts": {
+    "JPEG": 51
+   },
+   "dimension_counts": {
+    "3600x5400": 38,
+    "5400x3600": 12,
+    "1200x1800": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 2160000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19101176,
+   "mean_quant_luma": 8.14,
+   "mean_bpp": 1.5089,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0721": {
+   "record_id": "0721",
+   "original_name": "[XiuRen秀人网] 2019.02.12 No.1334 杨晨晨sugar",
+   "images_probed": 26,
+   "format_counts": {
+    "JPEG": 26
+   },
+   "dimension_counts": {
+    "1200x1800": 22,
+    "1800x1200": 4
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 2160000,
+   "max_pixels": 2160000,
+   "mean_pixels": 2160000,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 3.8411,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0722": {
+   "record_id": "0722",
+   "original_name": "[XiuRen秀人网] 2019.05.07 No.1436 杨晨晨sugar",
+   "images_probed": 27,
+   "format_counts": {
+    "JPEG": 27
+   },
+   "dimension_counts": {
+    "1200x1800": 20,
+    "1800x1200": 6,
+    "400x260": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 104000,
+   "max_pixels": 2160000,
+   "mean_pixels": 2083852,
+   "mean_quant_luma": 1.198,
+   "mean_bpp": 3.2251,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0724": {
+   "record_id": "0724",
+   "original_name": "[XiuRen秀人网] 2024.03.26 No.8294 杨晨晨Yome [80+1P]",
+   "images_probed": 81,
+   "format_counts": {
+    "JPEG": 81
+   },
+   "dimension_counts": {
+    "3600x5400": 77,
+    "5400x3600": 3,
+    "3453x5400": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 18646200,
+   "max_pixels": 19440000,
+   "mean_pixels": 19430200,
+   "mean_quant_luma": 1.009,
+   "mean_bpp": 2.9395,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0725": {
+   "record_id": "0725",
+   "original_name": "[XiuRen秀人网] 2024.04.09 No.8363 杨晨晨Yome [82+1P]",
+   "images_probed": 83,
+   "format_counts": {
+    "JPEG": 83
+   },
+   "dimension_counts": {
+    "2400x3600": 73,
+    "3600x2400": 7,
+    "2294x3600": 1,
+    "2286x3600": 1,
+    "2316x3600": 1
+   },
+   "distinct_dimensions": 5,
+   "min_pixels": 8229600,
+   "max_pixels": 8640000,
+   "mean_pixels": 8626814,
+   "mean_quant_luma": 1.348,
+   "mean_bpp": 2.0314,
+   "progressive_count": 1,
+   "errors": []
+  },
+  "0726": {
+   "record_id": "0726",
+   "original_name": "[XiuRen秀人网] 2024.05.14 No.8538 杨晨晨Yome [81+1P]",
+   "images_probed": 82,
+   "format_counts": {
+    "JPEG": 82
+   },
+   "dimension_counts": {
+    "2400x3600": 79,
+    "3600x2400": 3
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 8640000,
+   "max_pixels": 8640000,
+   "mean_pixels": 8640000,
+   "mean_quant_luma": 1.703,
+   "mean_bpp": 1.4365,
+   "progressive_count": 82,
+   "errors": []
+  },
+  "0733": {
+   "record_id": "0733",
+   "original_name": "杨晨晨 NO.004 内购无水印 8182 白色丝袜 [101P 597.80 MB]",
+   "images_probed": 101,
+   "format_counts": {
+    "JPEG": 101
+   },
+   "dimension_counts": {
+    "3600x5400": 93,
+    "5400x3600": 8
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.703,
+   "mean_bpp": 2.552,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0734": {
+   "record_id": "0734",
+   "original_name": "杨晨晨 NO.009 内购无水印 9321 连衣短裙 [100P 1.24 GB]",
+   "images_probed": 100,
+   "format_counts": {
+    "JPEG": 100
+   },
+   "dimension_counts": {
+    "4160x6240": 90,
+    "6240x4160": 10
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 25958400,
+   "max_pixels": 25958400,
+   "mean_pixels": 25958400,
+   "mean_quant_luma": 1.821,
+   "mean_bpp": 4.0939,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0735": {
+   "record_id": "0735",
+   "original_name": "杨晨晨 NO.010 内购无水印 9470 红色情趣 [110P 1.62 GB]",
+   "images_probed": 110,
+   "format_counts": {
+    "JPEG": 110
+   },
+   "dimension_counts": {
+    "4160x6240": 97,
+    "6240x4160": 13
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 25958400,
+   "max_pixels": 25958400,
+   "mean_pixels": 25958400,
+   "mean_quant_luma": 1.888,
+   "mean_bpp": 4.8718,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0736": {
+   "record_id": "0736",
+   "original_name": "杨晨晨 NO.013 内购无水印 8889 豹纹内衣 [100P 742.98 MB]",
+   "images_probed": 100,
+   "format_counts": {
+    "JPEG": 100
+   },
+   "dimension_counts": {
+    "3600x5400": 94,
+    "5400x3600": 4,
+    "3601x5400": 2
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 19440000,
+   "max_pixels": 19445400,
+   "mean_pixels": 19440108,
+   "mean_quant_luma": 1.703,
+   "mean_bpp": 3.2061,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0737": {
+   "record_id": "0737",
+   "original_name": "杨晨晨 NO.014 内购无水印 8926 肉色丝袜 [98P 652.59 MB]",
+   "images_probed": 98,
+   "format_counts": {
+    "JPEG": 98
+   },
+   "dimension_counts": {
+    "3600x5400": 95,
+    "5400x3600": 3
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.703,
+   "mean_bpp": 2.8735,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0738": {
+   "record_id": "0738",
+   "original_name": "杨晨晨 NO.016 内购无水印 8996 红色旗袍 [109P 390.89 MB]",
+   "images_probed": 109,
+   "format_counts": {
+    "JPEG": 109
+   },
+   "dimension_counts": {
+    "3600x5400": 101,
+    "5400x3600": 7,
+    "5400x3428": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 18511200,
+   "max_pixels": 19440000,
+   "mean_pixels": 19431479,
+   "mean_quant_luma": 8.359,
+   "mean_bpp": 1.5481,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0740": {
+   "record_id": "0740",
+   "original_name": "杨晨晨 NO.020 内购无水印 9092 紫色连衣裙 [100P 367.57 MB]",
+   "images_probed": 100,
+   "format_counts": {
+    "JPEG": 100
+   },
+   "dimension_counts": {
+    "3600x5400": 88,
+    "5400x3600": 11,
+    "3434x5400": 1
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 18543600,
+   "max_pixels": 19440000,
+   "mean_pixels": 19431036,
+   "mean_quant_luma": 8.359,
+   "mean_bpp": 1.5865,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0741": {
+   "record_id": "0741",
+   "original_name": "杨晨晨 NO.021 内购无水印 9123 红色连衣短裙 [102P 373.40 MB]",
+   "images_probed": 102,
+   "format_counts": {
+    "JPEG": 102
+   },
+   "dimension_counts": {
+    "3600x5400": 93,
+    "5400x3600": 9
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 8.359,
+   "mean_bpp": 1.5797,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0742": {
+   "record_id": "0742",
+   "original_name": "杨晨晨 NO.022 内购无水印 9140 简约牛仔裤 [90P 1.09 GB]",
+   "images_probed": 90,
+   "format_counts": {
+    "JPEG": 90
+   },
+   "dimension_counts": {
+    "4160x6240": 70,
+    "6240x4160": 17,
+    "3749x5623": 1,
+    "4160x6032": 1,
+    "5663x3776": 1
+   },
+   "distinct_dimensions": 5,
+   "min_pixels": 21080627,
+   "max_pixels": 25958400,
+   "mean_pixels": 25843756,
+   "mean_quant_luma": 1.929,
+   "mean_bpp": 4.0342,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0743": {
+   "record_id": "0743",
+   "original_name": "杨晨晨 NO.024 内购无水印 9190 都市OL职业装 [109P 422.18 MB]",
+   "images_probed": 109,
+   "format_counts": {
+    "JPEG": 109
+   },
+   "dimension_counts": {
+    "3600x5400": 98,
+    "5400x3600": 8,
+    "3443x5400": 1,
+    "5400x3421": 1,
+    "3429x5400": 1
+   },
+   "distinct_dimensions": 5,
+   "min_pixels": 18473400,
+   "max_pixels": 19440000,
+   "mean_pixels": 19414883,
+   "mean_quant_luma": 8.359,
+   "mean_bpp": 1.673,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0744": {
+   "record_id": "0744",
+   "original_name": "杨晨晨 NO.025 内购无水印 9239 紫色轻透情趣 [104P 369.84 MB]",
+   "images_probed": 104,
+   "format_counts": {
+    "JPEG": 104
+   },
+   "dimension_counts": {
+    "3600x5400": 97,
+    "5400x3600": 7
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 8.359,
+   "mean_bpp": 1.5345,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0745": {
+   "record_id": "0745",
+   "original_name": "杨晨晨 NO.027 内购无水印 9282 蓝色牛仔裤 [101P 874.94 MB]",
+   "images_probed": 101,
+   "format_counts": {
+    "JPEG": 101
+   },
+   "dimension_counts": {
+    "3600x5400": 93,
+    "5400x3600": 6,
+    "3430x5400": 1,
+    "3501x5400": 1
+   },
+   "distinct_dimensions": 4,
+   "min_pixels": 18522000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19425618,
+   "mean_quant_luma": 1.703,
+   "mean_bpp": 3.7406,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0746": {
+   "record_id": "0746",
+   "original_name": "杨晨晨 NO.031 内购无水印 9421 紫色T恤 [100P 820.16 MB]",
+   "images_probed": 100,
+   "format_counts": {
+    "JPEG": 100
+   },
+   "dimension_counts": {
+    "3600x5400": 97,
+    "5400x3600": 3
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 1.703,
+   "mean_bpp": 3.5391,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0747": {
+   "record_id": "0747",
+   "original_name": "杨晨晨 NO.032 内购无水印 9456 红色连衣短裙 [103P 437.98 MB]",
+   "images_probed": 103,
+   "format_counts": {
+    "JPEG": 103
+   },
+   "dimension_counts": {
+    "3600x5400": 92,
+    "5400x3600": 7,
+    "3599x5400": 1,
+    "3438x5400": 1,
+    "3443x5400": 1,
+    "3424x5400": 1
+   },
+   "distinct_dimensions": 6,
+   "min_pixels": 18489600,
+   "max_pixels": 19440000,
+   "mean_pixels": 19413996,
+   "mean_quant_luma": 8.359,
+   "mean_bpp": 1.8375,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0748": {
+   "record_id": "0748",
+   "original_name": "杨晨晨 NO.033 内购无水印 9490 魅惑都市丽人 [105P 416.82 MB]",
+   "images_probed": 105,
+   "format_counts": {
+    "JPEG": 105
+   },
+   "dimension_counts": {
+    "3600x5400": 98,
+    "5400x3600": 7
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 8.359,
+   "mean_bpp": 1.713,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0749": {
+   "record_id": "0749",
+   "original_name": "杨晨晨 NO.034 内购无水印 9565 红色短裙 [110P 414.56 MB]",
+   "images_probed": 110,
+   "format_counts": {
+    "JPEG": 110
+   },
+   "dimension_counts": {
+    "3600x5400": 101,
+    "5400x3600": 9
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 8.359,
+   "mean_bpp": 1.6263,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0750": {
+   "record_id": "0750",
+   "original_name": "杨晨晨 NO.035 内购无水印 9599 性感短裙 [100P 484.82 MB]",
+   "images_probed": 100,
+   "format_counts": {
+    "JPEG": 100
+   },
+   "dimension_counts": {
+    "3600x5400": 94,
+    "5400x3600": 6
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 8.159,
+   "mean_bpp": 2.0921,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0753": {
+   "record_id": "0753",
+   "original_name": "杨晨晨 NO.039 内购无水印 9634 OL秘书 [95P 443.20 MB]",
+   "images_probed": 95,
+   "format_counts": {
+    "JPEG": 95
+   },
+   "dimension_counts": {
+    "3602x5400": 90,
+    "5400x3602": 5
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19450800,
+   "max_pixels": 19450800,
+   "mean_pixels": 19450800,
+   "mean_quant_luma": 8.359,
+   "mean_bpp": 2.012,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0755": {
+   "record_id": "0755",
+   "original_name": "杨晨晨-VOL.1184-内购-2024新春旗袍 [103P+2V-2.9GB]",
+   "images_probed": 103,
+   "format_counts": {
+    "JPEG": 103
+   },
+   "dimension_counts": {
+    "3600x5400": 94,
+    "5400x3600": 7,
+    "3599x5400": 2
+   },
+   "distinct_dimensions": 3,
+   "min_pixels": 19434600,
+   "max_pixels": 19440000,
+   "mean_pixels": 19439895,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 4.2297,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0764": {
+   "record_id": "0764",
+   "original_name": "语画界[XIAOYU] 2024.02.23 VOL.1208 杨晨晨Yome",
+   "images_probed": 87,
+   "format_counts": {
+    "JPEG": 87
+   },
+   "dimension_counts": {
+    "3600x5400": 85,
+    "5400x3600": 2
+   },
+   "distinct_dimensions": 2,
+   "min_pixels": 19440000,
+   "max_pixels": 19440000,
+   "mean_pixels": 19440000,
+   "mean_quant_luma": 11.5,
+   "mean_bpp": 0.5694,
+   "progressive_count": 0,
+   "errors": []
+  },
+  "0765": {
+   "record_id": "0765",
+   "original_name": "语画界[XIAOYU]2024.05.31VOL.1243 杨晨晨Yome",
+   "images_probed": 106,
+   "format_counts": {
+    "JPEG": 106
+   },
+   "dimension_counts": {
+    "3600x5400": 85,
+    "5400x3600": 17,
+    "3438x5400": 1,
+    "3512x5400": 1,
+    "3384x5400": 1,
+    "3440x5400": 1
+   },
+   "distinct_dimensions": 6,
+   "min_pixels": 18273600,
+   "max_pixels": 19440000,
+   "mean_pixels": 19408109,
+   "mean_quant_luma": 1.0,
+   "mean_bpp": 4.1563,
+   "progressive_count": 0,
+   "errors": []
+  }
+ },
+ "errors": []
+}

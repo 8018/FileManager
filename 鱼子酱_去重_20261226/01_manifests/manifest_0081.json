@@ -1,0 +1,503 @@
+{
+"schema": "yangchenchen-candidate-manifest-v1",
+"workspace_id": "yuzijiang_20261226_174256",
+"record_id": "0081",
+"original_name": "2022.09.09 No.5570 鱼子酱[80+1P260M]",
+"original_path": "Z:\\写真\\Model\\鱼子酱\\2022.09.09 No.5570 鱼子酱[80+1P260M]",
+"hash_algorithm": "SHA-256",
+"chunk_bytes": 8388608,
+"started_at": "2026-12-26T18:01:04+08:00",
+"finished_at": "2026-12-26T18:01:07+08:00",
+"elapsed_seconds": 3.36,
+"file_count": 81,
+"total_bytes": 273595773,
+"files": [
+{
+"relative_path": "0001.jpg",
+"size_bytes": 3979905,
+"mtime_ns": 1666054771178482000,
+"sha256": "21ee29752458a760956b909014e45922d53ef7d3e355c7b5400e18b3b16907fd"
+},
+{
+"relative_path": "0002.jpg",
+"size_bytes": 3908866,
+"mtime_ns": 1666057350377965800,
+"sha256": "7c7798423be08cee0cd350275f33c5caac24ba0d46d0f76e5f64b91a16817281"
+},
+{
+"relative_path": "0003.jpg",
+"size_bytes": 2848425,
+"mtime_ns": 1666054775637420200,
+"sha256": "77208142b2b0d491fda98680863c435d2fc8efb6b4480e9e29eddc79ac07bf80"
+},
+{
+"relative_path": "0004.jpg",
+"size_bytes": 3328848,
+"mtime_ns": 1666054780005141800,
+"sha256": "7f1e3b048df2744fa39efabc9ab2470ceecabad84815ce9610bdc022544b75e7"
+},
+{
+"relative_path": "0005.jpg",
+"size_bytes": 2826931,
+"mtime_ns": 1666057361767016300,
+"sha256": "f1abbf96bd74e86b13042f3f0d05ceae98c351a91b25938866a44a735860df10"
+},
+{
+"relative_path": "0006.jpg",
+"size_bytes": 4404615,
+"mtime_ns": 1666057373240832300,
+"sha256": "6827d597bf9eec4231dd7d43cdca9212a3138e137e1a25ea71be56878a7c3219"
+},
+{
+"relative_path": "0007.jpg",
+"size_bytes": 3812483,
+"mtime_ns": 1666057384857547500,
+"sha256": "e9a5d04282fbffc52c1af75c105801ea9034da66e69ff7349cda7834414bca84"
+},
+{
+"relative_path": "0008.jpg",
+"size_bytes": 3775429,
+"mtime_ns": 1666057396585610700,
+"sha256": "45493008fd0ef99a2764148b0a065c0137c2ce23dc5d2e73de3ed10d289dd64a"
+},
+{
+"relative_path": "0009.jpg",
+"size_bytes": 3790264,
+"mtime_ns": 1666057408100410300,
+"sha256": "c77264b389af217e5219e727b2cf25bfb6b8319b92feade95535f22454f065ec"
+},
+{
+"relative_path": "0010.jpg",
+"size_bytes": 3767094,
+"mtime_ns": 1666057419736320800,
+"sha256": "0f610b82b38ef17512a00bd1f12ead2f1cc51d73418a637b58043b2b918e2b01"
+},
+{
+"relative_path": "0011.jpg",
+"size_bytes": 3138685,
+"mtime_ns": 1666057431345504900,
+"sha256": "009a44b3b5366c298c5203bda35bd96af840f987006866833ab05601d0a8ea27"
+},
+{
+"relative_path": "0012.jpg",
+"size_bytes": 3756396,
+"mtime_ns": 1666057442941202200,
+"sha256": "bccaedf7281ba1ba8af86daae353e9a4b1dace1ce788b0cc7b8e0cc776c74d96"
+},
+{
+"relative_path": "0013.jpg",
+"size_bytes": 3841086,
+"mtime_ns": 1666057448190605400,
+"sha256": "ea2f72700e5a53f08f46fe85841455425c583bb7b49cd53cc65c1cda939c2a76"
+},
+{
+"relative_path": "0014.jpg",
+"size_bytes": 3925107,
+"mtime_ns": 1666057459828103300,
+"sha256": "b11eced9972f725437852564208f5c2397fa7705c81c970797871c2eeeeb3b6c"
+},
+{
+"relative_path": "0015.jpg",
+"size_bytes": 3286371,
+"mtime_ns": 1666057471389180100,
+"sha256": "4df5df42d9b7a2c4b015b1c00795568c097390a828f665631a9f1fd0fc3f0736"
+},
+{
+"relative_path": "0016.jpg",
+"size_bytes": 3910355,
+"mtime_ns": 1666057483082049200,
+"sha256": "7ebde200978000019e4e94b881d155177a3330ac209bab8c23c53e224fcf3bfa"
+},
+{
+"relative_path": "0017.jpg",
+"size_bytes": 3636925,
+"mtime_ns": 1666057494622183500,
+"sha256": "b2dff2ce08bef5f872c6cfa3963d9e4057a846b291848512bea84f0ef7f07463"
+},
+{
+"relative_path": "0018.jpg",
+"size_bytes": 3427251,
+"mtime_ns": 1666057506203078900,
+"sha256": "143cea07e5fbd2e05ca0875e9cdfa9bc78e1f31b479df1c5d85c55d42878f51a"
+},
+{
+"relative_path": "0019.jpg",
+"size_bytes": 3448914,
+"mtime_ns": 1666057517771161000,
+"sha256": "261433eab4072719065d321e91ea3c852bb8ea852b3599a1454cefbf249ea586"
+},
+{
+"relative_path": "0020.jpg",
+"size_bytes": 3777401,
+"mtime_ns": 1666057529367594400,
+"sha256": "e00eebe9ae9b7ae3c324aeefdd81f633f2fcf83e53f689e541b6e8dc9e806ab4"
+},
+{
+"relative_path": "0021.jpg",
+"size_bytes": 3360258,
+"mtime_ns": 1666057534680783100,
+"sha256": "60f3ed2485763769445873514ca35b3c5237d50468d5a192356be524668a0655"
+},
+{
+"relative_path": "0022.jpg",
+"size_bytes": 3524166,
+"mtime_ns": 1666057546238506800,
+"sha256": "7e6074089ffbe237092f76771c635c970cc764510844a9922853c6d2f99034d0"
+},
+{
+"relative_path": "0023.jpg",
+"size_bytes": 3829116,
+"mtime_ns": 1666057557910804500,
+"sha256": "76c05b2371838313cfb5842344af2444c0ed2dfac31870da0203f7d0641c651d"
+},
+{
+"relative_path": "0024.jpg",
+"size_bytes": 3673353,
+"mtime_ns": 1666057563154520600,
+"sha256": "20d997b0f41eb94eeb1fbdacb7480319b3a5e3134670207b6d402a204d4e50e9"
+},
+{
+"relative_path": "0025.jpg",
+"size_bytes": 2910722,
+"mtime_ns": 1666057574720715900,
+"sha256": "02eeb388713dd6d58e7c11326586df9f0af49abc2d320ea74159ba2ba6e0eeee"
+},
+{
+"relative_path": "0026.jpg",
+"size_bytes": 3116615,
+"mtime_ns": 1666054784365331900,
+"sha256": "f14e0f5a7681b4ee9b6c9f62237a64caac29db03dd0cfa3bcea0ba6e30a39fef"
+},
+{
+"relative_path": "0027.jpg",
+"size_bytes": 3214612,
+"mtime_ns": 1666057586253237200,
+"sha256": "72162b09906810ce49f8b04c77f75e4f7e8bb9429593ce67fa77454ac6de33d8"
+},
+{
+"relative_path": "0028.jpg",
+"size_bytes": 3584738,
+"mtime_ns": 1666057598010566300,
+"sha256": "4ac305395951149711aeda0768a5e3a747d4b7750e89bdbef2dde7035ff6cd3b"
+},
+{
+"relative_path": "0029.jpg",
+"size_bytes": 3541296,
+"mtime_ns": 1666057603283310200,
+"sha256": "007ddb415ce0637dedc8b11a4927a8465d103d32694dde849374e60446ac9826"
+},
+{
+"relative_path": "0030.jpg",
+"size_bytes": 3058638,
+"mtime_ns": 1666057614999199900,
+"sha256": "50862ad77253eb8608bc886b7be42eacf43678bfbc4028262e0c40eeb85530ef"
+},
+{
+"relative_path": "0031.jpg",
+"size_bytes": 4620985,
+"mtime_ns": 1666057626665253300,
+"sha256": "a28c4b558b74861f8b9dc9531082293fc723bfbb63f17d8a72859c33c67d970d"
+},
+{
+"relative_path": "0032.jpg",
+"size_bytes": 4026070,
+"mtime_ns": 1666057632015237500,
+"sha256": "ab33745fb2798983b97cbfb7c7a886c932b3427f1e345fd72504e86894f90ddf"
+},
+{
+"relative_path": "0033.jpg",
+"size_bytes": 2967215,
+"mtime_ns": 1666057643617957400,
+"sha256": "77c4aa4b01b69367974f769f2b1d50faeff07bd3ffc6c39b17e0465e068d11af"
+},
+{
+"relative_path": "0034.jpg",
+"size_bytes": 3687198,
+"mtime_ns": 1666057655268914200,
+"sha256": "e7fe2d16db899a378c0551de3f7131c95a52c8abac0b33b68bc515a5261cb0e2"
+},
+{
+"relative_path": "0035.jpg",
+"size_bytes": 3892366,
+"mtime_ns": 1666057666926970100,
+"sha256": "753e62f83787c25b9c7bda150088ec39ecdcaf5103eef4624e9b101121b2a3ea"
+},
+{
+"relative_path": "0036.jpg",
+"size_bytes": 3975770,
+"mtime_ns": 1666057678570899500,
+"sha256": "e8add5e2408aadaafaf9dc8e445ed858dc61dbbeaef5865bada7908429aa278a"
+},
+{
+"relative_path": "0037.jpg",
+"size_bytes": 4206158,
+"mtime_ns": 1666057690244676200,
+"sha256": "c43e7bceab4eb115f8f45d9d6f0a646071ef801024c97f39e6d924e711957815"
+},
+{
+"relative_path": "0038.jpg",
+"size_bytes": 2819515,
+"mtime_ns": 1666057695598601800,
+"sha256": "b70a7f676e43359313c6e84af47a09613916bee68dafbf0dc40819d130a86075"
+},
+{
+"relative_path": "0039.jpg",
+"size_bytes": 3519669,
+"mtime_ns": 1666057707267614900,
+"sha256": "f414bbe0250483bd657081fc638c4b04c6955ef0d15caf22934600fcc29c74ce"
+},
+{
+"relative_path": "0040.jpg",
+"size_bytes": 3433637,
+"mtime_ns": 1666057718904518300,
+"sha256": "bab9f2337b1c6c2de5f0a8cc0a8ae0376774161d1e735d3c5925db31fb0a65e1"
+},
+{
+"relative_path": "0041.jpg",
+"size_bytes": 3229315,
+"mtime_ns": 1666057730495698400,
+"sha256": "113bfb3fd944a2516ba5ed1538bf64ecf88772675eea46ce3f4f2b7b15a2a36f"
+},
+{
+"relative_path": "0042.jpg",
+"size_bytes": 3751819,
+"mtime_ns": 1666057735840369000,
+"sha256": "f73f2d589174a3bf92a83aef37f7660f9ff810f80aecf0e1f1c0d939ec450338"
+},
+{
+"relative_path": "0043.jpg",
+"size_bytes": 3222839,
+"mtime_ns": 1666057747470335500,
+"sha256": "1514dcb9034627c9c88bea9beeed92f40fad963b2b841c14db1c64fa71f6a54c"
+},
+{
+"relative_path": "0044.jpg",
+"size_bytes": 4108679,
+"mtime_ns": 1666057759110356800,
+"sha256": "af9deb3ab79353f75dd1cbe8d17d497dea4a43723c4655c1339ee19a30159910"
+},
+{
+"relative_path": "0045.jpg",
+"size_bytes": 3363571,
+"mtime_ns": 1666057770803017500,
+"sha256": "6c37df05ce10188fc027633c5378c4aeeaf16ff172f18215e1424e5be7eab444"
+},
+{
+"relative_path": "0046.jpg",
+"size_bytes": 3460819,
+"mtime_ns": 1666057782300389200,
+"sha256": "190822043016546f2c9bbb55a5bec22f280c0b0af1924f77809660d750f26d68"
+},
+{
+"relative_path": "0047.jpg",
+"size_bytes": 3332028,
+"mtime_ns": 1666057787499065500,
+"sha256": "0c74010a783c90edef95eafd4cd554de7881416c0142240d7df98d2800c37688"
+},
+{
+"relative_path": "0048.jpg",
+"size_bytes": 3588806,
+"mtime_ns": 1666057799093075900,
+"sha256": "3ac8971687d80950559e26f7ca7c7cd62b56333466843add13e01e710aba26ad"
+},
+{
+"relative_path": "0049.jpg",
+"size_bytes": 4000269,
+"mtime_ns": 1666057804401327800,
+"sha256": "ea4fffa87254d92b351a5c73918f0155e1a828ffa7c485929b01b9aea7c5bc2e"
+},
+{
+"relative_path": "0050.jpg",
+"size_bytes": 3102256,
+"mtime_ns": 1666054788742223600,
+"sha256": "c871f33435f296146add3f5836e56db5c62844ef050d53237e4ca70ac3cfc973"
+},
+{
+"relative_path": "0051.jpg",
+"size_bytes": 3566199,
+"mtime_ns": 1666057809691154100,
+"sha256": "bf6a4f007dc6f20a2423eab5af82caa2850181bcdcfeefb510a58cbf6c3a674b"
+},
+{
+"relative_path": "0052.jpg",
+"size_bytes": 3151754,
+"mtime_ns": 1666057815006945800,
+"sha256": "74200bd80791d77a731cd05cf9df2733d9c53479382a8a01226c5c0c4e03c3d2"
+},
+{
+"relative_path": "0053.jpg",
+"size_bytes": 2953189,
+"mtime_ns": 1666054793163820200,
+"sha256": "55f8c009ce578d007087dbc2dd9130877930c13400e3a138dae374f1f3cc07ef"
+},
+{
+"relative_path": "0054.jpg",
+"size_bytes": 3369965,
+"mtime_ns": 1666057826657927500,
+"sha256": "5d2a28a3a79087cc7b78a9b12999c44ce637465732dfd36dbc509bc34aa20ba3"
+},
+{
+"relative_path": "0055.jpg",
+"size_bytes": 3468087,
+"mtime_ns": 1666057838106567700,
+"sha256": "a76fd735b294c773cfbd6983d7890cafb4c67d53e028d4679e41482fee0e5657"
+},
+{
+"relative_path": "0056.jpg",
+"size_bytes": 2730960,
+"mtime_ns": 1666054797623402300,
+"sha256": "f4b932ee01f42aa4f24ae2b8942edb4a387ad8b2b2fd2b0000d00f16b2d0dad2"
+},
+{
+"relative_path": "0057.jpg",
+"size_bytes": 3010248,
+"mtime_ns": 1666057843212552600,
+"sha256": "b4bb575e8fcbf39db5d79ea14d979115c4f4256ca98514a33673259140fb6e06"
+},
+{
+"relative_path": "0058.jpg",
+"size_bytes": 3714662,
+"mtime_ns": 1666057854912834800,
+"sha256": "f40ac5be0065123fb35401d5aa96e09326323cb8964f57633a46debebdd1a81c"
+},
+{
+"relative_path": "0059.jpg",
+"size_bytes": 3469312,
+"mtime_ns": 1666057866335422300,
+"sha256": "925b3105a5abc0ac910d7db6fc29baf7a7159f80ce6b1bddaabb25f14a5d6d4a"
+},
+{
+"relative_path": "0060.jpg",
+"size_bytes": 2852563,
+"mtime_ns": 1666057877556594100,
+"sha256": "a3270522557a41a0cb76a17cc8ade9a1b3ac33efd5fa1130ea23edef4716fe9d"
+},
+{
+"relative_path": "0061.jpg",
+"size_bytes": 2965441,
+"mtime_ns": 1666057888984250900,
+"sha256": "fc91501398749e663e79b6ab39baec7ae1c35dcb0363851ba7f2aad801440e70"
+},
+{
+"relative_path": "0062.jpg",
+"size_bytes": 2658382,
+"mtime_ns": 1666057894153223500,
+"sha256": "7051a92048d9a2110e8391e40cea305fdc92ae22ed866ecb09e0fb649227c221"
+},
+{
+"relative_path": "0063.jpg",
+"size_bytes": 2949269,
+"mtime_ns": 1666054802001615500,
+"sha256": "c3798b0cef9aa3474fa11a30fc83bbdab7afed27b5164193d4877ed4b17aeb72"
+},
+{
+"relative_path": "0064.jpg",
+"size_bytes": 2783381,
+"mtime_ns": 1666054806444342500,
+"sha256": "11ce4f399fb6ffdbb32c920fb46902e2e038f336d9c390c06e3e1e8d6ffd5e45"
+},
+{
+"relative_path": "0065.jpg",
+"size_bytes": 3041435,
+"mtime_ns": 1666057905765440600,
+"sha256": "11f0f354684fb8c0ce18a84d9f4c27a4637ed1c99561612e8274699f8869b05d"
+},
+{
+"relative_path": "0066.jpg",
+"size_bytes": 3250858,
+"mtime_ns": 1666057911109282300,
+"sha256": "791ba5664a25401770fe2d23e0159d57ed11e837f9a13503362b4437e003e985"
+},
+{
+"relative_path": "0067.jpg",
+"size_bytes": 3579417,
+"mtime_ns": 1666057916459379200,
+"sha256": "79b1175d91cb74704a20b968c4e8dd9f45e2664fe5cf6487980dde05a55cc91e"
+},
+{
+"relative_path": "0068.jpg",
+"size_bytes": 3328164,
+"mtime_ns": 1666057921843207700,
+"sha256": "a67ab8f2a9d5b8820aa8c82d28fb761f5a01034bfbb121ab88710f91b33774d7"
+},
+{
+"relative_path": "0069.jpg",
+"size_bytes": 3277594,
+"mtime_ns": 1666057927165125100,
+"sha256": "231986e093d2c778a7cb0042c6219283d8533d489f935f70417d1f1dc58a0d89"
+},
+{
+"relative_path": "0070.jpg",
+"size_bytes": 2818045,
+"mtime_ns": 1666054810839161800,
+"sha256": "e5cee1bdd0ae696d1fb04a46ae997c22b8267b719b2c922e0319464fe2d5259c"
+},
+{
+"relative_path": "0071.jpg",
+"size_bytes": 3199065,
+"mtime_ns": 1666057932463970700,
+"sha256": "6e6747ad0f07e8a790cc9aa8ce2d6362d9be395cfb4770f789d9dfc2657b6848"
+},
+{
+"relative_path": "0072.jpg",
+"size_bytes": 3019410,
+"mtime_ns": 1666057944050146400,
+"sha256": "503a880df95944b877ad25de6a824c15d6bb1f1c8662d6aaebdbf735e1970f86"
+},
+{
+"relative_path": "0073.jpg",
+"size_bytes": 3405910,
+"mtime_ns": 1666057955572007900,
+"sha256": "42c845a254ddf3d6b01486a34e741d5e368cd6e1c7efcfb254d7935e43403986"
+},
+{
+"relative_path": "0074.jpg",
+"size_bytes": 3233844,
+"mtime_ns": 1666057967200031000,
+"sha256": "83345af765efc5da65b1ee1d53682088612a2933b88838cbc0fcc6f6db157c80"
+},
+{
+"relative_path": "0075.jpg",
+"size_bytes": 3375812,
+"mtime_ns": 1666057972433354200,
+"sha256": "0b313559cfebe7267515ea2133765c9e28b88c54882ebddf7afa6f842c008f7d"
+},
+{
+"relative_path": "0076.jpg",
+"size_bytes": 3442596,
+"mtime_ns": 1666057983990998300,
+"sha256": "67423101b5f37bc506ec99ecc183933e6e497830fff232b0b567baa6166e4c6f"
+},
+{
+"relative_path": "0077.jpg",
+"size_bytes": 2981212,
+"mtime_ns": 1666057989309036400,
+"sha256": "013aad45219d4c96f0f1e4a74db437f7bb0bbdd67adb78560107010076a7701f"
+},
+{
+"relative_path": "0078.jpg",
+"size_bytes": 2510985,
+"mtime_ns": 1666057994579880400,
+"sha256": "d7e15e8f25f128ceb9776cfaf249ec1b2e3e00db8b0a45c0d77a9359bdb3e86b"
+},
+{
+"relative_path": "0079.jpg",
+"size_bytes": 3058628,
+"mtime_ns": 1666054821243269700,
+"sha256": "8f26c7263e287b2b0d637b81ff4a42b868b2c6028b48bb310c30810007ceb4b4"
+},
+{
+"relative_path": "0080.jpg",
+"size_bytes": 3486616,
+"mtime_ns": 1666058006303694500,
+"sha256": "90e21d12007b9a6ab961a2f2f9fae9c3074886bc15b61af823e35085662be65d"
+},
+{
+"relative_path": "cover.jpg",
+"size_bytes": 228921,
+"mtime_ns": 1666568347707071000,
+"sha256": "58dabfff143aaafeb717c5d09c1ca867b4a0a795f87619b86c1a4b7ce995cb4a"
+}
+],
+"errors": []
+}
