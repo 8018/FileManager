@@ -7,6 +7,7 @@
 
 # -*- coding: UTF-8 -*-
 
+import argparse
 import os
 import shutil
 import platform
@@ -17,6 +18,7 @@ garbage = ["更多精彩套图视频下载尽在",
            '会员站,美图触手可及',
            '精选优惠券低至一折',
            '美图控',
+           '艾萌网',
            '务必查看',
            '福利图库',
            '游戏设置成中文方法-看一下',
@@ -42,9 +44,30 @@ garbage = ["更多精彩套图视频下载尽在",
            '永久地址',
            'Thumbs.db',
            '最新地址',
+           'huachishe.com 花痴社回家的路',
+           '一个主发合集资源的宝藏网站-花痴社',
+           '电脑PC点击访问最新地址ecytt.vip',
+           '【来了就能下载和观看！纯免费！】',
+           '【来了就能下载和观看的论坛，纯免费！】',
+           '【老王论坛介绍】',
+           '【老王论坛永久地址发布页】',
+           '【永久地址发布页】',
+           '获取最新地址及APP请发邮箱自动获取',
+           '最新地址及APP请发邮箱自动获取！！！',
+           'banyunshe.com--来自搬运社',
+           '【来了就能下载和观看！纯免费！】',
+           '更多国模资源',
            '更多的免费资源',
+           '【论坛介绍】',
            '空的.txt',
+           'coser福利社',
+           '百G超大资源合集专区-花痴社',
+           '【必看】街拍站最新网址找回',
+           '图集网站永久发布页',
+           '电脑PC点击访问最新地址ecytt.vip',
+           '【必看】街拍站最新网址找回',
            '游戏动漫资源网站',
+           '电脑PC点击访问最新地址ecytt.vip',
            '地址发布页',
            '欢迎关注我的公众号']
 
@@ -104,22 +127,39 @@ def cal_base_path():
         base_path = '/mnt/nas_nfs/'
         readed_folder = '/mnt/nas_nfs/readed/'
 
-def filing():
+def scan_roots():
     cal_base_path()
+    yield readed_folder
+    if platform.system() == 'Windows':
+        yield os.path.join(os.path.expanduser('~'), 'Downloads')
 
-    for root, dirs, files in os.walk(readed_folder):
-        # if root != readed_folder:
-        #     continue
 
-        for file in files:
-            delete_garbage_if_indeed(os.path.join(root, file))
+def filing(scan_only=False):
+    for folder in scan_roots():
+        is_readed = folder == readed_folder
+        matches = 0
+        for root, dirs, files in os.walk(folder, onerror=print):
+            for file in files:
+                path = os.path.join(root, file)
+                # 下载目录只匹配文件名，避免父目录命中时误删整个目录的内容。
+                if not is_garbage(path if is_readed else file):
+                    continue
+                matches += 1
+                if scan_only:
+                    print(path)
+                else:
+                    delete_garbage_if_indeed(path)
 
-        for folder in dirs:
-            delete_garbage_if_indeed(os.path.join(root, folder))
+            if not scan_only and is_readed:
+                for directory in dirs:
+                    delete_garbage_if_indeed(os.path.join(root, directory))
+        print(f'{folder}: {matches} matching files')
 
 
 def main():
-    filing()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--scan', action='store_true', help='仅列出匹配文件，不删除')
+    filing(scan_only=parser.parse_args().scan)
 
 if __name__ == "__main__":
     main()
